@@ -66,7 +66,7 @@ jobs:
       # against the native lanes' evidence.
       - run: dotnet run --project tools/DotTui.Verify -c Release -- coverage --rid linux-x64 --input artifacts/test-results --manifest eng/coverage-manifest.json --min-line 95 --min-branch 90
         continue-on-error: true
-      - run: mise exec ffmpeg -- dotnet run --project tools/DotTui.Verify -c Release -- acceptance --rid linux-x64 --manifest eng/acceptance-manifest.json
+      - run: mise exec tmux@3.7c ffmpeg -- dotnet run --project tools/DotTui.Verify -c Release -- acceptance --rid linux-x64 --manifest eng/acceptance-manifest.json
         continue-on-error: true
       # Pull-request gates: merged coverage must not regress below eng/coverage-baseline.json, and no
       # acceptance row may be failed. Unprovisioned rows (native/AOT/device lanes) fail only at release.

@@ -78,7 +78,9 @@ public sealed class NativePtyKeyboardTests
         // partial read when `read -t` times out (bash 4.0 and later keep it), so asking for more would show an empty result whether or not the report was there.
         var script = $"'{TestHostPath()}'; echo \"HOST_EXIT=$?\"; IFS= read -r -t 2 -n {StrayReport.Length} left; echo \"LEFT=[$(printf %s \"$left\" | cat -v)]\"";
         var environment = new Dictionary<string, string?> { ["DOTTUI_TESTHOST_KITTY_FLAGS"] = kittyFlags };
-        if (!drain) environment["DOTTUI_TESTHOST_EXIT_DRAIN"] = "none";
+        // The default drain ends after 50 ms of quiet, which a loaded machine can spend between the pop and this test's write. The wide window leaves time for the report to arrive, so a report left
+        // for the shell means the drain did not read it. ExitDrainTests covers the default's length.
+        environment["DOTTUI_TESTHOST_EXIT_DRAIN"] = drain ? "2000" : "none";
         await using var process = PseudoTerminalProcess.Start(new PtyStartInfo("/bin/bash", ["-c", script], new Size(80, 24)) { Environment = environment });
         var capture = new Capture(process.Stream);
 

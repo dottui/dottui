@@ -82,8 +82,11 @@ static TerminalOptions TerminalOptionsFromEnvironment()
     var options = new TerminalOptions();
     if (int.TryParse(Environment.GetEnvironmentVariable("DOTTUI_TESTHOST_KITTY_FLAGS"), out var flags))
         options = options with { KittyKeyboardFlags = (KittyKeyboardFlags)flags };
-    if (Environment.GetEnvironmentVariable("DOTTUI_TESTHOST_EXIT_DRAIN") == "none")
+    var drain = Environment.GetEnvironmentVariable("DOTTUI_TESTHOST_EXIT_DRAIN");
+    if (drain == "none")
         options = options with { ExitInputDrain = ExitInputDrain.None };
+    else if (int.TryParse(drain, out var idleMilliseconds))
+        options = options with { ExitInputDrain = new ExitInputDrain(TimeSpan.FromMilliseconds(idleMilliseconds * 5L), TimeSpan.FromMilliseconds(idleMilliseconds), true) };
     return options;
 }
 
