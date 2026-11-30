@@ -499,7 +499,8 @@ bool ProbeExecutable(string exe, string probeArg)
     {
         var psi = new ProcessStartInfo(exe);
         psi.ArgumentList.Add(probeArg);
-        var run = RunToExit(psi, TimeSpan.FromSeconds(5));
+        // Generous because the first run of a tool on a cold machine is slow: on macOS `cc` is a shim that first resolves the toolchain.
+        var run = RunToExit(psi, TimeSpan.FromSeconds(60));
         return run is { ExitCode: 0 };
     }
     catch (Exception ex) when (ex is System.ComponentModel.Win32Exception or IOException)
