@@ -7,7 +7,7 @@ dotTUI is a from-scratch, dependency-free, cross-platform C# terminal UI framewo
 
 - **Dependency-free.** No third-party runtime NuGet packages. dotTUI is built entirely on the .NET base class library plus source-generated native interop to OS libraries (terminal I/O, audio output) and checked-in standards data (Unicode tables, CommonMark fixtures). It does not wrap Ratatui, OpenTUI, ncurses, Yoga, Skia or Tree-sitter.
 - **Modern .NET.** Targets `net10.0` with C# `14.0`.
-- **Cross-platform.** Written for Linux (glibc and musl), macOS and Windows, each on x64 and Arm64, under both the JIT and NativeAOT. What CI tests today is narrower. Every change runs the full suites under the JIT on Linux x64. Before a release, and on demand, a native lane runs the integration tests and a NativeAOT build on Linux (glibc and musl) and Windows, each on x64 and Arm64. The macOS lanes are not switched on yet, so macOS is untested in CI. The suite includes a smoke test under tmux and one over a loopback SSH session.
+- **Cross-platform.** Written for Linux (glibc and musl), macOS and Windows, each on x64 and Arm64, under both the JIT and NativeAOT. What CI tests today is narrower. Every change runs the full suites under the JIT on Linux x64. Before a release, and on demand, a native lane runs the integration tests and a NativeAOT build on Linux (glibc and musl), macOS and Windows, each on x64 and Arm64. The suite includes a smoke test under tmux and one over a loopback SSH session.
 - **MIT licensed.** Use it in open or closed source, commercial or not (see `LICENSE`). Want help building with dotTUI? Email Mark Pitt at [mark@dottui.net](mailto:mark@dottui.net).
 
 ## What it looks like

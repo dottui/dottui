@@ -7,6 +7,22 @@ between minor releases.
 
 ## [Unreleased]
 
+## [0.1.0-alpha.2] - 2026-11-30
+
+Packaging and documentation only: the libraries' code and public API are the same as in `0.1.0-alpha.1`.
+
+### Added
+- The nuget.org pictures and `eng/render-nuget-images.cjs`, which draws them.
+
+### Changed
+- The documentation's pages work from a keyboard and on a phone: a skip link, landmarks, a labelled search box, a sidebar toggle the keyboard can press, and long API names that wrap.
+- The API reference uses DocFX's modern template in dotTUI's colours, light and dark.
+
+### Fixed
+- The nuget.org page now shows the README properly. The packages carry their own plain Markdown README, `eng/NUGET-README.md`, with PNG pictures on raw.githubusercontent.com, because nuget.org shows raw HTML as text and does not show SVG or relative pictures.
+- The README's quick look example has a Quit button, so it can be left from the keyboard.
+- The guide's 404 page links resolve, and the print page has its own title.
+
 ## [0.1.0-alpha.1] - 2026-11-28
 
 The first public release. The packages are on nuget.org as pre-releases, and the API can still change before `1.0`.
@@ -27,5 +43,6 @@ The first public release. The packages are on nuget.org as pre-releases, and the
 - Control characters in drawn text are never sent to the terminal, so displayed text such as a file name cannot carry an escape sequence through.
 - An OBJ face with a great many corners is refused before triangulation, and decoded FFmpeg audio held in memory has a ceiling.
 
-[Unreleased]: https://github.com/dottui/dottui/compare/v0.1.0-alpha.1...HEAD
+[Unreleased]: https://github.com/dottui/dottui/compare/v0.1.0-alpha.2...HEAD
+[0.1.0-alpha.2]: https://github.com/dottui/dottui/compare/v0.1.0-alpha.1...v0.1.0-alpha.2
 [0.1.0-alpha.1]: https://github.com/dottui/dottui/releases/tag/v0.1.0-alpha.1

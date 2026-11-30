@@ -1,6 +1,6 @@
 # DotTui API Reference
 
-This reference is generated directly from the `///` XML doc comments in [`src/`](https://github.com/dottui/dottui/tree/main/src) — the same comments that ship in the NuGet packages' `.xml` files and surface in your IDE's IntelliSense.
+This reference is generated directly from the `///` XML doc comments in [`src/`](https://github.com/dottui/dottui/tree/main/src), the same comments that ship in the NuGet packages' `.xml` files and surface in your IDE's IntelliSense.
 
 | Package | Namespace | Covers |
 |---|---|---|

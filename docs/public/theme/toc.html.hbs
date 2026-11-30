@@ -1,0 +1,31 @@
+{{!-- dotTUI: mdBook 0.5.4's toc.html.hbs, the sidebar shown in a frame when JavaScript is off, with a title, a main landmark and a hidden heading. Re-copy from mdBook when the pinned mdBook version changes. --}}
+<!DOCTYPE HTML>
+<html lang="{{ language }}" class="{{ default_theme }}" dir="{{ text_direction }}">
+    <head>
+        <meta charset="UTF-8">
+        <title>Table of contents - dotTUI</title>
+        <meta name="robots" content="noindex">
+        {{#if base_url}}
+        <base href="{{ base_url }}">
+        {{/if}}
+        {{> head}}
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+        <link rel="stylesheet" href="{{ resource "css/variables.css" }}">
+        <link rel="stylesheet" href="{{ resource "css/general.css" }}">
+        <link rel="stylesheet" href="{{ resource "css/chrome.css" }}">
+        {{#if print_enable}}
+        <link rel="stylesheet" href="{{ resource "css/print.css" }}" media="print">
+        {{/if}}
+        <link rel="stylesheet" href="{{ resource "fonts/fonts.css" }}">
+        {{#each additional_css}}
+        <link rel="stylesheet" href="{{ resource this }}">
+        {{/each}}
+    </head>
+    <body class="sidebar-iframe-inner">
+        <main>
+            <h1 class="visually-hidden">Table of contents</h1>
+            {{#toc}}{{/toc}}
+        </main>
+    </body>
+</html>

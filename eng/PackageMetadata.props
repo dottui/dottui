@@ -1,6 +1,6 @@
 <Project>
   <PropertyGroup>
-    <PackageVersion Condition="'$(PackageVersion)' == ''">0.1.0-alpha.1</PackageVersion>
+    <PackageVersion Condition="'$(PackageVersion)' == ''">0.1.0-alpha.2</PackageVersion>
     <!-- Keep the assembly and informational versions in step with the package, so consumers can read it at runtime. -->
     <Version Condition="'$(Version)' == ''">$(PackageVersion)</Version>
     <Authors>Mark Pitt</Authors>
@@ -37,10 +37,23 @@
     <AdditionalFiles Include="$(MSBuildProjectDirectory)/PublicAPI.Unshipped.txt" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="$(MSBuildThisFileDirectory)../README.md" Pack="true" PackagePath="\" Visible="false" />
     <None Include="$(MSBuildThisFileDirectory)icon.png" Pack="true" PackagePath="\" Visible="false" />
     <!-- The licences and the third-party notices travel in every package; eng/check-package-contents.py checks it. -->
     <None Include="$(MSBuildThisFileDirectory)../LICENSE" Pack="true" PackagePath="\" Visible="false" />
     <None Include="$(MSBuildThisFileDirectory)../THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="\" Visible="false" />
   </ItemGroup>
+  <!-- nuget.org shows raw HTML as text, cannot resolve relative paths and does not show SVG, so the packages
+       carry their own README: eng/NUGET-README.md, plain Markdown whose pictures are PNGs on
+       raw.githubusercontent.com. {{version}} in it becomes the package version, so each package's links
+       point at the tag it was published from. eng/check-package-contents.py checks the result. -->
+  <Target Name="DotTuiPackageReadme" BeforeTargets="_GetPackageFiles">
+    <PropertyGroup>
+      <_DotTuiPackageReadme>$(BaseIntermediateOutputPath)package-readme/README.md</_DotTuiPackageReadme>
+      <_DotTuiPackageReadmeText>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)NUGET-README.md').Replace('{{version}}', '$(PackageVersion)'))</_DotTuiPackageReadmeText>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(_DotTuiPackageReadme)" Lines="$([MSBuild]::Escape('$(_DotTuiPackageReadmeText)'))" Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <None Include="$(_DotTuiPackageReadme)" Pack="true" PackagePath="\README.md" Visible="false" />
+    </ItemGroup>
+  </Target>
 </Project>

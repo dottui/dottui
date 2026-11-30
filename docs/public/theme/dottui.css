@@ -460,3 +460,36 @@ h1.wordmark { margin: 0 0 1.5em; line-height: 0; }
 .wordmark-for-dark { display: none; }
 .coal .wordmark-for-light, .ayu .wordmark-for-light, .navy .wordmark-for-light { display: none; }
 .coal .wordmark-for-dark, .ayu .wordmark-for-dark, .navy .wordmark-for-dark { display: inline; }
+
+/* ---- Keyboard ----------------------------------------------------------------------------- */
+
+.skip-link {
+    position: absolute;
+    left: 8px;
+    top: -100px;
+    z-index: 200;
+    padding: 8px 16px;
+    background: var(--dt-surface);
+    color: var(--dt-accent);
+    border: 2px solid currentColor;
+}
+.skip-link:focus { top: 8px; }
+#mdbook-main:focus { outline: none; }
+
+/* Nothing that takes focus ends up under the sticky bar. */
+html { scroll-padding-top: calc(var(--menu-bar-height) + 8px); }
+
+pre > code:focus-visible,
+.table-wrapper:focus-visible {
+    outline: 2px solid var(--dt-accent);
+    outline-offset: 2px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
