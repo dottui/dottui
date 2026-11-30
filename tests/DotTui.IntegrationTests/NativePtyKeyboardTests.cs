@@ -69,10 +69,14 @@ public sealed class NativePtyKeyboardTests
         return candidate;
     }
 
+    /// <summary>The release of the quit key: the report that arrives after the flags are popped.</summary>
+    private const string StrayReport = Esc + "[113;1:3u";
+
     private static async Task<(string HostExit, string Left, string Output)> RunAsync(string kittyFlags, bool drain)
     {
-        // After the host exits, the shell reads whatever is still waiting on its terminal and prints it in caret notation.
-        var script = $"'{TestHostPath()}'; echo \"HOST_EXIT=$?\"; IFS= read -r -t 2 -n 16 left; echo \"LEFT=[$(printf %s \"$left\" | cat -v)]\"";
+        // After the host exits, the shell reads whatever is still waiting on its terminal and prints it in caret notation. It asks for exactly the report's length: macOS has bash 3.2, which drops a
+        // partial read when `read -t` times out (bash 4.0 and later keep it), so asking for more would show an empty result whether or not the report was there.
+        var script = $"'{TestHostPath()}'; echo \"HOST_EXIT=$?\"; IFS= read -r -t 2 -n {StrayReport.Length} left; echo \"LEFT=[$(printf %s \"$left\" | cat -v)]\"";
         var environment = new Dictionary<string, string?> { ["DOTTUI_TESTHOST_KITTY_FLAGS"] = kittyFlags };
         if (!drain) environment["DOTTUI_TESTHOST_EXIT_DRAIN"] = "none";
         await using var process = PseudoTerminalProcess.Start(new PtyStartInfo("/bin/bash", ["-c", script], new Size(80, 24)) { Environment = environment });
@@ -91,7 +95,7 @@ public sealed class NativePtyKeyboardTests
         await process.Stream.WriteAsync(Encoding.ASCII.GetBytes($"{Esc}[113;1:1u"));
         await capture.WaitForAsync($"{Esc}[<u");
         await Task.Delay(20);
-        await process.Stream.WriteAsync(Encoding.ASCII.GetBytes($"{Esc}[113;1:3u"));
+        await process.Stream.WriteAsync(Encoding.ASCII.GetBytes(StrayReport));
 
         await process.WaitForExitAsync().WaitAsync(Patience);
         await capture.Completed.WaitAsync(Patience);

@@ -21,9 +21,8 @@ internal static class ProcessGroup
         }
         if (OperatingSystem.IsMacOS())
         {
-            if (DarwinNative.kill(0, DarwinNative.SigStop) != 0) return false;
-            DarwinNative.raise(DarwinNative.SigStop);
-            return true;
+            // One stop only. A second one raised on this thread fires after the continue, and the job stops again as soon as the user runs fg.
+            return DarwinNative.kill(0, DarwinNative.SigStop) == 0;
         }
         return false;
     }
