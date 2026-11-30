@@ -1,0 +1,766 @@
+#nullable enable
+DotTui.Documents.BasicSyntaxHighlighter
+DotTui.Documents.BasicSyntaxHighlighter.BasicSyntaxHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.BasicSyntaxHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.CSharpHighlighter
+DotTui.Documents.CSharpHighlighter.CSharpHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.CSharpHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.CodeView
+DotTui.Documents.CodeView.CodeView(string! source, DotTui.Editing.ISyntaxHighlighter? highlighter = null) -> void
+DotTui.Documents.CodeView.Highlighter.get -> DotTui.Editing.ISyntaxHighlighter!
+DotTui.Documents.CodeView.Render(DotTui.Rect area, scoped ref DotTui.CellBuffer buffer) -> void
+DotTui.Documents.CodeView.Source.get -> string!
+DotTui.Documents.CodeView.Theme.get -> DotTui.Styling.Theme?
+DotTui.Documents.CodeView.Theme.init -> void
+DotTui.Documents.CommonMarkParser
+DotTui.Documents.CssHighlighter
+DotTui.Documents.CssHighlighter.CssHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.CssHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.DiffFile
+DotTui.Documents.DiffFile.<Clone>$() -> DotTui.Documents.DiffFile!
+DotTui.Documents.DiffFile.Deconstruct(out string? OldPath, out string? NewPath, out System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffHunk!>! Hunks) -> void
+DotTui.Documents.DiffFile.DiffFile(string? OldPath, string? NewPath, System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffHunk!>! Hunks) -> void
+DotTui.Documents.DiffFile.Equals(DotTui.Documents.DiffFile? other) -> bool
+DotTui.Documents.DiffFile.Hunks.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffHunk!>!
+DotTui.Documents.DiffFile.Hunks.init -> void
+DotTui.Documents.DiffFile.NewPath.get -> string?
+DotTui.Documents.DiffFile.NewPath.init -> void
+DotTui.Documents.DiffFile.OldPath.get -> string?
+DotTui.Documents.DiffFile.OldPath.init -> void
+DotTui.Documents.DiffHunk
+DotTui.Documents.DiffHunk.<Clone>$() -> DotTui.Documents.DiffHunk!
+DotTui.Documents.DiffHunk.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffLine!>! Lines, out bool IsCoarse, out int OldStart, out int OldCount, out int NewStart, out int NewCount) -> void
+DotTui.Documents.DiffHunk.DiffHunk(System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffLine!>! Lines, bool IsCoarse = false, int OldStart = 0, int OldCount = 0, int NewStart = 0, int NewCount = 0) -> void
+DotTui.Documents.DiffHunk.Equals(DotTui.Documents.DiffHunk? other) -> bool
+DotTui.Documents.DiffHunk.IsCoarse.get -> bool
+DotTui.Documents.DiffHunk.IsCoarse.init -> void
+DotTui.Documents.DiffHunk.Lines.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffLine!>!
+DotTui.Documents.DiffHunk.Lines.init -> void
+DotTui.Documents.DiffHunk.NewCount.get -> int
+DotTui.Documents.DiffHunk.NewCount.init -> void
+DotTui.Documents.DiffHunk.NewStart.get -> int
+DotTui.Documents.DiffHunk.NewStart.init -> void
+DotTui.Documents.DiffHunk.OldCount.get -> int
+DotTui.Documents.DiffHunk.OldCount.init -> void
+DotTui.Documents.DiffHunk.OldStart.get -> int
+DotTui.Documents.DiffHunk.OldStart.init -> void
+DotTui.Documents.DiffLine
+DotTui.Documents.DiffLine.<Clone>$() -> DotTui.Documents.DiffLine!
+DotTui.Documents.DiffLine.Changes.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.IntralineSpan>?
+DotTui.Documents.DiffLine.Changes.init -> void
+DotTui.Documents.DiffLine.Deconstruct(out string! Text, out char Kind, out System.Collections.Generic.IReadOnlyList<DotTui.Documents.IntralineSpan>? Changes, out bool NoNewlineAtEnd) -> void
+DotTui.Documents.DiffLine.DiffLine(string! Text, char Kind, System.Collections.Generic.IReadOnlyList<DotTui.Documents.IntralineSpan>? Changes = null, bool NoNewlineAtEnd = false) -> void
+DotTui.Documents.DiffLine.Equals(DotTui.Documents.DiffLine? other) -> bool
+DotTui.Documents.DiffLine.Kind.get -> char
+DotTui.Documents.DiffLine.Kind.init -> void
+DotTui.Documents.DiffLine.NoNewlineAtEnd.get -> bool
+DotTui.Documents.DiffLine.NoNewlineAtEnd.init -> void
+DotTui.Documents.DiffLine.Text.get -> string!
+DotTui.Documents.DiffLine.Text.init -> void
+DotTui.Documents.DiffOptions
+DotTui.Documents.DiffOptions.<Clone>$() -> DotTui.Documents.DiffOptions!
+DotTui.Documents.DiffOptions.ContextLines.get -> int
+DotTui.Documents.DiffOptions.ContextLines.init -> void
+DotTui.Documents.DiffOptions.DiffOptions() -> void
+DotTui.Documents.DiffOptions.Equals(DotTui.Documents.DiffOptions? other) -> bool
+DotTui.Documents.DiffOptions.MaxWork.get -> int
+DotTui.Documents.DiffOptions.MaxWork.init -> void
+DotTui.Documents.DiffParseException
+DotTui.Documents.DiffParseException.DiffParseException(int lineNumber, string! message) -> void
+DotTui.Documents.DiffParseException.LineNumber.get -> int
+DotTui.Documents.DiffView
+DotTui.Documents.DiffView.DiffView(System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffHunk!>! hunks) -> void
+DotTui.Documents.DiffView.Hunks.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffHunk!>!
+DotTui.Documents.DiffView.Render(DotTui.Rect area, scoped ref DotTui.CellBuffer buffer) -> void
+DotTui.Documents.DiffView.SideBySide.get -> bool
+DotTui.Documents.DiffView.SideBySide.init -> void
+DotTui.Documents.IMarkdownBlockExtension
+DotTui.Documents.IMarkdownBlockExtension.TryParse(System.ReadOnlySpan<char> s, bool atEnd, out int consumed, out DotTui.Documents.MarkdownCustomBlock? node) -> bool
+DotTui.Documents.IMarkdownInlineExtension
+DotTui.Documents.IMarkdownInlineExtension.Trigger.get -> char
+DotTui.Documents.IMarkdownInlineExtension.TryParse(System.ReadOnlySpan<char> s, bool atEnd, out int consumed, out DotTui.Documents.MarkdownCustomInline? node) -> bool
+DotTui.Documents.IMarkdownTransformer
+DotTui.Documents.IMarkdownTransformer.Transform(string! markdown, DotTui.Documents.MarkdownTransformContext context) -> string!
+DotTui.Documents.IncrementalMarkdownParser
+DotTui.Documents.IncrementalMarkdownParser.Append(System.ReadOnlySpan<char> chunk) -> void
+DotTui.Documents.IncrementalMarkdownParser.Complete() -> void
+DotTui.Documents.IncrementalMarkdownParser.Document.get -> DotTui.Documents.MarkdownDocument!
+DotTui.Documents.IncrementalMarkdownParser.IncrementalMarkdownParser(DotTui.Documents.MarkdownParseOptions? options = null) -> void
+DotTui.Documents.IncrementalMarkdownParser.ReparsedFromOffset.get -> int
+DotTui.Documents.IncrementalMarkdownParser.Source.get -> string!
+DotTui.Documents.IntralineSpan
+DotTui.Documents.IntralineSpan.Deconstruct(out int Start, out int Length) -> void
+DotTui.Documents.IntralineSpan.Equals(DotTui.Documents.IntralineSpan other) -> bool
+DotTui.Documents.IntralineSpan.IntralineSpan() -> void
+DotTui.Documents.IntralineSpan.IntralineSpan(int Start, int Length) -> void
+DotTui.Documents.IntralineSpan.Length.get -> int
+DotTui.Documents.IntralineSpan.Length.init -> void
+DotTui.Documents.IntralineSpan.Start.get -> int
+DotTui.Documents.IntralineSpan.Start.init -> void
+DotTui.Documents.JavaScriptHighlighter
+DotTui.Documents.JavaScriptHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.JavaScriptHighlighter.JavaScriptHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.JsonHighlighter
+DotTui.Documents.JsonHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.JsonHighlighter.JsonHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.LineNumberGutter
+DotTui.Documents.LineNumberGutter.FirstLine.get -> int
+DotTui.Documents.LineNumberGutter.FirstLine.init -> void
+DotTui.Documents.LineNumberGutter.LineCount.get -> int
+DotTui.Documents.LineNumberGutter.LineCount.init -> void
+DotTui.Documents.LineNumberGutter.LineNumberGutter() -> void
+DotTui.Documents.LineNumberGutter.Render(DotTui.Rect area, scoped ref DotTui.CellBuffer buffer) -> void
+DotTui.Documents.LinkDisplay
+DotTui.Documents.LinkDisplay.Osc8 = 0 -> DotTui.Documents.LinkDisplay
+DotTui.Documents.LinkDisplay.UrlAfterText = 1 -> DotTui.Documents.LinkDisplay
+DotTui.Documents.LinkReference
+DotTui.Documents.LinkReference.<Clone>$() -> DotTui.Documents.LinkReference!
+DotTui.Documents.LinkReference.Deconstruct(out string! Label, out string! Destination, out string? Title) -> void
+DotTui.Documents.LinkReference.Destination.get -> string!
+DotTui.Documents.LinkReference.Destination.init -> void
+DotTui.Documents.LinkReference.Equals(DotTui.Documents.LinkReference? other) -> bool
+DotTui.Documents.LinkReference.Label.get -> string!
+DotTui.Documents.LinkReference.Label.init -> void
+DotTui.Documents.LinkReference.LinkReference(string! Label, string! Destination, string? Title) -> void
+DotTui.Documents.LinkReference.Title.get -> string?
+DotTui.Documents.LinkReference.Title.init -> void
+DotTui.Documents.MarkdownAutolink
+DotTui.Documents.MarkdownAutolink.Deconstruct(out string! Destination, out bool IsEmail) -> void
+DotTui.Documents.MarkdownAutolink.Destination.get -> string!
+DotTui.Documents.MarkdownAutolink.Destination.init -> void
+DotTui.Documents.MarkdownAutolink.Equals(DotTui.Documents.MarkdownAutolink? other) -> bool
+DotTui.Documents.MarkdownAutolink.IsEmail.get -> bool
+DotTui.Documents.MarkdownAutolink.IsEmail.init -> void
+DotTui.Documents.MarkdownAutolink.MarkdownAutolink(string! Destination, bool IsEmail) -> void
+DotTui.Documents.MarkdownBlock
+DotTui.Documents.MarkdownBlock.MarkdownBlock() -> void
+DotTui.Documents.MarkdownBlock.MarkdownBlock(DotTui.Documents.MarkdownBlock! original) -> void
+DotTui.Documents.MarkdownBlockQuote
+DotTui.Documents.MarkdownBlockQuote.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>!
+DotTui.Documents.MarkdownBlockQuote.Children.init -> void
+DotTui.Documents.MarkdownBlockQuote.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>! Children) -> void
+DotTui.Documents.MarkdownBlockQuote.Equals(DotTui.Documents.MarkdownBlockQuote? other) -> bool
+DotTui.Documents.MarkdownBlockQuote.MarkdownBlockQuote(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>! Children) -> void
+DotTui.Documents.MarkdownBlockRenderer
+DotTui.Documents.MarkdownBlockRenderer.BaseStyle.get -> DotTui.Style
+DotTui.Documents.MarkdownBlockRenderer.BaseStyle.init -> void
+DotTui.Documents.MarkdownBlockRenderer.CodeHighlighter.get -> DotTui.Editing.ISyntaxHighlighterProvider?
+DotTui.Documents.MarkdownBlockRenderer.Layout.get -> DotTui.Documents.MarkdownLayout!
+DotTui.Documents.MarkdownBlockRenderer.MarkdownBlockRenderer(DotTui.Documents.MarkdownStyles! styles, DotTui.Documents.MarkdownLayout? layout = null, DotTui.Editing.ISyntaxHighlighterProvider? code = null, DotTui.Documents.MarkdownRendererOptions? options = null) -> void
+DotTui.Documents.MarkdownBlockRenderer.Options.get -> DotTui.Documents.MarkdownRendererOptions!
+DotTui.Documents.MarkdownBlockRenderer.Render(DotTui.Documents.MarkdownDocument! document, int width) -> System.Collections.Generic.IReadOnlyList<DotTui.StyledText!>!
+DotTui.Documents.MarkdownBlockRenderer.Render(string! markdown, int width, bool isStreaming = false) -> System.Collections.Generic.IReadOnlyList<DotTui.StyledText!>!
+DotTui.Documents.MarkdownBlockRenderer.Styles.get -> DotTui.Documents.MarkdownStyles!
+DotTui.Documents.MarkdownBlockRenderer.Tag.get -> object?
+DotTui.Documents.MarkdownBlockRenderer.Tag.init -> void
+DotTui.Documents.MarkdownCodeBlock
+DotTui.Documents.MarkdownCodeBlock.Code.get -> string!
+DotTui.Documents.MarkdownCodeBlock.Code.init -> void
+DotTui.Documents.MarkdownCodeBlock.Deconstruct(out string? Info, out string! Code, out bool Fenced) -> void
+DotTui.Documents.MarkdownCodeBlock.Equals(DotTui.Documents.MarkdownCodeBlock? other) -> bool
+DotTui.Documents.MarkdownCodeBlock.Fenced.get -> bool
+DotTui.Documents.MarkdownCodeBlock.Fenced.init -> void
+DotTui.Documents.MarkdownCodeBlock.Info.get -> string?
+DotTui.Documents.MarkdownCodeBlock.Info.init -> void
+DotTui.Documents.MarkdownCodeBlock.MarkdownCodeBlock(string? Info, string! Code, bool Fenced) -> void
+DotTui.Documents.MarkdownCodeSpan
+DotTui.Documents.MarkdownCodeSpan.Code.get -> string!
+DotTui.Documents.MarkdownCodeSpan.Code.init -> void
+DotTui.Documents.MarkdownCodeSpan.Deconstruct(out string! Code) -> void
+DotTui.Documents.MarkdownCodeSpan.Equals(DotTui.Documents.MarkdownCodeSpan? other) -> bool
+DotTui.Documents.MarkdownCodeSpan.MarkdownCodeSpan(string! Code) -> void
+DotTui.Documents.MarkdownContent
+DotTui.Documents.MarkdownContent.Append(string! chunk) -> void
+DotTui.Documents.MarkdownContent.CodeHighlighter.get -> DotTui.Editing.ISyntaxHighlighterProvider?
+DotTui.Documents.MarkdownContent.CodeHighlighter.init -> void
+DotTui.Documents.MarkdownContent.IsStreaming.get -> bool
+DotTui.Documents.MarkdownContent.IsStreaming.set -> void
+DotTui.Documents.MarkdownContent.Layout.get -> DotTui.Documents.MarkdownLayout?
+DotTui.Documents.MarkdownContent.Layout.init -> void
+DotTui.Documents.MarkdownContent.Markdown.get -> string!
+DotTui.Documents.MarkdownContent.Markdown.set -> void
+DotTui.Documents.MarkdownContent.MarkdownContent() -> void
+DotTui.Documents.MarkdownContent.Renderer.get -> DotTui.Documents.MarkdownBlockRenderer?
+DotTui.Documents.MarkdownContent.Renderer.init -> void
+DotTui.Documents.MarkdownContent.RendererOptions.get -> DotTui.Documents.MarkdownRendererOptions?
+DotTui.Documents.MarkdownContent.RendererOptions.init -> void
+DotTui.Documents.MarkdownCustomBlock
+DotTui.Documents.MarkdownCustomBlock.Deconstruct(out string! Kind, out string! Raw, out string! Text, out bool Pending) -> void
+DotTui.Documents.MarkdownCustomBlock.Equals(DotTui.Documents.MarkdownCustomBlock? other) -> bool
+DotTui.Documents.MarkdownCustomBlock.Kind.get -> string!
+DotTui.Documents.MarkdownCustomBlock.Kind.init -> void
+DotTui.Documents.MarkdownCustomBlock.MarkdownCustomBlock(string! Kind, string! Raw, string! Text, bool Pending) -> void
+DotTui.Documents.MarkdownCustomBlock.Pending.get -> bool
+DotTui.Documents.MarkdownCustomBlock.Pending.init -> void
+DotTui.Documents.MarkdownCustomBlock.Raw.get -> string!
+DotTui.Documents.MarkdownCustomBlock.Raw.init -> void
+DotTui.Documents.MarkdownCustomBlock.Text.get -> string!
+DotTui.Documents.MarkdownCustomBlock.Text.init -> void
+DotTui.Documents.MarkdownCustomInline
+DotTui.Documents.MarkdownCustomInline.Deconstruct(out string! Kind, out string! Raw, out string! Text, out bool Pending) -> void
+DotTui.Documents.MarkdownCustomInline.Equals(DotTui.Documents.MarkdownCustomInline? other) -> bool
+DotTui.Documents.MarkdownCustomInline.Kind.get -> string!
+DotTui.Documents.MarkdownCustomInline.Kind.init -> void
+DotTui.Documents.MarkdownCustomInline.MarkdownCustomInline(string! Kind, string! Raw, string! Text, bool Pending) -> void
+DotTui.Documents.MarkdownCustomInline.Pending.get -> bool
+DotTui.Documents.MarkdownCustomInline.Pending.init -> void
+DotTui.Documents.MarkdownCustomInline.Raw.get -> string!
+DotTui.Documents.MarkdownCustomInline.Raw.init -> void
+DotTui.Documents.MarkdownCustomInline.Text.get -> string!
+DotTui.Documents.MarkdownCustomInline.Text.init -> void
+DotTui.Documents.MarkdownCustomRenderer
+DotTui.Documents.MarkdownDocument
+DotTui.Documents.MarkdownDocument.<Clone>$() -> DotTui.Documents.MarkdownDocument!
+DotTui.Documents.MarkdownDocument.BlockSpans.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownSourceSpan>!
+DotTui.Documents.MarkdownDocument.BlockSpans.init -> void
+DotTui.Documents.MarkdownDocument.Blocks.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>!
+DotTui.Documents.MarkdownDocument.Blocks.init -> void
+DotTui.Documents.MarkdownDocument.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>! Blocks, out System.Collections.Generic.IReadOnlyDictionary<string!, DotTui.Documents.LinkReference!>! References) -> void
+DotTui.Documents.MarkdownDocument.Equals(DotTui.Documents.MarkdownDocument? other) -> bool
+DotTui.Documents.MarkdownDocument.MarkdownDocument(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>! Blocks, System.Collections.Generic.IReadOnlyDictionary<string!, DotTui.Documents.LinkReference!>! References) -> void
+DotTui.Documents.MarkdownDocument.References.get -> System.Collections.Generic.IReadOnlyDictionary<string!, DotTui.Documents.LinkReference!>!
+DotTui.Documents.MarkdownDocument.References.init -> void
+DotTui.Documents.MarkdownEmphasis
+DotTui.Documents.MarkdownEmphasis.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!
+DotTui.Documents.MarkdownEmphasis.Children.init -> void
+DotTui.Documents.MarkdownEmphasis.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownEmphasis.Equals(DotTui.Documents.MarkdownEmphasis? other) -> bool
+DotTui.Documents.MarkdownEmphasis.MarkdownEmphasis(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownHeading
+DotTui.Documents.MarkdownHeading.Deconstruct(out int Level, out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Inlines) -> void
+DotTui.Documents.MarkdownHeading.Equals(DotTui.Documents.MarkdownHeading? other) -> bool
+DotTui.Documents.MarkdownHeading.Inlines.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!
+DotTui.Documents.MarkdownHeading.Inlines.init -> void
+DotTui.Documents.MarkdownHeading.Level.get -> int
+DotTui.Documents.MarkdownHeading.Level.init -> void
+DotTui.Documents.MarkdownHeading.MarkdownHeading(int Level, System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Inlines) -> void
+DotTui.Documents.MarkdownHighlighter
+DotTui.Documents.MarkdownHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.MarkdownHighlighter.MarkdownHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.MarkdownHtmlBlock
+DotTui.Documents.MarkdownHtmlBlock.Deconstruct(out string! Html) -> void
+DotTui.Documents.MarkdownHtmlBlock.Equals(DotTui.Documents.MarkdownHtmlBlock? other) -> bool
+DotTui.Documents.MarkdownHtmlBlock.Html.get -> string!
+DotTui.Documents.MarkdownHtmlBlock.Html.init -> void
+DotTui.Documents.MarkdownHtmlBlock.MarkdownHtmlBlock(string! Html) -> void
+DotTui.Documents.MarkdownImage
+DotTui.Documents.MarkdownImage.AltText.get -> string!
+DotTui.Documents.MarkdownImage.AltText.init -> void
+DotTui.Documents.MarkdownImage.Deconstruct(out string! Destination, out string? Title, out string! AltText) -> void
+DotTui.Documents.MarkdownImage.Destination.get -> string!
+DotTui.Documents.MarkdownImage.Destination.init -> void
+DotTui.Documents.MarkdownImage.Equals(DotTui.Documents.MarkdownImage? other) -> bool
+DotTui.Documents.MarkdownImage.MarkdownImage(string! Destination, string? Title, string! AltText) -> void
+DotTui.Documents.MarkdownImage.Title.get -> string?
+DotTui.Documents.MarkdownImage.Title.init -> void
+DotTui.Documents.MarkdownInline
+DotTui.Documents.MarkdownInline.MarkdownInline() -> void
+DotTui.Documents.MarkdownInline.MarkdownInline(DotTui.Documents.MarkdownInline! original) -> void
+DotTui.Documents.MarkdownLayout
+DotTui.Documents.MarkdownLayout.<Clone>$() -> DotTui.Documents.MarkdownLayout!
+DotTui.Documents.MarkdownLayout.BlankLineAfterBlocks.get -> bool
+DotTui.Documents.MarkdownLayout.BlankLineAfterBlocks.init -> void
+DotTui.Documents.MarkdownLayout.Bullets.get -> System.Collections.Generic.IReadOnlyList<string!>?
+DotTui.Documents.MarkdownLayout.Bullets.init -> void
+DotTui.Documents.MarkdownLayout.CodeBlockIndent.get -> string!
+DotTui.Documents.MarkdownLayout.CodeBlockIndent.init -> void
+DotTui.Documents.MarkdownLayout.Equals(DotTui.Documents.MarkdownLayout? other) -> bool
+DotTui.Documents.MarkdownLayout.HeadingPrefixFromLevel.get -> int
+DotTui.Documents.MarkdownLayout.HeadingPrefixFromLevel.init -> void
+DotTui.Documents.MarkdownLayout.Links.get -> DotTui.Documents.LinkDisplay
+DotTui.Documents.MarkdownLayout.Links.init -> void
+DotTui.Documents.MarkdownLayout.MarkdownLayout() -> void
+DotTui.Documents.MarkdownLayout.NestedListIndent.get -> int
+DotTui.Documents.MarkdownLayout.NestedListIndent.init -> void
+DotTui.Documents.MarkdownLayout.PreserveBackslashEscapes.get -> bool
+DotTui.Documents.MarkdownLayout.PreserveBackslashEscapes.init -> void
+DotTui.Documents.MarkdownLayout.PreserveOrderedListMarkers.get -> bool
+DotTui.Documents.MarkdownLayout.PreserveOrderedListMarkers.init -> void
+DotTui.Documents.MarkdownLayout.PreserveSoftLineBreaks.get -> bool
+DotTui.Documents.MarkdownLayout.PreserveSoftLineBreaks.init -> void
+DotTui.Documents.MarkdownLayout.QuotePrefix.get -> string!
+DotTui.Documents.MarkdownLayout.QuotePrefix.init -> void
+DotTui.Documents.MarkdownLayout.RuleGlyph.get -> string!
+DotTui.Documents.MarkdownLayout.RuleGlyph.init -> void
+DotTui.Documents.MarkdownLayout.RuleMaxWidth.get -> int
+DotTui.Documents.MarkdownLayout.RuleMaxWidth.init -> void
+DotTui.Documents.MarkdownLayout.ShowCodeFences.get -> bool
+DotTui.Documents.MarkdownLayout.ShowCodeFences.init -> void
+DotTui.Documents.MarkdownLayout.TableMinColumnWidth.get -> int
+DotTui.Documents.MarkdownLayout.TableMinColumnWidth.init -> void
+DotTui.Documents.MarkdownLayout.TableRowDividers.get -> bool
+DotTui.Documents.MarkdownLayout.TableRowDividers.init -> void
+DotTui.Documents.MarkdownLimitException
+DotTui.Documents.MarkdownLimitException.MarkdownLimitException(string! message) -> void
+DotTui.Documents.MarkdownLineBreak
+DotTui.Documents.MarkdownLineBreak.Deconstruct(out bool Hard) -> void
+DotTui.Documents.MarkdownLineBreak.Equals(DotTui.Documents.MarkdownLineBreak? other) -> bool
+DotTui.Documents.MarkdownLineBreak.Hard.get -> bool
+DotTui.Documents.MarkdownLineBreak.Hard.init -> void
+DotTui.Documents.MarkdownLineBreak.MarkdownLineBreak(bool Hard) -> void
+DotTui.Documents.MarkdownLink
+DotTui.Documents.MarkdownLink.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!
+DotTui.Documents.MarkdownLink.Children.init -> void
+DotTui.Documents.MarkdownLink.Deconstruct(out string! Destination, out string? Title, out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownLink.Destination.get -> string!
+DotTui.Documents.MarkdownLink.Destination.init -> void
+DotTui.Documents.MarkdownLink.Equals(DotTui.Documents.MarkdownLink? other) -> bool
+DotTui.Documents.MarkdownLink.MarkdownLink(string! Destination, string? Title, System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownLink.Title.get -> string?
+DotTui.Documents.MarkdownLink.Title.init -> void
+DotTui.Documents.MarkdownList
+DotTui.Documents.MarkdownList.Deconstruct(out DotTui.Documents.MarkdownListKind Kind, out char Marker, out int Start, out bool Tight, out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownListItem!>! Items) -> void
+DotTui.Documents.MarkdownList.Equals(DotTui.Documents.MarkdownList? other) -> bool
+DotTui.Documents.MarkdownList.Items.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownListItem!>!
+DotTui.Documents.MarkdownList.Items.init -> void
+DotTui.Documents.MarkdownList.Kind.get -> DotTui.Documents.MarkdownListKind
+DotTui.Documents.MarkdownList.Kind.init -> void
+DotTui.Documents.MarkdownList.MarkdownList(DotTui.Documents.MarkdownListKind Kind, char Marker, int Start, bool Tight, System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownListItem!>! Items) -> void
+DotTui.Documents.MarkdownList.Marker.get -> char
+DotTui.Documents.MarkdownList.Marker.init -> void
+DotTui.Documents.MarkdownList.Start.get -> int
+DotTui.Documents.MarkdownList.Start.init -> void
+DotTui.Documents.MarkdownList.Tight.get -> bool
+DotTui.Documents.MarkdownList.Tight.init -> void
+DotTui.Documents.MarkdownListItem
+DotTui.Documents.MarkdownListItem.<Clone>$() -> DotTui.Documents.MarkdownListItem!
+DotTui.Documents.MarkdownListItem.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>!
+DotTui.Documents.MarkdownListItem.Children.init -> void
+DotTui.Documents.MarkdownListItem.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>! Children, out bool? TaskChecked) -> void
+DotTui.Documents.MarkdownListItem.Equals(DotTui.Documents.MarkdownListItem? other) -> bool
+DotTui.Documents.MarkdownListItem.MarkdownListItem(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownBlock!>! Children, bool? TaskChecked = null) -> void
+DotTui.Documents.MarkdownListItem.TaskChecked.get -> bool?
+DotTui.Documents.MarkdownListItem.TaskChecked.init -> void
+DotTui.Documents.MarkdownListKind
+DotTui.Documents.MarkdownListKind.Bullet = 0 -> DotTui.Documents.MarkdownListKind
+DotTui.Documents.MarkdownListKind.Ordered = 1 -> DotTui.Documents.MarkdownListKind
+DotTui.Documents.MarkdownNode
+DotTui.Documents.MarkdownNode.MarkdownNode() -> void
+DotTui.Documents.MarkdownNode.MarkdownNode(DotTui.Documents.MarkdownNode! original) -> void
+DotTui.Documents.MarkdownParagraph
+DotTui.Documents.MarkdownParagraph.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Inlines) -> void
+DotTui.Documents.MarkdownParagraph.Equals(DotTui.Documents.MarkdownParagraph? other) -> bool
+DotTui.Documents.MarkdownParagraph.Inlines.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!
+DotTui.Documents.MarkdownParagraph.Inlines.init -> void
+DotTui.Documents.MarkdownParagraph.MarkdownParagraph(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Inlines) -> void
+DotTui.Documents.MarkdownParseOptions
+DotTui.Documents.MarkdownParseOptions.<Clone>$() -> DotTui.Documents.MarkdownParseOptions!
+DotTui.Documents.MarkdownParseOptions.BlockExtensions.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.IMarkdownBlockExtension!>?
+DotTui.Documents.MarkdownParseOptions.BlockExtensions.init -> void
+DotTui.Documents.MarkdownParseOptions.Equals(DotTui.Documents.MarkdownParseOptions? other) -> bool
+DotTui.Documents.MarkdownParseOptions.Gfm.get -> bool
+DotTui.Documents.MarkdownParseOptions.Gfm.init -> void
+DotTui.Documents.MarkdownParseOptions.InlineExtensions.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.IMarkdownInlineExtension!>?
+DotTui.Documents.MarkdownParseOptions.InlineExtensions.init -> void
+DotTui.Documents.MarkdownParseOptions.MarkdownParseOptions() -> void
+DotTui.Documents.MarkdownParseOptions.MaxInputBytes.get -> int
+DotTui.Documents.MarkdownParseOptions.MaxInputBytes.init -> void
+DotTui.Documents.MarkdownParseOptions.MaxLinkTargetBytes.get -> int
+DotTui.Documents.MarkdownParseOptions.MaxLinkTargetBytes.init -> void
+DotTui.Documents.MarkdownParseOptions.MaxNestingDepth.get -> int
+DotTui.Documents.MarkdownParseOptions.MaxNestingDepth.init -> void
+DotTui.Documents.MarkdownParseOptions.StrictStrikethrough.get -> bool
+DotTui.Documents.MarkdownParseOptions.StrictStrikethrough.init -> void
+DotTui.Documents.MarkdownRawHtml
+DotTui.Documents.MarkdownRawHtml.Deconstruct(out string! Html) -> void
+DotTui.Documents.MarkdownRawHtml.Equals(DotTui.Documents.MarkdownRawHtml? other) -> bool
+DotTui.Documents.MarkdownRawHtml.Html.get -> string!
+DotTui.Documents.MarkdownRawHtml.Html.init -> void
+DotTui.Documents.MarkdownRawHtml.MarkdownRawHtml(string! Html) -> void
+DotTui.Documents.MarkdownRendererOptions
+DotTui.Documents.MarkdownRendererOptions.<Clone>$() -> DotTui.Documents.MarkdownRendererOptions!
+DotTui.Documents.MarkdownRendererOptions.CustomRenderer.get -> DotTui.Documents.MarkdownCustomRenderer?
+DotTui.Documents.MarkdownRendererOptions.CustomRenderer.init -> void
+DotTui.Documents.MarkdownRendererOptions.Equals(DotTui.Documents.MarkdownRendererOptions? other) -> bool
+DotTui.Documents.MarkdownRendererOptions.MarkdownRendererOptions() -> void
+DotTui.Documents.MarkdownRendererOptions.Parse.get -> DotTui.Documents.MarkdownParseOptions?
+DotTui.Documents.MarkdownRendererOptions.Parse.init -> void
+DotTui.Documents.MarkdownRendererOptions.Transformers.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.IMarkdownTransformer!>?
+DotTui.Documents.MarkdownRendererOptions.Transformers.init -> void
+DotTui.Documents.MarkdownSourceSpan
+DotTui.Documents.MarkdownSourceSpan.Deconstruct(out int Start, out int Length) -> void
+DotTui.Documents.MarkdownSourceSpan.End.get -> int
+DotTui.Documents.MarkdownSourceSpan.Equals(DotTui.Documents.MarkdownSourceSpan other) -> bool
+DotTui.Documents.MarkdownSourceSpan.Length.get -> int
+DotTui.Documents.MarkdownSourceSpan.Length.init -> void
+DotTui.Documents.MarkdownSourceSpan.MarkdownSourceSpan() -> void
+DotTui.Documents.MarkdownSourceSpan.MarkdownSourceSpan(int Start, int Length) -> void
+DotTui.Documents.MarkdownSourceSpan.Start.get -> int
+DotTui.Documents.MarkdownSourceSpan.Start.init -> void
+DotTui.Documents.MarkdownStrikethrough
+DotTui.Documents.MarkdownStrikethrough.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!
+DotTui.Documents.MarkdownStrikethrough.Children.init -> void
+DotTui.Documents.MarkdownStrikethrough.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownStrikethrough.Equals(DotTui.Documents.MarkdownStrikethrough? other) -> bool
+DotTui.Documents.MarkdownStrikethrough.MarkdownStrikethrough(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownStrong
+DotTui.Documents.MarkdownStrong.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!
+DotTui.Documents.MarkdownStrong.Children.init -> void
+DotTui.Documents.MarkdownStrong.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownStrong.Equals(DotTui.Documents.MarkdownStrong? other) -> bool
+DotTui.Documents.MarkdownStrong.MarkdownStrong(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! Children) -> void
+DotTui.Documents.MarkdownStyles
+DotTui.Documents.MarkdownStyles.<Clone>$() -> DotTui.Documents.MarkdownStyles!
+DotTui.Documents.MarkdownStyles.Bold.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Bold.init -> void
+DotTui.Documents.MarkdownStyles.Code.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Code.init -> void
+DotTui.Documents.MarkdownStyles.CodeBlock.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.CodeBlock.init -> void
+DotTui.Documents.MarkdownStyles.CodeBlockBorder.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.CodeBlockBorder.init -> void
+DotTui.Documents.MarkdownStyles.Deconstruct(out DotTui.StylePatch Text, out DotTui.StylePatch Heading, out DotTui.StylePatch Heading1, out DotTui.StylePatch Link, out DotTui.StylePatch LinkUrl, out DotTui.StylePatch Code, out DotTui.StylePatch CodeBlock, out DotTui.StylePatch CodeBlockBorder, out DotTui.StylePatch Quote, out DotTui.StylePatch QuoteBorder, out DotTui.StylePatch Rule, out DotTui.StylePatch ListBullet, out DotTui.StylePatch Bold, out DotTui.StylePatch Italic, out DotTui.StylePatch Strikethrough, out DotTui.StylePatch Underline, out DotTui.StylePatch TableBorder, out DotTui.StylePatch TableHeader, out DotTui.StylePatch TaskMarker) -> void
+DotTui.Documents.MarkdownStyles.Equals(DotTui.Documents.MarkdownStyles? other) -> bool
+DotTui.Documents.MarkdownStyles.Heading.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Heading.init -> void
+DotTui.Documents.MarkdownStyles.Heading1.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Heading1.init -> void
+DotTui.Documents.MarkdownStyles.Italic.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Italic.init -> void
+DotTui.Documents.MarkdownStyles.Link.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Link.init -> void
+DotTui.Documents.MarkdownStyles.LinkUrl.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.LinkUrl.init -> void
+DotTui.Documents.MarkdownStyles.ListBullet.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.ListBullet.init -> void
+DotTui.Documents.MarkdownStyles.MarkdownStyles(DotTui.StylePatch Text, DotTui.StylePatch Heading, DotTui.StylePatch Heading1, DotTui.StylePatch Link, DotTui.StylePatch LinkUrl, DotTui.StylePatch Code, DotTui.StylePatch CodeBlock, DotTui.StylePatch CodeBlockBorder, DotTui.StylePatch Quote, DotTui.StylePatch QuoteBorder, DotTui.StylePatch Rule, DotTui.StylePatch ListBullet, DotTui.StylePatch Bold, DotTui.StylePatch Italic, DotTui.StylePatch Strikethrough, DotTui.StylePatch Underline, DotTui.StylePatch TableBorder, DotTui.StylePatch TableHeader, DotTui.StylePatch TaskMarker) -> void
+DotTui.Documents.MarkdownStyles.Quote.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Quote.init -> void
+DotTui.Documents.MarkdownStyles.QuoteBorder.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.QuoteBorder.init -> void
+DotTui.Documents.MarkdownStyles.Rule.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Rule.init -> void
+DotTui.Documents.MarkdownStyles.Strikethrough.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Strikethrough.init -> void
+DotTui.Documents.MarkdownStyles.TableBorder.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.TableBorder.init -> void
+DotTui.Documents.MarkdownStyles.TableHeader.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.TableHeader.init -> void
+DotTui.Documents.MarkdownStyles.TaskMarker.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.TaskMarker.init -> void
+DotTui.Documents.MarkdownStyles.Text.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Text.init -> void
+DotTui.Documents.MarkdownStyles.Underline.get -> DotTui.StylePatch
+DotTui.Documents.MarkdownStyles.Underline.init -> void
+DotTui.Documents.MarkdownTable
+DotTui.Documents.MarkdownTable.Alignments.get -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownTableAlignment>!
+DotTui.Documents.MarkdownTable.Alignments.init -> void
+DotTui.Documents.MarkdownTable.Deconstruct(out System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownTableAlignment>! Alignments, out System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!>! Header, out System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!>!>! Rows) -> void
+DotTui.Documents.MarkdownTable.Equals(DotTui.Documents.MarkdownTable? other) -> bool
+DotTui.Documents.MarkdownTable.Header.get -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!>!
+DotTui.Documents.MarkdownTable.Header.init -> void
+DotTui.Documents.MarkdownTable.MarkdownTable(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownTableAlignment>! Alignments, System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!>! Header, System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!>!>! Rows) -> void
+DotTui.Documents.MarkdownTable.Rows.get -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>!>!>!
+DotTui.Documents.MarkdownTable.Rows.init -> void
+DotTui.Documents.MarkdownTableAlignment
+DotTui.Documents.MarkdownTableAlignment.Center = 2 -> DotTui.Documents.MarkdownTableAlignment
+DotTui.Documents.MarkdownTableAlignment.Left = 1 -> DotTui.Documents.MarkdownTableAlignment
+DotTui.Documents.MarkdownTableAlignment.None = 0 -> DotTui.Documents.MarkdownTableAlignment
+DotTui.Documents.MarkdownTableAlignment.Right = 3 -> DotTui.Documents.MarkdownTableAlignment
+DotTui.Documents.MarkdownText
+DotTui.Documents.MarkdownText.Deconstruct(out string! Text) -> void
+DotTui.Documents.MarkdownText.Equals(DotTui.Documents.MarkdownText? other) -> bool
+DotTui.Documents.MarkdownText.MarkdownText(string! Text) -> void
+DotTui.Documents.MarkdownText.Text.get -> string!
+DotTui.Documents.MarkdownText.Text.init -> void
+DotTui.Documents.MarkdownThematicBreak
+DotTui.Documents.MarkdownThematicBreak.Equals(DotTui.Documents.MarkdownThematicBreak? other) -> bool
+DotTui.Documents.MarkdownThematicBreak.MarkdownThematicBreak() -> void
+DotTui.Documents.MarkdownTransformContext
+DotTui.Documents.MarkdownTransformContext.AvailableWidth.get -> int
+DotTui.Documents.MarkdownTransformContext.AvailableWidth.init -> void
+DotTui.Documents.MarkdownTransformContext.Deconstruct(out int AvailableWidth, out bool IsStreaming, out object? Tag) -> void
+DotTui.Documents.MarkdownTransformContext.Equals(DotTui.Documents.MarkdownTransformContext other) -> bool
+DotTui.Documents.MarkdownTransformContext.IsStreaming.get -> bool
+DotTui.Documents.MarkdownTransformContext.IsStreaming.init -> void
+DotTui.Documents.MarkdownTransformContext.MarkdownTransformContext() -> void
+DotTui.Documents.MarkdownTransformContext.MarkdownTransformContext(int AvailableWidth, bool IsStreaming, object? Tag) -> void
+DotTui.Documents.MarkdownTransformContext.Tag.get -> object?
+DotTui.Documents.MarkdownTransformContext.Tag.init -> void
+DotTui.Documents.MarkdownView
+DotTui.Documents.MarkdownView.Document.get -> DotTui.Documents.MarkdownDocument!
+DotTui.Documents.MarkdownView.MarkdownView(DotTui.Documents.MarkdownDocument! document) -> void
+DotTui.Documents.MarkdownView.Render(DotTui.Rect area, scoped ref DotTui.CellBuffer buffer) -> void
+DotTui.Documents.MarkdownView.Renderer.get -> DotTui.Documents.MarkdownBlockRenderer?
+DotTui.Documents.MarkdownView.Renderer.init -> void
+DotTui.Documents.PythonHighlighter
+DotTui.Documents.PythonHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.PythonHighlighter.PythonHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.ShellHighlighter
+DotTui.Documents.ShellHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.ShellHighlighter.ShellHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.SqlHighlighter
+DotTui.Documents.SqlHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.SqlHighlighter.SqlHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.StreamingMarkdownView
+DotTui.Documents.StreamingMarkdownView.Append(System.ReadOnlySpan<char> chunk) -> void
+DotTui.Documents.StreamingMarkdownView.Document.get -> DotTui.Documents.MarkdownDocument!
+DotTui.Documents.StreamingMarkdownView.Render(DotTui.Rect area, scoped ref DotTui.CellBuffer buffer) -> void
+DotTui.Documents.StreamingMarkdownView.Renderer.get -> DotTui.Documents.MarkdownBlockRenderer?
+DotTui.Documents.StreamingMarkdownView.Renderer.init -> void
+DotTui.Documents.StreamingMarkdownView.StreamingMarkdownView() -> void
+DotTui.Documents.TextDiff
+DotTui.Documents.TomlHighlighter
+DotTui.Documents.TomlHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.TomlHighlighter.TomlHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.XmlHtmlHighlighter
+DotTui.Documents.XmlHtmlHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.XmlHtmlHighlighter.XmlHtmlHighlighter(DotTui.Styling.Theme? theme = null) -> void
+DotTui.Documents.YamlHighlighter
+DotTui.Documents.YamlHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.Documents.YamlHighlighter.YamlHighlighter(DotTui.Styling.Theme? theme = null) -> void
+abstract DotTui.Documents.MarkdownNode.<Clone>$() -> DotTui.Documents.MarkdownNode!
+const DotTui.Documents.MarkdownContent.DefaultUnconstrainedWidth = 80 -> int
+const DotTui.Documents.SqlHighlighter.InBlockComment = 1 -> int
+const DotTui.Documents.SqlHighlighter.NotInComment = 0 -> int
+override DotTui.Documents.DiffFile.Equals(object? obj) -> bool
+override DotTui.Documents.DiffFile.GetHashCode() -> int
+override DotTui.Documents.DiffFile.ToString() -> string!
+override DotTui.Documents.DiffHunk.Equals(object? obj) -> bool
+override DotTui.Documents.DiffHunk.GetHashCode() -> int
+override DotTui.Documents.DiffHunk.ToString() -> string!
+override DotTui.Documents.DiffLine.Equals(object? obj) -> bool
+override DotTui.Documents.DiffLine.GetHashCode() -> int
+override DotTui.Documents.DiffLine.ToString() -> string!
+override DotTui.Documents.DiffOptions.Equals(object? obj) -> bool
+override DotTui.Documents.DiffOptions.GetHashCode() -> int
+override DotTui.Documents.DiffOptions.ToString() -> string!
+override DotTui.Documents.IntralineSpan.GetHashCode() -> int
+override DotTui.Documents.LinkReference.Equals(object? obj) -> bool
+override DotTui.Documents.LinkReference.GetHashCode() -> int
+override DotTui.Documents.LinkReference.ToString() -> string!
+override DotTui.Documents.MarkdownAutolink.<Clone>$() -> DotTui.Documents.MarkdownAutolink!
+override DotTui.Documents.MarkdownAutolink.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownAutolink.GetHashCode() -> int
+override DotTui.Documents.MarkdownAutolink.ToString() -> string!
+override DotTui.Documents.MarkdownBlock.EqualityContract.get -> System.Type!
+override DotTui.Documents.MarkdownBlock.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownBlock.GetHashCode() -> int
+override DotTui.Documents.MarkdownBlock.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override DotTui.Documents.MarkdownBlock.ToString() -> string!
+override DotTui.Documents.MarkdownBlockQuote.<Clone>$() -> DotTui.Documents.MarkdownBlockQuote!
+override DotTui.Documents.MarkdownBlockQuote.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownBlockQuote.GetHashCode() -> int
+override DotTui.Documents.MarkdownBlockQuote.ToString() -> string!
+override DotTui.Documents.MarkdownCodeBlock.<Clone>$() -> DotTui.Documents.MarkdownCodeBlock!
+override DotTui.Documents.MarkdownCodeBlock.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownCodeBlock.GetHashCode() -> int
+override DotTui.Documents.MarkdownCodeBlock.ToString() -> string!
+override DotTui.Documents.MarkdownCodeSpan.<Clone>$() -> DotTui.Documents.MarkdownCodeSpan!
+override DotTui.Documents.MarkdownCodeSpan.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownCodeSpan.GetHashCode() -> int
+override DotTui.Documents.MarkdownCodeSpan.ToString() -> string!
+override DotTui.Documents.MarkdownContent.MeasureCore(DotTui.MeasureConstraint available) -> DotTui.DesiredSize
+override DotTui.Documents.MarkdownContent.OnMounted() -> void
+override DotTui.Documents.MarkdownContent.OnUnmounted() -> void
+override DotTui.Documents.MarkdownContent.RenderCore(DotTui.Frame frame) -> void
+override DotTui.Documents.MarkdownCustomBlock.<Clone>$() -> DotTui.Documents.MarkdownCustomBlock!
+override DotTui.Documents.MarkdownCustomBlock.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownCustomBlock.GetHashCode() -> int
+override DotTui.Documents.MarkdownCustomBlock.ToString() -> string!
+override DotTui.Documents.MarkdownCustomInline.<Clone>$() -> DotTui.Documents.MarkdownCustomInline!
+override DotTui.Documents.MarkdownCustomInline.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownCustomInline.GetHashCode() -> int
+override DotTui.Documents.MarkdownCustomInline.ToString() -> string!
+override DotTui.Documents.MarkdownDocument.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownDocument.GetHashCode() -> int
+override DotTui.Documents.MarkdownDocument.ToString() -> string!
+override DotTui.Documents.MarkdownEmphasis.<Clone>$() -> DotTui.Documents.MarkdownEmphasis!
+override DotTui.Documents.MarkdownEmphasis.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownEmphasis.GetHashCode() -> int
+override DotTui.Documents.MarkdownEmphasis.ToString() -> string!
+override DotTui.Documents.MarkdownHeading.<Clone>$() -> DotTui.Documents.MarkdownHeading!
+override DotTui.Documents.MarkdownHeading.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownHeading.GetHashCode() -> int
+override DotTui.Documents.MarkdownHeading.ToString() -> string!
+override DotTui.Documents.MarkdownHtmlBlock.<Clone>$() -> DotTui.Documents.MarkdownHtmlBlock!
+override DotTui.Documents.MarkdownHtmlBlock.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownHtmlBlock.GetHashCode() -> int
+override DotTui.Documents.MarkdownHtmlBlock.ToString() -> string!
+override DotTui.Documents.MarkdownImage.<Clone>$() -> DotTui.Documents.MarkdownImage!
+override DotTui.Documents.MarkdownImage.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownImage.GetHashCode() -> int
+override DotTui.Documents.MarkdownImage.ToString() -> string!
+override DotTui.Documents.MarkdownInline.EqualityContract.get -> System.Type!
+override DotTui.Documents.MarkdownInline.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownInline.GetHashCode() -> int
+override DotTui.Documents.MarkdownInline.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override DotTui.Documents.MarkdownInline.ToString() -> string!
+override DotTui.Documents.MarkdownLayout.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownLayout.GetHashCode() -> int
+override DotTui.Documents.MarkdownLayout.ToString() -> string!
+override DotTui.Documents.MarkdownLineBreak.<Clone>$() -> DotTui.Documents.MarkdownLineBreak!
+override DotTui.Documents.MarkdownLineBreak.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownLineBreak.GetHashCode() -> int
+override DotTui.Documents.MarkdownLineBreak.ToString() -> string!
+override DotTui.Documents.MarkdownLink.<Clone>$() -> DotTui.Documents.MarkdownLink!
+override DotTui.Documents.MarkdownLink.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownLink.GetHashCode() -> int
+override DotTui.Documents.MarkdownLink.ToString() -> string!
+override DotTui.Documents.MarkdownList.<Clone>$() -> DotTui.Documents.MarkdownList!
+override DotTui.Documents.MarkdownList.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownList.GetHashCode() -> int
+override DotTui.Documents.MarkdownList.ToString() -> string!
+override DotTui.Documents.MarkdownListItem.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownListItem.GetHashCode() -> int
+override DotTui.Documents.MarkdownListItem.ToString() -> string!
+override DotTui.Documents.MarkdownNode.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownNode.GetHashCode() -> int
+override DotTui.Documents.MarkdownNode.ToString() -> string!
+override DotTui.Documents.MarkdownParagraph.<Clone>$() -> DotTui.Documents.MarkdownParagraph!
+override DotTui.Documents.MarkdownParagraph.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownParagraph.GetHashCode() -> int
+override DotTui.Documents.MarkdownParagraph.ToString() -> string!
+override DotTui.Documents.MarkdownParseOptions.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownParseOptions.GetHashCode() -> int
+override DotTui.Documents.MarkdownParseOptions.ToString() -> string!
+override DotTui.Documents.MarkdownRawHtml.<Clone>$() -> DotTui.Documents.MarkdownRawHtml!
+override DotTui.Documents.MarkdownRawHtml.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownRawHtml.GetHashCode() -> int
+override DotTui.Documents.MarkdownRawHtml.ToString() -> string!
+override DotTui.Documents.MarkdownRendererOptions.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownRendererOptions.GetHashCode() -> int
+override DotTui.Documents.MarkdownRendererOptions.ToString() -> string!
+override DotTui.Documents.MarkdownSourceSpan.GetHashCode() -> int
+override DotTui.Documents.MarkdownStrikethrough.<Clone>$() -> DotTui.Documents.MarkdownStrikethrough!
+override DotTui.Documents.MarkdownStrikethrough.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownStrikethrough.GetHashCode() -> int
+override DotTui.Documents.MarkdownStrikethrough.ToString() -> string!
+override DotTui.Documents.MarkdownStrong.<Clone>$() -> DotTui.Documents.MarkdownStrong!
+override DotTui.Documents.MarkdownStrong.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownStrong.GetHashCode() -> int
+override DotTui.Documents.MarkdownStrong.ToString() -> string!
+override DotTui.Documents.MarkdownStyles.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownStyles.GetHashCode() -> int
+override DotTui.Documents.MarkdownStyles.ToString() -> string!
+override DotTui.Documents.MarkdownTable.<Clone>$() -> DotTui.Documents.MarkdownTable!
+override DotTui.Documents.MarkdownTable.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownTable.GetHashCode() -> int
+override DotTui.Documents.MarkdownTable.ToString() -> string!
+override DotTui.Documents.MarkdownText.<Clone>$() -> DotTui.Documents.MarkdownText!
+override DotTui.Documents.MarkdownText.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownText.GetHashCode() -> int
+override DotTui.Documents.MarkdownText.ToString() -> string!
+override DotTui.Documents.MarkdownThematicBreak.<Clone>$() -> DotTui.Documents.MarkdownThematicBreak!
+override DotTui.Documents.MarkdownThematicBreak.Equals(object? obj) -> bool
+override DotTui.Documents.MarkdownThematicBreak.GetHashCode() -> int
+override DotTui.Documents.MarkdownThematicBreak.ToString() -> string!
+override DotTui.Documents.MarkdownTransformContext.GetHashCode() -> int
+override abstract DotTui.Documents.MarkdownBlock.<Clone>$() -> DotTui.Documents.MarkdownBlock!
+override abstract DotTui.Documents.MarkdownInline.<Clone>$() -> DotTui.Documents.MarkdownInline!
+override sealed DotTui.Documents.MarkdownAutolink.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownBlock.Equals(DotTui.Documents.MarkdownNode? other) -> bool
+override sealed DotTui.Documents.MarkdownBlockQuote.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownCodeBlock.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownCodeSpan.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownCustomBlock.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownCustomInline.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownEmphasis.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownHeading.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownHtmlBlock.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownImage.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownInline.Equals(DotTui.Documents.MarkdownNode? other) -> bool
+override sealed DotTui.Documents.MarkdownLineBreak.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownLink.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownList.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownParagraph.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownRawHtml.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownStrikethrough.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownStrong.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownTable.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+override sealed DotTui.Documents.MarkdownText.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+override sealed DotTui.Documents.MarkdownThematicBreak.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+static DotTui.Documents.CommonMarkParser.Parse(string! input, DotTui.Documents.MarkdownParseOptions! options) -> DotTui.Documents.MarkdownDocument!
+static DotTui.Documents.DiffFile.operator !=(DotTui.Documents.DiffFile? left, DotTui.Documents.DiffFile? right) -> bool
+static DotTui.Documents.DiffFile.operator ==(DotTui.Documents.DiffFile? left, DotTui.Documents.DiffFile? right) -> bool
+static DotTui.Documents.DiffHunk.operator !=(DotTui.Documents.DiffHunk? left, DotTui.Documents.DiffHunk? right) -> bool
+static DotTui.Documents.DiffHunk.operator ==(DotTui.Documents.DiffHunk? left, DotTui.Documents.DiffHunk? right) -> bool
+static DotTui.Documents.DiffLine.operator !=(DotTui.Documents.DiffLine? left, DotTui.Documents.DiffLine? right) -> bool
+static DotTui.Documents.DiffLine.operator ==(DotTui.Documents.DiffLine? left, DotTui.Documents.DiffLine? right) -> bool
+static DotTui.Documents.DiffOptions.operator !=(DotTui.Documents.DiffOptions? left, DotTui.Documents.DiffOptions? right) -> bool
+static DotTui.Documents.DiffOptions.operator ==(DotTui.Documents.DiffOptions? left, DotTui.Documents.DiffOptions? right) -> bool
+static DotTui.Documents.IntralineSpan.operator !=(DotTui.Documents.IntralineSpan left, DotTui.Documents.IntralineSpan right) -> bool
+static DotTui.Documents.IntralineSpan.operator ==(DotTui.Documents.IntralineSpan left, DotTui.Documents.IntralineSpan right) -> bool
+static DotTui.Documents.LinkReference.operator !=(DotTui.Documents.LinkReference? left, DotTui.Documents.LinkReference? right) -> bool
+static DotTui.Documents.LinkReference.operator ==(DotTui.Documents.LinkReference? left, DotTui.Documents.LinkReference? right) -> bool
+static DotTui.Documents.MarkdownAutolink.operator !=(DotTui.Documents.MarkdownAutolink? left, DotTui.Documents.MarkdownAutolink? right) -> bool
+static DotTui.Documents.MarkdownAutolink.operator ==(DotTui.Documents.MarkdownAutolink? left, DotTui.Documents.MarkdownAutolink? right) -> bool
+static DotTui.Documents.MarkdownBlock.operator !=(DotTui.Documents.MarkdownBlock? left, DotTui.Documents.MarkdownBlock? right) -> bool
+static DotTui.Documents.MarkdownBlock.operator ==(DotTui.Documents.MarkdownBlock? left, DotTui.Documents.MarkdownBlock? right) -> bool
+static DotTui.Documents.MarkdownBlockQuote.operator !=(DotTui.Documents.MarkdownBlockQuote? left, DotTui.Documents.MarkdownBlockQuote? right) -> bool
+static DotTui.Documents.MarkdownBlockQuote.operator ==(DotTui.Documents.MarkdownBlockQuote? left, DotTui.Documents.MarkdownBlockQuote? right) -> bool
+static DotTui.Documents.MarkdownCodeBlock.operator !=(DotTui.Documents.MarkdownCodeBlock? left, DotTui.Documents.MarkdownCodeBlock? right) -> bool
+static DotTui.Documents.MarkdownCodeBlock.operator ==(DotTui.Documents.MarkdownCodeBlock? left, DotTui.Documents.MarkdownCodeBlock? right) -> bool
+static DotTui.Documents.MarkdownCodeSpan.operator !=(DotTui.Documents.MarkdownCodeSpan? left, DotTui.Documents.MarkdownCodeSpan? right) -> bool
+static DotTui.Documents.MarkdownCodeSpan.operator ==(DotTui.Documents.MarkdownCodeSpan? left, DotTui.Documents.MarkdownCodeSpan? right) -> bool
+static DotTui.Documents.MarkdownCustomBlock.operator !=(DotTui.Documents.MarkdownCustomBlock? left, DotTui.Documents.MarkdownCustomBlock? right) -> bool
+static DotTui.Documents.MarkdownCustomBlock.operator ==(DotTui.Documents.MarkdownCustomBlock? left, DotTui.Documents.MarkdownCustomBlock? right) -> bool
+static DotTui.Documents.MarkdownCustomInline.operator !=(DotTui.Documents.MarkdownCustomInline? left, DotTui.Documents.MarkdownCustomInline? right) -> bool
+static DotTui.Documents.MarkdownCustomInline.operator ==(DotTui.Documents.MarkdownCustomInline? left, DotTui.Documents.MarkdownCustomInline? right) -> bool
+static DotTui.Documents.MarkdownDocument.Parse(string! input, DotTui.Documents.MarkdownParseOptions? options = null) -> DotTui.Documents.MarkdownDocument!
+static DotTui.Documents.MarkdownDocument.operator !=(DotTui.Documents.MarkdownDocument? left, DotTui.Documents.MarkdownDocument? right) -> bool
+static DotTui.Documents.MarkdownDocument.operator ==(DotTui.Documents.MarkdownDocument? left, DotTui.Documents.MarkdownDocument? right) -> bool
+static DotTui.Documents.MarkdownEmphasis.operator !=(DotTui.Documents.MarkdownEmphasis? left, DotTui.Documents.MarkdownEmphasis? right) -> bool
+static DotTui.Documents.MarkdownEmphasis.operator ==(DotTui.Documents.MarkdownEmphasis? left, DotTui.Documents.MarkdownEmphasis? right) -> bool
+static DotTui.Documents.MarkdownHeading.operator !=(DotTui.Documents.MarkdownHeading? left, DotTui.Documents.MarkdownHeading? right) -> bool
+static DotTui.Documents.MarkdownHeading.operator ==(DotTui.Documents.MarkdownHeading? left, DotTui.Documents.MarkdownHeading? right) -> bool
+static DotTui.Documents.MarkdownHtmlBlock.operator !=(DotTui.Documents.MarkdownHtmlBlock? left, DotTui.Documents.MarkdownHtmlBlock? right) -> bool
+static DotTui.Documents.MarkdownHtmlBlock.operator ==(DotTui.Documents.MarkdownHtmlBlock? left, DotTui.Documents.MarkdownHtmlBlock? right) -> bool
+static DotTui.Documents.MarkdownImage.operator !=(DotTui.Documents.MarkdownImage? left, DotTui.Documents.MarkdownImage? right) -> bool
+static DotTui.Documents.MarkdownImage.operator ==(DotTui.Documents.MarkdownImage? left, DotTui.Documents.MarkdownImage? right) -> bool
+static DotTui.Documents.MarkdownInline.operator !=(DotTui.Documents.MarkdownInline? left, DotTui.Documents.MarkdownInline? right) -> bool
+static DotTui.Documents.MarkdownInline.operator ==(DotTui.Documents.MarkdownInline? left, DotTui.Documents.MarkdownInline? right) -> bool
+static DotTui.Documents.MarkdownLayout.Pi.get -> DotTui.Documents.MarkdownLayout!
+static DotTui.Documents.MarkdownLayout.operator !=(DotTui.Documents.MarkdownLayout? left, DotTui.Documents.MarkdownLayout? right) -> bool
+static DotTui.Documents.MarkdownLayout.operator ==(DotTui.Documents.MarkdownLayout? left, DotTui.Documents.MarkdownLayout? right) -> bool
+static DotTui.Documents.MarkdownLineBreak.operator !=(DotTui.Documents.MarkdownLineBreak? left, DotTui.Documents.MarkdownLineBreak? right) -> bool
+static DotTui.Documents.MarkdownLineBreak.operator ==(DotTui.Documents.MarkdownLineBreak? left, DotTui.Documents.MarkdownLineBreak? right) -> bool
+static DotTui.Documents.MarkdownLink.operator !=(DotTui.Documents.MarkdownLink? left, DotTui.Documents.MarkdownLink? right) -> bool
+static DotTui.Documents.MarkdownLink.operator ==(DotTui.Documents.MarkdownLink? left, DotTui.Documents.MarkdownLink? right) -> bool
+static DotTui.Documents.MarkdownList.operator !=(DotTui.Documents.MarkdownList? left, DotTui.Documents.MarkdownList? right) -> bool
+static DotTui.Documents.MarkdownList.operator ==(DotTui.Documents.MarkdownList? left, DotTui.Documents.MarkdownList? right) -> bool
+static DotTui.Documents.MarkdownListItem.operator !=(DotTui.Documents.MarkdownListItem? left, DotTui.Documents.MarkdownListItem? right) -> bool
+static DotTui.Documents.MarkdownListItem.operator ==(DotTui.Documents.MarkdownListItem? left, DotTui.Documents.MarkdownListItem? right) -> bool
+static DotTui.Documents.MarkdownNode.operator !=(DotTui.Documents.MarkdownNode? left, DotTui.Documents.MarkdownNode? right) -> bool
+static DotTui.Documents.MarkdownNode.operator ==(DotTui.Documents.MarkdownNode? left, DotTui.Documents.MarkdownNode? right) -> bool
+static DotTui.Documents.MarkdownParagraph.operator !=(DotTui.Documents.MarkdownParagraph? left, DotTui.Documents.MarkdownParagraph? right) -> bool
+static DotTui.Documents.MarkdownParagraph.operator ==(DotTui.Documents.MarkdownParagraph? left, DotTui.Documents.MarkdownParagraph? right) -> bool
+static DotTui.Documents.MarkdownParseOptions.operator !=(DotTui.Documents.MarkdownParseOptions? left, DotTui.Documents.MarkdownParseOptions? right) -> bool
+static DotTui.Documents.MarkdownParseOptions.operator ==(DotTui.Documents.MarkdownParseOptions? left, DotTui.Documents.MarkdownParseOptions? right) -> bool
+static DotTui.Documents.MarkdownRawHtml.operator !=(DotTui.Documents.MarkdownRawHtml? left, DotTui.Documents.MarkdownRawHtml? right) -> bool
+static DotTui.Documents.MarkdownRawHtml.operator ==(DotTui.Documents.MarkdownRawHtml? left, DotTui.Documents.MarkdownRawHtml? right) -> bool
+static DotTui.Documents.MarkdownRendererOptions.operator !=(DotTui.Documents.MarkdownRendererOptions? left, DotTui.Documents.MarkdownRendererOptions? right) -> bool
+static DotTui.Documents.MarkdownRendererOptions.operator ==(DotTui.Documents.MarkdownRendererOptions? left, DotTui.Documents.MarkdownRendererOptions? right) -> bool
+static DotTui.Documents.MarkdownSourceSpan.operator !=(DotTui.Documents.MarkdownSourceSpan left, DotTui.Documents.MarkdownSourceSpan right) -> bool
+static DotTui.Documents.MarkdownSourceSpan.operator ==(DotTui.Documents.MarkdownSourceSpan left, DotTui.Documents.MarkdownSourceSpan right) -> bool
+static DotTui.Documents.MarkdownStrikethrough.operator !=(DotTui.Documents.MarkdownStrikethrough? left, DotTui.Documents.MarkdownStrikethrough? right) -> bool
+static DotTui.Documents.MarkdownStrikethrough.operator ==(DotTui.Documents.MarkdownStrikethrough? left, DotTui.Documents.MarkdownStrikethrough? right) -> bool
+static DotTui.Documents.MarkdownStrong.operator !=(DotTui.Documents.MarkdownStrong? left, DotTui.Documents.MarkdownStrong? right) -> bool
+static DotTui.Documents.MarkdownStrong.operator ==(DotTui.Documents.MarkdownStrong? left, DotTui.Documents.MarkdownStrong? right) -> bool
+static DotTui.Documents.MarkdownStyles.FromTheme(DotTui.Styling.Theme! theme) -> DotTui.Documents.MarkdownStyles!
+static DotTui.Documents.MarkdownStyles.operator !=(DotTui.Documents.MarkdownStyles? left, DotTui.Documents.MarkdownStyles? right) -> bool
+static DotTui.Documents.MarkdownStyles.operator ==(DotTui.Documents.MarkdownStyles? left, DotTui.Documents.MarkdownStyles? right) -> bool
+static DotTui.Documents.MarkdownTable.operator !=(DotTui.Documents.MarkdownTable? left, DotTui.Documents.MarkdownTable? right) -> bool
+static DotTui.Documents.MarkdownTable.operator ==(DotTui.Documents.MarkdownTable? left, DotTui.Documents.MarkdownTable? right) -> bool
+static DotTui.Documents.MarkdownText.operator !=(DotTui.Documents.MarkdownText? left, DotTui.Documents.MarkdownText? right) -> bool
+static DotTui.Documents.MarkdownText.operator ==(DotTui.Documents.MarkdownText? left, DotTui.Documents.MarkdownText? right) -> bool
+static DotTui.Documents.MarkdownThematicBreak.operator !=(DotTui.Documents.MarkdownThematicBreak? left, DotTui.Documents.MarkdownThematicBreak? right) -> bool
+static DotTui.Documents.MarkdownThematicBreak.operator ==(DotTui.Documents.MarkdownThematicBreak? left, DotTui.Documents.MarkdownThematicBreak? right) -> bool
+static DotTui.Documents.MarkdownTransformContext.operator !=(DotTui.Documents.MarkdownTransformContext left, DotTui.Documents.MarkdownTransformContext right) -> bool
+static DotTui.Documents.MarkdownTransformContext.operator ==(DotTui.Documents.MarkdownTransformContext left, DotTui.Documents.MarkdownTransformContext right) -> bool
+static DotTui.Documents.MarkdownView.PlainText(System.Collections.Generic.IReadOnlyList<DotTui.Documents.MarkdownInline!>! inlines) -> string!
+static DotTui.Documents.TextDiff.Compare(string! oldText, string! newText, DotTui.Documents.DiffOptions? options = null) -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffHunk!>!
+static DotTui.Documents.TextDiff.ParseUnifiedPatch(string! patchText) -> System.Collections.Generic.IReadOnlyList<DotTui.Documents.DiffFile!>!
+static readonly DotTui.Documents.MarkdownParseOptions.Default -> DotTui.Documents.MarkdownParseOptions!
+virtual DotTui.Documents.MarkdownBlock.Equals(DotTui.Documents.MarkdownBlock? other) -> bool
+virtual DotTui.Documents.MarkdownCustomRenderer.Invoke(DotTui.Documents.MarkdownNode! node, int width, DotTui.Style baseStyle) -> System.Collections.Generic.IReadOnlyList<DotTui.StyledText!>?
+virtual DotTui.Documents.MarkdownInline.Equals(DotTui.Documents.MarkdownInline? other) -> bool
+virtual DotTui.Documents.MarkdownNode.EqualityContract.get -> System.Type!
+virtual DotTui.Documents.MarkdownNode.Equals(DotTui.Documents.MarkdownNode? other) -> bool
+virtual DotTui.Documents.MarkdownNode.PrintMembers(System.Text.StringBuilder! builder) -> bool
+~override DotTui.Documents.IntralineSpan.Equals(object obj) -> bool
+~override DotTui.Documents.IntralineSpan.ToString() -> string
+~override DotTui.Documents.MarkdownSourceSpan.Equals(object obj) -> bool
+~override DotTui.Documents.MarkdownSourceSpan.ToString() -> string
+~override DotTui.Documents.MarkdownTransformContext.Equals(object obj) -> bool
+~override DotTui.Documents.MarkdownTransformContext.ToString() -> string

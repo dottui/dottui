@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.Audio.FFmpeg</AssemblyName><RootNamespace>DotTui.Audio.FFmpeg</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.Audio.FFmpeg</PackageId><Description>Optional DotTui.Audio adapter that decodes compressed audio (MP3, FLAC, Ogg, AAC/M4A) through a user-installed FFmpeg executable.</Description></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../DotTui.Audio/DotTui.Audio.csproj" /></ItemGroup>
+  <ItemGroup><Compile Include="../Shared/PathSafety.cs" Link="Shared/PathSafety.cs" /></ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

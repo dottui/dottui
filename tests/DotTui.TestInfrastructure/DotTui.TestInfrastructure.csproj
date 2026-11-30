@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><RootNamespace>DotTui.TestInfrastructure</RootNamespace><IsPackable>false</IsPackable></PropertyGroup>
+</Project>

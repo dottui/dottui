@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="578" viewBox="0 0 1008 578">
+<title>dotTUI Gallery</title>
+<rect width="100%" height="100%" fill="#1e1e1e"/>
+<rect x="16.8" y="340" width="218.4" height="17" fill="#00ffff"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14">
+<text x="8.4" y="13.4" fill="#00ffff" font-weight="bold" xml:space="preserve">◆</text>
+<text x="25.2" y="13.4" fill="#d4d4d4" font-weight="bold" textLength="117.6" lengthAdjust="spacing" xml:space="preserve">dotTUI Gallery</text>
+<text x="806.4" y="13.4" fill="#7f7f7f" textLength="193.2" lengthAdjust="spacing" xml:space="preserve">Data  ›  Charts / Lists</text>
+<text x="8.4" y="30.4" fill="#7f7f7f" textLength="991.2" lengthAdjust="spacing" xml:space="preserve">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="8.4" y="64.4" fill="#00ffff" textLength="16.8" lengthAdjust="spacing" xml:space="preserve">╭─</text>
+<text x="33.6" y="64.4" fill="#00ffff" font-weight="bold" textLength="42" lengthAdjust="spacing" xml:space="preserve">Pages</text>
+<text x="84" y="64.4" fill="#00ffff" textLength="159.6" lengthAdjust="spacing" xml:space="preserve">──────────────────╮</text>
+<text x="260.4" y="64.4" fill="#00ffff" font-weight="bold" textLength="117.6" lengthAdjust="spacing" xml:space="preserve">Charts / Lists</text>
+<text x="8.4" y="81.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="81.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="81.4" fill="#7f7f7f" textLength="663.6" lengthAdjust="spacing" xml:space="preserve">BarChart, Sparkline, LineGauge, ProgressBar, Spinner, ListWidget and a sortable</text>
+<text x="8.4" y="98.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="98.4" fill="#7f7f7f" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">BASICS</text>
+<text x="235.2" y="98.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="98.4" fill="#7f7f7f" textLength="420" lengthAdjust="spacing" xml:space="preserve">DataGrid. Left/Right switches panes; Space pauses.</text>
+<text x="8.4" y="115.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="115.4" fill="#d4d4d4" textLength="159.6" lengthAdjust="spacing" xml:space="preserve">Counter / Dashboard</text>
+<text x="235.2" y="115.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="8.4" y="132.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="132.4" fill="#d4d4d4" textLength="109.2" lengthAdjust="spacing" xml:space="preserve">Editable Form</text>
+<text x="235.2" y="132.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="132.4" fill="#7f7f7f" textLength="16.8" lengthAdjust="spacing" xml:space="preserve">╭─</text>
+<text x="285.6" y="132.4" fill="#d4d4d4" font-weight="bold" textLength="117.6" lengthAdjust="spacing" xml:space="preserve">Charts / Lists</text>
+<text x="411.6" y="132.4" fill="#7f7f7f" textLength="588" lengthAdjust="spacing" xml:space="preserve">─────────────────────────────────────────────────────────────────────╮</text>
+<text x="8.4" y="149.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="149.4" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacing" xml:space="preserve">Table / Tree</text>
+<text x="235.2" y="149.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="149.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="149.4" fill="#00ffff" font-weight="bold" text-decoration="underline" textLength="67.2" lengthAdjust="spacing" xml:space="preserve"> Charts </text>
+<text x="352.8" y="149.4" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacing" xml:space="preserve">Lists &amp; grid</text>
+<text x="991.2" y="149.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="166.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="166.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="166.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="166.4" fill="#7f7f7f" textLength="16.8" lengthAdjust="spacing" xml:space="preserve">╭─</text>
+<text x="302.4" y="166.4" fill="#d4d4d4" font-weight="bold" textLength="109.2" lengthAdjust="spacing" xml:space="preserve">Weekly orders</text>
+<text x="420" y="166.4" fill="#7f7f7f" textLength="562.8" lengthAdjust="spacing" xml:space="preserve">──────────────────────────────────────────────────────────────────╮</text>
+<text x="991.2" y="166.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="183.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="183.4" fill="#7f7f7f" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">INPUTS</text>
+<text x="235.2" y="183.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="183.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="183.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="302.4" y="183.4" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacing" xml:space="preserve">31</text>
+<text x="705.6" y="183.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="183.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="183.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="183.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="200.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="200.4" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">Inputs</text>
+<text x="235.2" y="200.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="200.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="200.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="705.6" y="200.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="200.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="200.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="200.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="200.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="217.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="217.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="217.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="217.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="453.6" y="217.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="217.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="217.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="217.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="217.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="217.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="217.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="234.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="234.4" fill="#7f7f7f" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">LAYOUT</text>
+<text x="235.2" y="234.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="234.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="234.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="453.6" y="234.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="234.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="234.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="234.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="234.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="234.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="234.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="251.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="251.4" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacing" xml:space="preserve">Layout</text>
+<text x="235.2" y="251.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="251.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="251.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="453.6" y="251.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="251.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="251.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="251.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="251.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="251.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="251.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="251.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="251.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="268.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="268.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="268.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="268.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="327.6" y="268.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="453.6" y="268.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="512.4" y="268.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="268.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="268.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="268.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="268.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="268.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="268.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="268.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="268.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="285.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="285.4" fill="#7f7f7f" textLength="84" lengthAdjust="spacing" xml:space="preserve">NAVIGATION</text>
+<text x="235.2" y="285.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="285.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="285.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="327.6" y="285.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="453.6" y="285.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="512.4" y="285.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="285.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="285.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="285.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="285.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="285.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="285.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="285.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="285.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="302.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="302.4" fill="#d4d4d4" textLength="84" lengthAdjust="spacing" xml:space="preserve">Navigation</text>
+<text x="235.2" y="302.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="302.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="302.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="327.6" y="302.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="386.4" y="302.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="453.6" y="302.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="512.4" y="302.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="302.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="302.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="302.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="302.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="302.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="302.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="302.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="302.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="319.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="319.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="319.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="319.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="327.6" y="319.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="386.4" y="319.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="453.6" y="319.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="512.4" y="319.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="319.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="319.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="319.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="319.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="319.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="319.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="319.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="319.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="336.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="336.4" fill="#7f7f7f" textLength="33.6" lengthAdjust="spacing" xml:space="preserve">DATA</text>
+<text x="235.2" y="336.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="336.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="336.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="327.6" y="336.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="386.4" y="336.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="453.6" y="336.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="512.4" y="336.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="336.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="336.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="336.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="336.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="336.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="336.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="336.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="336.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="353.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="353.4" fill="#1e1e1e" font-weight="bold" textLength="117.6" lengthAdjust="spacing" xml:space="preserve">Charts / Lists</text>
+<text x="235.2" y="353.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="353.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="353.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="310.8" y="353.4" fill="#d4d4d4" xml:space="preserve">0</text>
+<text x="327.6" y="353.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="386.4" y="353.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="453.6" y="353.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="512.4" y="353.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="579.6" y="353.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="638.4" y="353.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="705.6" y="353.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="764.4" y="353.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="831.6" y="353.4" fill="#00ffff" font-weight="bold" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="890.4" y="353.4" fill="#ff00ff" textLength="58.8" lengthAdjust="spacing" xml:space="preserve">███████</text>
+<text x="974.4" y="353.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="353.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="370.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="370.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="370.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="370.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="974.4" y="370.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="370.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="387.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="387.4" fill="#7f7f7f" textLength="75.6" lengthAdjust="spacing" xml:space="preserve">DOCUMENTS</text>
+<text x="235.2" y="387.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="387.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="387.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="294" y="387.4" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacing" xml:space="preserve">North  South</text>
+<text x="974.4" y="387.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="387.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="404.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="404.4" fill="#d4d4d4" textLength="92.4" lengthAdjust="spacing" xml:space="preserve">Code Editor</text>
+<text x="235.2" y="404.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="404.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="404.4" fill="#7f7f7f" textLength="705.6" lengthAdjust="spacing" xml:space="preserve">╰──────────────────────────────────────────────────────────────────────────────────╯</text>
+<text x="991.2" y="404.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="421.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="421.4" fill="#d4d4d4" textLength="126" lengthAdjust="spacing" xml:space="preserve">TextMate Editor</text>
+<text x="235.2" y="421.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="421.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="421.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="438.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="438.4" fill="#d4d4d4" textLength="126" lengthAdjust="spacing" xml:space="preserve">Markdown / Diff</text>
+<text x="235.2" y="438.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="438.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="438.4" fill="#7f7f7f" textLength="16.8" lengthAdjust="spacing" xml:space="preserve">╭─</text>
+<text x="302.4" y="438.4" fill="#d4d4d4" font-weight="bold" textLength="226.8" lengthAdjust="spacing" xml:space="preserve">Live metrics · Space pauses</text>
+<text x="537.6" y="438.4" fill="#7f7f7f" textLength="445.2" lengthAdjust="spacing" xml:space="preserve">────────────────────────────────────────────────────╮</text>
+<text x="991.2" y="438.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="455.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="455.4" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacing" xml:space="preserve">Text Widgets</text>
+<text x="235.2" y="455.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="455.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="455.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="294" y="455.4" fill="#d4d4d4" textLength="134.4" lengthAdjust="spacing" xml:space="preserve">••••••••••••••••</text>
+<text x="974.4" y="455.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="455.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="472.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="472.4" fill="#d4d4d4" textLength="126" lengthAdjust="spacing" xml:space="preserve">Chat Transcript</text>
+<text x="235.2" y="472.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="472.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="472.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="294" y="472.4" fill="#d4d4d4" textLength="672" lengthAdjust="spacing" xml:space="preserve">██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="974.4" y="472.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="472.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="489.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="235.2" y="489.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="489.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="489.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="294" y="489.4" fill="#00ffff" font-weight="bold" textLength="25.2" lengthAdjust="spacing" xml:space="preserve">███</text>
+<text x="319.2" y="489.4" fill="#7f7f7f" textLength="646.8" lengthAdjust="spacing" xml:space="preserve">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="974.4" y="489.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="489.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="506.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="506.4" fill="#7f7f7f" textLength="92.4" lengthAdjust="spacing" xml:space="preserve">INTERACTION</text>
+<text x="235.2" y="506.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="506.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="506.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="294" y="506.4" fill="#d4d4d4" xml:space="preserve">\</text>
+<text x="310.8" y="506.4" fill="#7f7f7f" textLength="210" lengthAdjust="spacing" xml:space="preserve">Updating · Space to pause</text>
+<text x="974.4" y="506.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="991.2" y="506.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="523.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="25.2" y="523.4" fill="#d4d4d4" textLength="126" lengthAdjust="spacing" xml:space="preserve">Command Palette</text>
+<text x="235.2" y="523.4" fill="#00ffff" xml:space="preserve">│</text>
+<text x="260.4" y="523.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="277.2" y="523.4" fill="#7f7f7f" textLength="705.6" lengthAdjust="spacing" xml:space="preserve">╰──────────────────────────────────────────────────────────────────────────────────╯</text>
+<text x="991.2" y="523.4" fill="#7f7f7f" xml:space="preserve">│</text>
+<text x="8.4" y="540.4" fill="#00ffff" textLength="235.2" lengthAdjust="spacing" xml:space="preserve">╰──────────────────────────╯</text>
+<text x="260.4" y="540.4" fill="#7f7f7f" textLength="739.2" lengthAdjust="spacing" xml:space="preserve">╰──────────────────────────────────────────────────────────────────────────────────────╯</text>
+<text x="8.4" y="557.4" fill="#7f7f7f" textLength="991.2" lengthAdjust="spacing" xml:space="preserve">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="8.4" y="574.4" fill="#00ffff" font-weight="bold" textLength="75.6" lengthAdjust="spacing" xml:space="preserve">Up / Down</text>
+<text x="92.4" y="574.4" fill="#7f7f7f" textLength="42" lengthAdjust="spacing" xml:space="preserve">pages</text>
+<text x="159.6" y="574.4" fill="#00ffff" font-weight="bold" textLength="25.2" lengthAdjust="spacing" xml:space="preserve">Tab</text>
+<text x="193.2" y="574.4" fill="#7f7f7f" textLength="100.8" lengthAdjust="spacing" xml:space="preserve">next control</text>
+<text x="319.2" y="574.4" fill="#00ffff" font-weight="bold" textLength="25.2" lengthAdjust="spacing" xml:space="preserve">Esc</text>
+<text x="352.8" y="574.4" fill="#7f7f7f" textLength="109.2" lengthAdjust="spacing" xml:space="preserve">back to pages</text>
+<text x="487.2" y="574.4" fill="#00ffff" font-weight="bold" xml:space="preserve">?</text>
+<text x="504" y="574.4" fill="#7f7f7f" textLength="33.6" lengthAdjust="spacing" xml:space="preserve">keys</text>
+<text x="562.8" y="574.4" fill="#00ffff" font-weight="bold" xml:space="preserve">q</text>
+<text x="579.6" y="574.4" fill="#7f7f7f" textLength="33.6" lengthAdjust="spacing" xml:space="preserve">quit</text>
+</g>
+</svg>
+

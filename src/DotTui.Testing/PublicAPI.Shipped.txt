@@ -1,0 +1,94 @@
+#nullable enable
+DotTui.Testing.FrameSnapshot
+DotTui.Testing.FrameSnapshot.Cells.get -> System.Collections.Generic.IReadOnlyList<DotTui.Cell>!
+DotTui.Testing.FrameSnapshot.Cursor.get -> DotTui.Point?
+DotTui.Testing.FrameSnapshot.FrameSnapshot(DotTui.Size size, System.Collections.Generic.IReadOnlyList<DotTui.Cell>! cells, DotTui.Point? cursor = null) -> void
+DotTui.Testing.FrameSnapshot.Size.get -> DotTui.Size
+DotTui.Testing.FrameSnapshot.ToSvg(DotTui.Terminal.SvgExportOptions? options = null) -> string!
+DotTui.Testing.FrameSnapshot.this[int x, int y].get -> DotTui.Cell
+DotTui.Testing.InputEncoder
+DotTui.Testing.ManualTimeProvider
+DotTui.Testing.ManualTimeProvider.Advance(System.TimeSpan duration) -> void
+DotTui.Testing.ManualTimeProvider.ManualTimeProvider() -> void
+DotTui.Testing.ManualTimeProvider.PeekNextDue() -> System.TimeSpan?
+DotTui.Testing.PendingDeadline
+DotTui.Testing.PendingDeadline.Deconstruct(out bool HasValue, out System.TimeSpan Remaining) -> void
+DotTui.Testing.PendingDeadline.Equals(DotTui.Testing.PendingDeadline other) -> bool
+DotTui.Testing.PendingDeadline.HasValue.get -> bool
+DotTui.Testing.PendingDeadline.HasValue.init -> void
+DotTui.Testing.PendingDeadline.PendingDeadline() -> void
+DotTui.Testing.PendingDeadline.PendingDeadline(bool HasValue, System.TimeSpan Remaining) -> void
+DotTui.Testing.PendingDeadline.Remaining.get -> System.TimeSpan
+DotTui.Testing.PendingDeadline.Remaining.init -> void
+DotTui.Testing.SemanticNode
+DotTui.Testing.SemanticNode.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Testing.SemanticNode>!
+DotTui.Testing.SemanticNode.Children.init -> void
+DotTui.Testing.SemanticNode.Deconstruct(out string! Role, out string! Name, out string? Value, out bool Enabled, out System.Collections.Generic.IReadOnlyList<DotTui.Testing.SemanticNode>! Children) -> void
+DotTui.Testing.SemanticNode.Enabled.get -> bool
+DotTui.Testing.SemanticNode.Enabled.init -> void
+DotTui.Testing.SemanticNode.Equals(DotTui.Testing.SemanticNode other) -> bool
+DotTui.Testing.SemanticNode.Name.get -> string!
+DotTui.Testing.SemanticNode.Name.init -> void
+DotTui.Testing.SemanticNode.Role.get -> string!
+DotTui.Testing.SemanticNode.Role.init -> void
+DotTui.Testing.SemanticNode.SemanticNode() -> void
+DotTui.Testing.SemanticNode.SemanticNode(string! Role, string! Name, string? Value, bool Enabled, System.Collections.Generic.IReadOnlyList<DotTui.Testing.SemanticNode>! Children) -> void
+DotTui.Testing.SemanticNode.Value.get -> string?
+DotTui.Testing.SemanticNode.Value.init -> void
+DotTui.Testing.SemanticSnapshot
+DotTui.Testing.SemanticSnapshot.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Testing.SemanticNode>!
+DotTui.Testing.SemanticSnapshot.SemanticSnapshot(System.Collections.Generic.IReadOnlyList<DotTui.Testing.SemanticNode>! children) -> void
+DotTui.Testing.TestApplication
+DotTui.Testing.TestApplication.Advance(System.TimeSpan duration) -> void
+DotTui.Testing.TestApplication.Application.get -> DotTui.Application!
+DotTui.Testing.TestApplication.CaptureFrame() -> DotTui.Testing.FrameSnapshot!
+DotTui.Testing.TestApplication.CaptureSemantics() -> DotTui.Testing.SemanticSnapshot!
+DotTui.Testing.TestApplication.DisposeAsync() -> System.Threading.Tasks.ValueTask
+DotTui.Testing.TestApplication.Focus(bool isFocused) -> void
+DotTui.Testing.TestApplication.FocusedControl.get -> DotTui.Control?
+DotTui.Testing.TestApplication.Mouse(DotTui.MouseEvent! mouse) -> void
+DotTui.Testing.TestApplication.Paste(string! text) -> void
+DotTui.Testing.TestApplication.PendingDeadline.get -> DotTui.Testing.PendingDeadline
+DotTui.Testing.TestApplication.Press(string! id) -> void
+DotTui.Testing.TestApplication.ProcessStopCount.get -> int
+DotTui.Testing.TestApplication.PumpUntilIdleAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Testing.TestApplication.Resize(DotTui.Size size) -> void
+DotTui.Testing.TestApplication.SendKey(DotTui.KeyEvent! key) -> void
+DotTui.Testing.TestApplication.TakeOutput() -> System.ReadOnlyMemory<byte>
+DotTui.Testing.TestApplication.TestApplication(DotTui.Control! root, DotTui.Size size, DotTui.TerminalCapabilities? capabilities = null, DotTui.ApplicationOptions? options = null) -> void
+DotTui.Testing.TestApplication.TypeText(string! text) -> void
+DotTui.Testing.TestTerminal
+DotTui.Testing.TestTerminal.Capabilities.get -> DotTui.TerminalCapabilities!
+DotTui.Testing.TestTerminal.Close() -> void
+DotTui.Testing.TestTerminal.DisposeAsync() -> System.Threading.Tasks.ValueTask
+DotTui.Testing.TestTerminal.EnterAsync(DotTui.TerminalMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Testing.TestTerminal.ExitAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Testing.TestTerminal.FailNextWrite(System.Exception! error) -> void
+DotTui.Testing.TestTerminal.FeedUtf8(System.ReadOnlySpan<byte> bytes) -> void
+DotTui.Testing.TestTerminal.GetSize() -> DotTui.TerminalSize
+DotTui.Testing.TestTerminal.HasPendingInput.get -> bool
+DotTui.Testing.TestTerminal.IsInteractive.get -> bool
+DotTui.Testing.TestTerminal.ReadAsync(System.Memory<byte> destination, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+DotTui.Testing.TestTerminal.Resize(DotTui.Size size) -> void
+DotTui.Testing.TestTerminal.TakeOutput() -> System.ReadOnlyMemory<byte>
+DotTui.Testing.TestTerminal.TestTerminal(DotTui.Size size, DotTui.TerminalCapabilities! capabilities) -> void
+DotTui.Testing.TestTerminal.WriteAsync(System.ReadOnlyMemory<byte> source, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+override DotTui.Testing.ManualTimeProvider.CreateTimer(System.Threading.TimerCallback! callback, object? state, System.TimeSpan dueTime, System.TimeSpan period) -> System.Threading.ITimer!
+override DotTui.Testing.ManualTimeProvider.GetTimestamp() -> long
+override DotTui.Testing.ManualTimeProvider.GetUtcNow() -> System.DateTimeOffset
+override DotTui.Testing.ManualTimeProvider.LocalTimeZone.get -> System.TimeZoneInfo!
+override DotTui.Testing.ManualTimeProvider.TimestampFrequency.get -> long
+override DotTui.Testing.PendingDeadline.GetHashCode() -> int
+override DotTui.Testing.SemanticNode.GetHashCode() -> int
+static DotTui.Testing.InputEncoder.Encode(DotTui.KeyEvent! key) -> byte[]!
+static DotTui.Testing.InputEncoder.Encode(DotTui.MouseEvent! mouse) -> byte[]!
+static DotTui.Testing.InputEncoder.EncodeKitty(DotTui.KeyEvent! key) -> byte[]!
+static DotTui.Testing.InputEncoder.EncodeModifyOtherKeys(DotTui.KeyEvent! key) -> byte[]!
+static DotTui.Testing.PendingDeadline.operator !=(DotTui.Testing.PendingDeadline left, DotTui.Testing.PendingDeadline right) -> bool
+static DotTui.Testing.PendingDeadline.operator ==(DotTui.Testing.PendingDeadline left, DotTui.Testing.PendingDeadline right) -> bool
+static DotTui.Testing.SemanticNode.operator !=(DotTui.Testing.SemanticNode left, DotTui.Testing.SemanticNode right) -> bool
+static DotTui.Testing.SemanticNode.operator ==(DotTui.Testing.SemanticNode left, DotTui.Testing.SemanticNode right) -> bool
+~override DotTui.Testing.PendingDeadline.Equals(object obj) -> bool
+~override DotTui.Testing.PendingDeadline.ToString() -> string
+~override DotTui.Testing.SemanticNode.Equals(object obj) -> bool
+~override DotTui.Testing.SemanticNode.ToString() -> string

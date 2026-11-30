@@ -1,0 +1,36 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../../../src",
+          "files": [
+            "DotTui/DotTui.csproj",
+            "DotTui.Graphics/DotTui.Graphics.csproj",
+            "DotTui.Documents/DotTui.Documents.csproj",
+            "DotTui.Audio/DotTui.Audio.csproj",
+            "DotTui.Audio.FFmpeg/DotTui.Audio.FFmpeg.csproj",
+            "DotTui.Web/DotTui.Web.csproj",
+            "DotTui.TextMate/DotTui.TextMate.csproj",
+            "DotTui.Testing/DotTui.Testing.csproj"
+          ]
+        }
+      ],
+      "dest": "reference",
+      "disableGitFeatures": true
+    }
+  ],
+  "build": {
+    "content": [
+      { "files": ["reference/**.yml"] },
+      { "files": ["*.md", "toc.yml"] }
+    ],
+    "output": "../../../artifacts/docs-site/api",
+    "globalMetadata": {
+      "_appTitle": "DotTui API Reference",
+      "_appName": "DotTui",
+      "_enableSearch": true
+    },
+    "disableGitFeatures": true
+  }
+}

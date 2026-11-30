@@ -1,0 +1,30 @@
+name: sign-off
+# Outside contributions must be signed off: CONTRIBUTING.md, "Licensing of contributions". A branch in this
+# repository can only be pushed by someone with write access, so only pull requests from forks are checked.
+#
+# pull_request_target runs this file and eng/check-signoff.py as they are on the base branch, so a fork cannot
+# edit the check it is subject to. Nothing from the fork is checked out or run: its commits are fetched and
+# only their messages are read.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  sign-off:
+    if: github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch the pull request's commits
+        env:
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags origin "refs/pull/${NUMBER}/head"
+      - name: Every commit is signed off
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: python3 eng/check-signoff.py . "$BASE" "$HEAD"

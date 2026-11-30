@@ -1,0 +1,51 @@
+# Build outputs and generated evidence
+artifacts/
+docs/public/api/reference/
+**/bin/
+**/obj/
+
+# Generated test and coverage output
+TestResults/
+**/TestResults/
+*.trx
+*.cobertura.xml
+coverage/
+
+# Native fixture binaries
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# IDE and local tooling state
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.rsuser
+.omp/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Local package/cache state
+.nuget/
+packages/
+
+# Environment and secret material
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+
+# Transient derived output (ad hoc reports, scratch analysis)
+reports/

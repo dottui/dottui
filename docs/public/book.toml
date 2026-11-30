@@ -1,0 +1,15 @@
+[book]
+title = "dotTUI"
+description = "A dependency-free, cross-platform C# terminal UI framework combining immediate-mode drawing and retained declarative components on one shared core."
+authors = ["dotTUI contributors"]
+language = "en"
+
+[build]
+build-dir = "../../artifacts/docs-site"
+
+[output.html]
+git-repository-url = "https://github.com/dottui/dottui"
+edit-url-template = "https://github.com/dottui/dottui/edit/main/docs/public/{path}"
+default-theme = "coal"
+preferred-dark-theme = "coal"
+additional-css = ["theme/dottui.css"]

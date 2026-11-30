@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><RootNamespace>DotTui.Screenshots</RootNamespace><IsPackable>false</IsPackable>
+    <!-- The Gallery uses the experimental packages, so its pages bring their diagnostics with them. -->
+    <NoWarn>$(NoWarn);DOTTUI001;DOTTUI002;DOTTUI003</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../samples/DotTui.Gallery/DotTui.Gallery.csproj" />
+    <ProjectReference Include="../../src/DotTui.Testing/DotTui.Testing.csproj" />
+  </ItemGroup>
+</Project>

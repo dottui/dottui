@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "machine": "declared-reference",
+  "thresholds": {"unchangedFrameAllocations": 0, "unchangedFrameBytes": 0, "audioBlockMilliseconds": 21.33}
+}

@@ -1,0 +1,37 @@
+name: publish-nuget
+# Publishes the eight packages to nuget.org when a version tag is pushed. The version is the one in
+# eng/PackageMetadata.props: there is no override, and the run fails if the tag does not say the same.
+#
+# Push a tag only for a commit on which release.yml has passed; this workflow does not run that gate again.
+#
+# Needs, in the repository settings:
+#   - an environment named "nuget.org" holding the secret NUGET_API_KEY (a nuget.org key scoped to push DotTui*).
+#     Required reviewers on that environment make every publish wait for approval.
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+*']
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-22.04
+    environment: nuget.org
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+        with: { global-json-file: global.json }
+      - run: dotnet restore DotTui.slnx --configfile NuGet.config
+      - run: dotnet build DotTui.slnx -c Release --no-restore
+      - run: dotnet pack DotTui.slnx -c Release --no-build -o artifacts/nupkg
+      # Each package must carry its licences and notices, be built from the tagged commit, and have the tag's version.
+      - name: Check the packages against the tag
+        env:
+          TAG: ${{ github.ref_name }}
+        run: python3 eng/check-package-contents.py artifacts/nupkg --commit "$(git rev-parse HEAD)" --version "${TAG#v}"
+      # dotnet nuget push sends each .snupkg beside its .nupkg to the symbol server.
+      - name: Push to nuget.org
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+        run: dotnet nuget push "artifacts/nupkg/*.nupkg" --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate

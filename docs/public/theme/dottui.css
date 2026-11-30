@@ -1,0 +1,462 @@
+/* dotTUI theme for mdBook 0.5.x.
+ *
+ * Load it after the stock theme:  additional-css = ["theme/dottui.css"]  in book.toml.
+ *
+ * It replaces the stock palettes slot by slot, so mdBook's own theme switcher keeps working:
+ *   Light  (.light)  -> dotTUI Light
+ *   Coal   (.coal)   -> dotTUI Dark (the default)
+ *   Navy   (.navy)   -> dotTUI High contrast
+ *   Rust, Ayu        -> aliases of Light and Dark, in case a reader saved them earlier
+ * theme/index.hbs relabels the switcher to Light, Dark and High contrast and drops Rust and Ayu.
+ *
+ * Values mirror the design system's tokens.json. Spacing sits on the 8 px cell grid, containers
+ * use the 8 px rounded radius, buttons and menus are square, and nothing has a shadow. */
+
+:root {
+    --sidebar-target-width: 280px;
+    --page-padding: 24px;
+    --content-max-width: 864px;
+    --menu-bar-height: 64px;
+    --mono-font: ui-monospace, "Cascadia Code", "JetBrains Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+    --code-font-size: 0.875em;
+    --dt-sans: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --dt-radius: 8px;
+}
+
+@media (min-width: 1080px) {
+    :root { --page-padding: 48px; }
+}
+
+/* ---- Tokens, per theme ---------------------------------------------------------------- */
+
+.light, .rust, html:not(.js) {
+    --dt-surface: #f7f9fb;
+    --dt-raised: #e9eef3;
+    --dt-overlay: #dce4ec;
+    --dt-text: #16212b;
+    --dt-muted: #4d5c6b;
+    --dt-disabled: #6b7886;
+    --dt-border: #7a8896;
+    --dt-accent: #006a85;
+    --dt-on-accent: #ffffff;
+    --dt-selection-inactive: #c9d4df;
+    --dt-error: #b53a00;
+    --dt-warning: #8a5a00;
+    --dt-success: #1f4fc4;
+    --dt-keyword: #8a2fa3;
+    --dt-string: #1f6a2e;
+    --dt-number: #8a5a00;
+    --dt-type: #006a85;
+    --dt-function: #1f4fc4;
+    --dt-comment: #566574;
+    --dt-match: #f2c14e;
+    --dt-on-match: #16212b;
+    --dt-scheme: light;
+}
+
+.coal, .ayu {
+    --dt-surface: #0f141a;
+    --dt-raised: #19212a;
+    --dt-overlay: #232d38;
+    --dt-text: #e4eaf0;
+    --dt-muted: #9aa8b6;
+    --dt-disabled: #7b8896;
+    --dt-border: #66768a;
+    --dt-accent: #4cc9e8;
+    --dt-on-accent: #06151b;
+    --dt-selection-inactive: #33414f;
+    --dt-error: #ff7a45;
+    --dt-warning: #f2c14e;
+    --dt-success: #7fa6ff;
+    --dt-keyword: #e08cf0;
+    --dt-string: #8fd694;
+    --dt-number: #f2c14e;
+    --dt-type: #4cc9e8;
+    --dt-function: #7fa6ff;
+    --dt-comment: #8a98a6;
+    --dt-match: #f2c14e;
+    --dt-on-match: #0b1117;
+    --dt-scheme: dark;
+}
+
+.navy {
+    --dt-surface: #000000;
+    --dt-raised: #000000;
+    --dt-overlay: #000000;
+    --dt-text: #ffffff;
+    --dt-muted: #d0d7de;
+    --dt-disabled: #c0c8d0;
+    --dt-border: #ffffff;
+    --dt-accent: #00e5ff;
+    --dt-on-accent: #000000;
+    --dt-selection-inactive: #c0c8d0;
+    --dt-error: #ff9a5c;
+    --dt-warning: #ffff00;
+    --dt-success: #8cb4ff;
+    --dt-keyword: #ff9cf5;
+    --dt-string: #9bf59f;
+    --dt-number: #ffff00;
+    --dt-type: #00e5ff;
+    --dt-function: #8cb4ff;
+    --dt-comment: #d0d7de;
+    --dt-match: #00e5ff;
+    --dt-on-match: #000000;
+    --dt-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    html:not(.js) {
+        --dt-surface: #0f141a;
+        --dt-raised: #19212a;
+        --dt-overlay: #232d38;
+        --dt-text: #e4eaf0;
+        --dt-muted: #9aa8b6;
+        --dt-disabled: #7b8896;
+        --dt-border: #66768a;
+        --dt-accent: #4cc9e8;
+        --dt-on-accent: #06151b;
+        --dt-selection-inactive: #33414f;
+        --dt-error: #ff7a45;
+        --dt-warning: #f2c14e;
+        --dt-success: #7fa6ff;
+        --dt-keyword: #e08cf0;
+        --dt-string: #8fd694;
+        --dt-number: #f2c14e;
+        --dt-type: #4cc9e8;
+        --dt-function: #7fa6ff;
+        --dt-comment: #8a98a6;
+        --dt-match: #f2c14e;
+        --dt-on-match: #0b1117;
+        --dt-scheme: dark;
+    }
+}
+
+/* ---- Map the tokens onto mdBook's variables --------------------------------------------- */
+
+.light, .rust, .coal, .ayu, .navy, html:not(.js) {
+    --bg: var(--dt-surface);
+    --fg: var(--dt-text);
+
+    --sidebar-bg: var(--dt-raised);
+    --sidebar-fg: var(--dt-text);
+    --sidebar-non-existant: var(--dt-disabled);
+    --sidebar-active: var(--dt-accent);
+    --sidebar-spacer: var(--dt-border);
+    --sidebar-header-border-color: var(--dt-accent);
+
+    --scrollbar: var(--dt-muted);
+
+    --icons: var(--dt-muted);
+    --icons-hover: var(--dt-text);
+
+    --links: var(--dt-accent);
+    --inline-code-color: var(--dt-text);
+
+    --theme-popup-bg: var(--dt-overlay);
+    --theme-popup-border: var(--dt-border);
+    --theme-hover: var(--dt-selection-inactive);
+
+    --quote-bg: var(--dt-raised);
+    --quote-border: var(--dt-border);
+    --warning-border: var(--dt-warning);
+
+    --table-border-color: var(--dt-border);
+    --table-header-bg: var(--dt-overlay);
+    --table-alternate-bg: var(--dt-raised);
+
+    --searchbar-border-color: var(--dt-border);
+    --searchbar-bg: var(--dt-surface);
+    --searchbar-fg: var(--dt-text);
+    --searchbar-shadow-color: var(--dt-accent);
+    --searchresults-header-fg: var(--dt-muted);
+    --searchresults-border-color: var(--dt-border);
+    --searchresults-li-bg: var(--dt-raised);
+    --search-mark-bg: var(--dt-match);
+
+    --footnote-highlight: var(--dt-accent);
+    --overlay-bg: color-mix(in srgb, var(--dt-surface) 60%, transparent);
+
+    --blockquote-note-color: var(--dt-accent);
+    --blockquote-tip-color: var(--dt-success);
+    --blockquote-important-color: var(--dt-keyword);
+    --blockquote-warning-color: var(--dt-warning);
+    --blockquote-caution-color: var(--dt-error);
+
+    --color-scheme: var(--dt-scheme);
+}
+
+/* ---- Type ------------------------------------------------------------------------------- */
+
+html {
+    font-family: var(--dt-sans);
+}
+
+body {
+    line-height: 1.625;
+}
+
+h1, h2, h3, h4, h5, h6, .menu-title {
+    font-family: var(--mono-font);
+    font-weight: 700;
+    color: var(--dt-text);
+}
+
+h1 { font-size: 3.2rem; line-height: 4rem; }
+h2 { font-size: 2.2rem; line-height: 3.2rem; }
+h3 { font-size: 1.6rem; line-height: 2.4rem; }
+h4, h5, h6 { font-size: 1.4rem; line-height: 2.4rem; }
+
+.menu-title {
+    font-size: 1.8rem;
+}
+
+/* Links are underlined, as in the terminal. */
+.content a:link,
+.content a:visited {
+    color: var(--links);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.content a:hover {
+    color: var(--dt-text);
+}
+
+/* ---- Shape: borders, no shadows ---------------------------------------------------------- */
+
+pre {
+    background: var(--dt-raised);
+    border: 1px solid var(--dt-border);
+    border-radius: var(--dt-radius);
+    box-shadow: none;
+}
+
+pre > code,
+.hljs {
+    background: transparent;
+    color: var(--dt-text);
+}
+
+:not(pre) > code {
+    background: var(--dt-raised);
+    border: 1px solid var(--dt-border);
+    border-radius: 0;
+    padding: 0 8px;
+    color: var(--inline-code-color);
+}
+
+kbd {
+    background: var(--dt-overlay);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0 8px;
+    line-height: 16px;
+    font-weight: 700;
+    color: var(--dt-text);
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid var(--dt-border);
+}
+table thead th,
+table thead td {
+    font-family: var(--mono-font);
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: left;
+    color: var(--dt-text);
+}
+table td,
+table th {
+    padding: 8px 16px;
+    border: 1px solid var(--dt-border);
+}
+table thead,
+table thead tr {
+    border-color: var(--dt-border);
+}
+
+/* Callouts: a full border and a word, not a coloured left edge. */
+blockquote {
+    margin: 24px 0;
+    padding: 8px 16px;
+    background: var(--dt-raised);
+    border: 1px solid var(--dt-border);
+    border-radius: 0;
+}
+
+blockquote.blockquote-tag {
+    border: 1px solid var(--dt-border);
+    border-inline-start-width: 1px;
+}
+.blockquote-tag-note { border-color: var(--blockquote-note-color) !important; }
+.blockquote-tag-tip { border-color: var(--blockquote-tip-color) !important; }
+.blockquote-tag-important { border-color: var(--blockquote-important-color) !important; }
+.blockquote-tag-warning { border-color: var(--blockquote-warning-color) !important; }
+.blockquote-tag-caution { border-color: var(--blockquote-caution-color) !important; }
+.blockquote-tag-title {
+    font-family: var(--mono-font);
+    font-weight: 700;
+}
+
+/* ---- Chrome ----------------------------------------------------------------------------- */
+
+.menu-bar,
+.menu-bar:visited {
+    background: var(--dt-raised);
+    border-block-end: 1px solid var(--dt-border);
+}
+
+.sidebar {
+    background: var(--dt-raised);
+    border-inline-end: 1px solid var(--dt-border);
+    font-family: var(--mono-font);
+    font-size: 1.4rem;
+}
+
+.chapter li a { padding: 4px 0; }
+
+/* The selected chapter takes the terminal's selection marker. */
+.chapter li a.active {
+    font-weight: 700;
+    color: var(--dt-accent);
+}
+.chapter li a.active::before {
+    content: "▌ ";
+    font-weight: 400;
+}
+
+.chapter li.part-title {
+    font-weight: 700;
+    color: var(--dt-muted);
+}
+
+.icon-button,
+.nav-chapters {
+    border-radius: 0;
+}
+
+.theme-popup {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.nav-chapters {
+    font-family: var(--mono-font);
+}
+
+#mdbook-searchbar {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+label:focus-visible {
+    outline: 2px solid var(--dt-accent);
+    outline-offset: 2px;
+}
+
+mark {
+    background: var(--search-mark-bg);
+    color: var(--dt-on-match);
+}
+
+/* The copy button follows the text colour instead of a fixed filter. */
+pre > .buttons button {
+    border-radius: 0;
+}
+pre > .buttons button.clip-button::before {
+    content: "";
+    display: block;
+    width: 21px;
+    height: 20px;
+    background: currentColor;
+    filter: none;
+    -webkit-mask: url('data:image/svg+xml,<svg width="21" height="20" viewBox="0 0 24 25" xmlns="http://www.w3.org/2000/svg"><path d="M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.755-1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19.245 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.75-1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.755-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"/><path d="M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15 21v-3l8.027-.032L23 15z"/></svg>') center / contain no-repeat;
+    mask: url('data:image/svg+xml,<svg width="21" height="20" viewBox="0 0 24 25" xmlns="http://www.w3.org/2000/svg"><path d="M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.755-1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19.245 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.75-1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.755-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"/><path d="M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15 21v-3l8.027-.032L23 15z"/></svg>') center / contain no-repeat;
+}
+pre > .buttons button.clip-button:hover::before {
+    filter: none;
+}
+
+/* ---- Code highlighting, mapped to the syntax tokens ------------------------------------- */
+
+html .hljs,
+html .hljs-subst,
+html .hljs-params,
+html .hljs-punctuation {
+    color: var(--dt-text);
+}
+html .hljs-comment,
+html .hljs-quote,
+html .hljs-meta {
+    color: var(--dt-comment);
+    font-style: italic;
+}
+html .hljs-keyword,
+html .hljs-selector-tag,
+html .hljs-literal,
+html .hljs-doctag,
+html .hljs-name {
+    color: var(--dt-keyword);
+}
+html .hljs-string,
+html .hljs-regexp,
+html .hljs-addition,
+html .hljs-template-variable {
+    color: var(--dt-string);
+}
+html .hljs-number,
+html .hljs-symbol,
+html .hljs-bullet {
+    color: var(--dt-number);
+}
+html .hljs-type,
+html .hljs-built_in,
+html .hljs-builtin-name,
+html .hljs-class .hljs-title,
+html .hljs-selector-class,
+html .hljs-selector-id {
+    color: var(--dt-type);
+}
+html .hljs-title,
+html .hljs-section,
+html .hljs-function,
+html .hljs-attr,
+html .hljs-attribute,
+html .hljs-variable,
+html .hljs-tag {
+    color: var(--dt-function);
+}
+html .hljs-deletion {
+    color: var(--dt-error);
+}
+html .hljs-link {
+    color: var(--dt-accent);
+    text-decoration: underline;
+}
+html .hljs-emphasis { font-style: italic; }
+html .hljs-strong { font-weight: 700; }
+
+/* ---- High contrast: structure carries the meaning ---------------------------------------- */
+
+.navy .sidebar,
+.navy .menu-bar,
+.navy pre,
+.navy table,
+.navy blockquote {
+    border-width: 2px;
+}
+.navy .chapter li a.active {
+    text-decoration: underline;
+}
+
+/* Wordmark header on the guide's front page: show the file drawn for the active theme's ground. */
+h1.wordmark { margin: 0 0 1.5em; line-height: 0; }
+.wordmark-for-dark { display: none; }
+.coal .wordmark-for-light, .ayu .wordmark-for-light, .navy .wordmark-for-light { display: none; }
+.coal .wordmark-for-dark, .ayu .wordmark-for-dark, .navy .wordmark-for-dark { display: inline; }

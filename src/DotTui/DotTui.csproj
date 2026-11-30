@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui</AssemblyName><RootNamespace>DotTui</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui</PackageId><Description>Core of the dotTUI terminal UI framework for C#: terminal I/O, input parsing, layout, Unicode-correct styled text, immediate and retained rendering, widgets, text editing and animation.</Description><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../data/unicode/17.0.0/GraphemeBreakProperty.dat" LogicalName="DotTui.Unicode.GraphemeBreakProperty.dat" />
+    <EmbeddedResource Include="../../data/unicode/17.0.0/EastAsianWidth.dat" LogicalName="DotTui.Unicode.EastAsianWidth.dat" />
+    <EmbeddedResource Include="../../data/unicode/17.0.0/ExtendedPictographic.dat" LogicalName="DotTui.Unicode.ExtendedPictographic.dat" />
+    <EmbeddedResource Include="../../data/unicode/17.0.0/IndicConjunctBreak.dat" LogicalName="DotTui.Unicode.IndicConjunctBreak.dat" />
+    <EmbeddedResource Include="../../data/unicode/17.0.0/BidiClass.dat" LogicalName="DotTui.Unicode.BidiClass.dat" />
+    <EmbeddedResource Include="../../data/unicode/17.0.0/BidiMirroring.dat" LogicalName="DotTui.Unicode.BidiMirroring.dat" />
+    <EmbeddedResource Include="../../data/unicode/17.0.0/BidiBrackets.dat" LogicalName="DotTui.Unicode.BidiBrackets.dat" />
+  </ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

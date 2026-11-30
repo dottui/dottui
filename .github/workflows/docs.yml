@@ -1,0 +1,54 @@
+name: docs
+# Build check only; nothing is published. No push trigger: the pull request already built the same content.
+# Pull requests that touch none of the site's inputs skip the build (see the changes job).
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # Works out which areas the pull request touches (.github/scripts/ci_changes.py). Runs on pull requests only;
+  # if it fails, the build below runs anyway.
+  changes:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      docs: ${{ steps.areas.outputs.docs }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - id: areas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$NUMBER/files?per_page=100" --jq '.[].filename' | python3 .github/scripts/ci_changes.py
+
+  build:
+    needs: changes
+    # Skipped (which counts as passing) only when the changes job succeeded and found no docs input changed.
+    if: ${{ !cancelled() && (needs.changes.result != 'success' || needs.changes.outputs.docs == 'true') }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    # mise.toml's ffmpeg is test-only; keep it out of the docs toolchain (and `mise run`'s auto-install).
+    env:
+      MISE_DISABLE_TOOLS: ffmpeg
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+        with: { global-json-file: global.json }
+      - uses: jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c # v4.3.0
+        with: { cache: true }
+      - run: dotnet tool restore
+      - run: mise run docs:build

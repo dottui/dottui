@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "audio": [
+    { "name": "ALSA loopback (snd-aloop)", "backend": "alsa", "playbackDeviceId": "Loopback", "captureDeviceId": "Loopback", "sampleRate": 48000, "channelMap": "stereo" }
+  ]
+}

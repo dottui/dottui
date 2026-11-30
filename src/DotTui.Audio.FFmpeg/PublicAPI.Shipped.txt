@@ -1,0 +1,85 @@
+#nullable enable
+[DOTTUI003]DotTui.Audio.FFmpeg.AudioDecoderUnavailableException
+[DOTTUI003]DotTui.Audio.FFmpeg.AudioDecoderUnavailableException.AudioDecoderUnavailableException(string! executable, string! container, string! decoder) -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.AudioDecoderUnavailableException.Container.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.AudioDecoderUnavailableException.Decoder.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.AudioDecoderUnavailableException.Executable.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource.CanSeek.get -> bool
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource.DisposeAsync() -> System.Threading.Tasks.ValueTask
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource.Format.get -> DotTui.Audio.AudioFormat
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource.LengthFrames.get -> long?
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource.ReadFramesAsync(System.Memory<float> samples, System.Threading.CancellationToken token = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegAudioSource.SeekAsync(long frame, System.Threading.CancellationToken token = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer.AdtsAac = 4 -> DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer.Flac = 2 -> DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer.M4a = 5 -> DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer.Mp3 = 1 -> DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer.Ogg = 3 -> DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegContainer.Unsupported = 0 -> DotTui.Audio.FFmpeg.FfmpegContainer
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.<Clone>$() -> DotTui.Audio.FFmpeg.FfmpegDecoderOptions!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.Equals(DotTui.Audio.FFmpeg.FfmpegDecoderOptions? other) -> bool
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ExecutablePath.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ExecutablePath.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.FfmpegDecoderOptions() -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.MaxDecodedBytes.get -> long
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.MaxDecodedBytes.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.MaxDiagnosticBytes.get -> int
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.MaxDiagnosticBytes.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.MaxInputBytes.get -> long
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.MaxInputBytes.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.OpenTimeout.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.OpenTimeout.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ProbeTimeout.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ProbeTimeout.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ReadTimeout.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ReadTimeout.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.TempDirectory.get -> string?
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegDecoderOptions.TempDirectory.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegProcessException
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegProcessException.DiagnosticTail.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegProcessException.ExitCode.get -> int
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegProcessException.FfmpegProcessException(string! stage, int exitCode, string! diagnosticTail) -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegProcessException.Stage.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.<Clone>$() -> DotTui.Audio.FFmpeg.FfmpegStreamOptions!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.BufferAhead.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.BufferAhead.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.Equals(DotTui.Audio.FFmpeg.FfmpegStreamOptions? other) -> bool
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.ExecutablePath.get -> string!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.ExecutablePath.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.FfmpegStreamOptions() -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.HttpHeaders.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.HttpHeaders.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.MaxDiagnosticBytes.get -> int
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.MaxDiagnosticBytes.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.OpenTimeout.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.OpenTimeout.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.PrerollDuration.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.PrerollDuration.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.ProbeTimeout.get -> System.TimeSpan
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamOptions.ProbeTimeout.init -> void
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.CanSeek.get -> bool
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.DisposeAsync() -> System.Threading.Tasks.ValueTask
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.Format.get -> DotTui.Audio.AudioFormat
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.IsBuffering.get -> bool
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.LengthFrames.get -> long?
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.PositionFrames.get -> long
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.ReadFramesAsync(System.Memory<float> interleavedSamples, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+[DOTTUI003]DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.SeekAsync(long frame, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+[DOTTUI003]override DotTui.Audio.FFmpeg.FfmpegDecoderOptions.Equals(object? obj) -> bool
+[DOTTUI003]override DotTui.Audio.FFmpeg.FfmpegDecoderOptions.GetHashCode() -> int
+[DOTTUI003]override DotTui.Audio.FFmpeg.FfmpegDecoderOptions.ToString() -> string!
+[DOTTUI003]override DotTui.Audio.FFmpeg.FfmpegStreamOptions.Equals(object? obj) -> bool
+[DOTTUI003]override DotTui.Audio.FFmpeg.FfmpegStreamOptions.GetHashCode() -> int
+[DOTTUI003]override DotTui.Audio.FFmpeg.FfmpegStreamOptions.ToString() -> string!
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegAudioSource.OpenFileAsync(string! path, DotTui.Audio.FFmpeg.FfmpegDecoderOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Audio.IAudioSource!>
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegAudioSource.OpenStreamAsync(System.IO.Stream! stream, DotTui.Audio.FFmpeg.FfmpegDecoderOptions! options, bool leaveOpen = false, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Audio.IAudioSource!>
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegDecoderOptions.operator !=(DotTui.Audio.FFmpeg.FfmpegDecoderOptions? left, DotTui.Audio.FFmpeg.FfmpegDecoderOptions? right) -> bool
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegDecoderOptions.operator ==(DotTui.Audio.FFmpeg.FfmpegDecoderOptions? left, DotTui.Audio.FFmpeg.FfmpegDecoderOptions? right) -> bool
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegStreamOptions.operator !=(DotTui.Audio.FFmpeg.FfmpegStreamOptions? left, DotTui.Audio.FFmpeg.FfmpegStreamOptions? right) -> bool
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegStreamOptions.operator ==(DotTui.Audio.FFmpeg.FfmpegStreamOptions? left, DotTui.Audio.FFmpeg.FfmpegStreamOptions? right) -> bool
+[DOTTUI003]static DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource.OpenAsync(System.Uri! input, DotTui.Audio.FFmpeg.FfmpegContainer container, DotTui.Audio.FFmpeg.FfmpegStreamOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Audio.FFmpeg.FfmpegStreamingAudioSource!>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.Web</AssemblyName><RootNamespace>DotTui.Web</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.Web</PackageId><Description>Serves a dotTUI application to a browser terminal (xterm.js) over WebSocket, with a WebSocket terminal transport and a minimal built-in web server.</Description></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../DotTui/DotTui.csproj" /></ItemGroup>
+  <ItemGroup>
+    <!-- The browser client: our own page and script, plus xterm.js vendored unmodified (see data/web/xterm/manifest.json). -->
+    <EmbeddedResource Include="../../data/web/index.html" LogicalName="DotTui.Web.Assets.index.html" />
+    <EmbeddedResource Include="../../data/web/dottui-client.js" LogicalName="DotTui.Web.Assets.dottui-client.js" />
+    <EmbeddedResource Include="../../data/web/xterm/*" LogicalName="DotTui.Web.Assets.xterm.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

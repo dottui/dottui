@@ -1,0 +1,60 @@
+[tools]
+# Test-only: runs the real-ffmpeg adapter tests and the ffmpeg-formats acceptance row. Nothing shipped
+# bundles it. mise installs it from conda-forge, which builds linux-x64/arm64 (glibc), osx-x64/arm64
+# and win-x64 only; on linux-musl-* or win-arm64 skip it with MISE_DISABLE_TOOLS=ffmpeg, and those
+# tests report unprovisioned rather than failing.
+ffmpeg = "9.0.2"
+mdbook = "0.5.4"
+
+[tasks."docs:build"]
+description = "Build the DotTui documentation website (guide + API reference) into artifacts/docs-site"
+run = '''
+mdbook build docs/public
+dotnet tool restore
+dotnet docfx docs/public/api/docfx.json
+'''
+
+[tasks."docs:screenshots"]
+description = "Redraw the Gallery screenshots in docs/public/src/images from the code (README and guide index use them)"
+run = "dotnet run --project tools/DotTui.Screenshots -c Release -- docs/public/src/images"
+
+[tasks."docs:serve"]
+description = "Serve the DotTui guide locally with live reload at http://localhost:3100 (run docs:build first so the API-reference link resolves)"
+run = "mdbook serve docs/public -p 3100 --open"
+
+[tasks.restore]
+description = "Restore NuGet packages"
+run = "dotnet restore DotTui.slnx --configfile NuGet.config"
+
+[tasks.build]
+description = "Build the full solution in Release configuration"
+run = "dotnet build DotTui.slnx -c Release"
+
+[tasks."test:unit"]
+description = "Run the unit test suite"
+run = "dotnet test --project tests/DotTui.UnitTests/DotTui.UnitTests.csproj -c Release"
+
+[tasks."test:integration"]
+description = "Run the integration test suite (includes native-pty cases skipped outside a real terminal)"
+run = "dotnet test --project tests/DotTui.IntegrationTests/DotTui.IntegrationTests.csproj -c Release"
+
+[tasks.test]
+description = "Run unit then integration test suites"
+depends = ["test:unit", "test:integration"]
+
+[tasks.coverage]
+description = "Run both suites with coverage, then the merged coverage-ratchet check CI gates pull requests on"
+run = [
+  "rm -rf artifacts/test-results",
+  "dotnet test --project tests/DotTui.UnitTests/DotTui.UnitTests.csproj -c Release --results-directory artifacts/test-results/linux-x64/DotTui.UnitTests --coverage --coverage-output-format cobertura",
+  "dotnet test --project tests/DotTui.IntegrationTests/DotTui.IntegrationTests.csproj -c Release --results-directory artifacts/test-results/linux-x64/DotTui.IntegrationTests --coverage --coverage-output-format cobertura",
+  "dotnet run --project tools/DotTui.Verify -c Release -- coverage-ratchet --rid linux-x64 --input artifacts/test-results --manifest eng/coverage-manifest.json --baseline eng/coverage-baseline.json",
+]
+
+[tasks.acceptance]
+description = "Run the DotTui.Verify acceptance check against eng/acceptance-manifest.json"
+run = "dotnet run --project tools/DotTui.Verify -c Release -- acceptance --rid linux-x64 --manifest eng/acceptance-manifest.json"
+
+[tasks.format]
+description = "Verify formatting matches dotnet-format rules without modifying files"
+run = "dotnet format DotTui.slnx --verify-no-changes"

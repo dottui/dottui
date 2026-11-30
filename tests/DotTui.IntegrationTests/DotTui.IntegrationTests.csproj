@@ -1,0 +1,15 @@
+<Project Sdk="MSTest.Sdk/4.4.0">
+  <PropertyGroup><RootNamespace>DotTui.IntegrationTests</RootNamespace><TestingExtensionsProfile>None</TestingExtensionsProfile><EnableMicrosoftTestingExtensionsTrxReport>true</EnableMicrosoftTestingExtensionsTrxReport><EnableMicrosoftTestingExtensionsCodeCoverage>true</EnableMicrosoftTestingExtensionsCodeCoverage>
+    <!-- Opts in to the experimental packages: DotTui.Web (DOTTUI001), DotTui.Graphics.ThreeD (DOTTUI002) and DotTui.Audio.FFmpeg (DOTTUI003). -->
+    <NoWarn>$(NoWarn);DOTTUI001;DOTTUI002;DOTTUI003</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Update="Microsoft.Testing.Extensions.TrxReport" Version="2.4.0" />
+    <PackageReference Update="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.0" />
+    <ProjectReference Include="../../src/DotTui/DotTui.csproj" />
+    <ProjectReference Include="../../src/DotTui.Testing/DotTui.Testing.csproj" />
+    <ProjectReference Include="../DotTui.TestInfrastructure/DotTui.TestInfrastructure.csproj" />
+    <ProjectReference Include="../../src/DotTui.Audio.FFmpeg/DotTui.Audio.FFmpeg.csproj" />
+    <ProjectReference Include="../../src/DotTui.Web/DotTui.Web.csproj" />
+  </ItemGroup>
+</Project>

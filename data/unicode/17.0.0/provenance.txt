@@ -1,0 +1,11 @@
+Unicode Character Database 17.0.0
+Source: https://www.unicode.org/Public/17.0.0/ucd/
+Pinned for deterministic DotTui text behavior.
+
+DerivedCoreProperties.txt: https://www.unicode.org/Public/17.0.0/ucd/DerivedCoreProperties.txt
+GraphemeBreakTest.txt: https://www.unicode.org/Public/17.0.0/ucd/auxiliary/GraphemeBreakTest.txt
+DerivedBidiClass.txt: https://www.unicode.org/Public/17.0.0/ucd/extracted/DerivedBidiClass.txt
+BidiMirroring.txt: https://www.unicode.org/Public/17.0.0/ucd/BidiMirroring.txt
+BidiBrackets.txt: https://www.unicode.org/Public/17.0.0/ucd/BidiBrackets.txt
+BidiTest.txt: https://www.unicode.org/Public/17.0.0/ucd/BidiTest.txt (UAX #9 conformance fixture)
+BidiCharacterTest.txt: https://www.unicode.org/Public/17.0.0/ucd/BidiCharacterTest.txt (UAX #9 conformance fixture)

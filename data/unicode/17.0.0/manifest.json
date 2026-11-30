@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "unicodeVersion": "17.0.0",
+  "sources": [
+    {
+      "file": "GraphemeBreakProperty.txt",
+      "sha256": "D6B51D1D2AE5C33B451B7ED994B48F1F4DC62B2272A5831E7FD418514A6BAE89"
+    },
+    {
+      "file": "EastAsianWidth.txt",
+      "sha256": "EA7CE50F3444A050333448DFFEF1CADD9325AF55CBB764B4A2280FAF52170A33"
+    },
+    {
+      "file": "emoji-data.txt",
+      "sha256": "2CB2BB9455CDA83E8481541ECF5B6DFDA66A3BB89EFA3FA7C5297ECCF607B72B"
+    },
+    {
+      "file": "DerivedCoreProperties.txt",
+      "sha256": "24C7FED1195C482FAAEFD5C1E7EB821C5EE1FB6DE07ECDBAA64B56A99DA22C08"
+    },
+    {
+      "file": "GraphemeBreakTest.txt",
+      "sha256": "E2D134D2C52919BACE503EBB6A551C1855FE1A1FAEC18478C78FFF254A1793EC"
+    },
+    {
+      "file": "DerivedBidiClass.txt",
+      "sha256": "4867B4B7F0731ED1BFCD34CC6251211FF1542541FCE0734B6FBDA139EE80B3A4"
+    },
+    {
+      "file": "BidiMirroring.txt",
+      "sha256": "A2F16FB873AB4FCDF3221CB1A8A85A134DDD6ED03603181823FF5206AF3741CE"
+    },
+    {
+      "file": "BidiBrackets.txt",
+      "sha256": "DADBAF38A0D0246E5B805BF8725CB81B7C621F93D030595635F5BA2C2F179428"
+    },
+    {
+      "file": "BidiTest.txt",
+      "sha256": "888BDFC8090652272D1F859CDB00AE659E2DC6C26740BE61EF1D03998A687620"
+    },
+    {
+      "file": "BidiCharacterTest.txt",
+      "sha256": "A3E6E905AB5AFBE318A96DF5401D0372A04CD73EF139AB5E3CF0AE241C255488"
+    }
+  ],
+  "generated": [
+    {
+      "file": "GraphemeBreakProperty.dat",
+      "sha256": "96A721287DD38C6F9337D823879B47D062B024867225AFD3B045A18B27CB0AB2",
+      "ranges": 1429
+    },
+    {
+      "file": "EastAsianWidth.dat",
+      "sha256": "DA110619129470FB4D60E0868386420E1E87B820FA048E42C3D70A9CF9326203",
+      "ranges": 2678
+    },
+    {
+      "file": "ExtendedPictographic.dat",
+      "sha256": "C9FF1C73B9714851ED0C38876751C6753B487F3D0E2E89C27B867E95F38780A9",
+      "ranges": 451
+    },
+    {
+      "file": "IndicConjunctBreak.dat",
+      "sha256": "8F54149730BD52C00C3D9829D236299DCAFF5AD1240ADE6878C945A86E879C46",
+      "ranges": 505
+    },
+    {
+      "file": "BidiClass.dat",
+      "sha256": "39BCB9C1F06D9CFECC86D087CF2D82F9F2D4FDB3262C6311F58FC73819771F5A",
+      "ranges": 763
+    },
+    {
+      "file": "BidiMirroring.dat",
+      "sha256": "8A8C778AF9AC860B53E0856AC8DF841826817D95DD9C44C745C4123227D8D69E",
+      "ranges": 428
+    },
+    {
+      "file": "BidiBrackets.dat",
+      "sha256": "B5B2F49DE555379900DE6FD09F15E19B994647A7AC0A3D99314C4ECE77BB18D3",
+      "ranges": 128
+    }
+  ]
+}

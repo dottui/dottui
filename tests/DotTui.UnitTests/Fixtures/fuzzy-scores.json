@@ -1,0 +1,1202 @@
+[
+  {
+    "query": "",
+    "text": "claude-sonnet-4-5",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "gpt-5.1-codex",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "gemini-2.5-pro",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "Settings: Theme",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "/compact",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "/model",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "llama3.1:8b",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": true,
+    "score": 0
+  },
+  {
+    "query": "c",
+    "text": "claude-sonnet-4-5",
+    "isMatch": true,
+    "score": -15
+  },
+  {
+    "query": "c",
+    "text": "gpt-5.1-codex",
+    "isMatch": true,
+    "score": -9.2
+  },
+  {
+    "query": "c",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "c",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": true,
+    "score": 0.2
+  },
+  {
+    "query": "c",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": true,
+    "score": 0.2
+  },
+  {
+    "query": "c",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "c",
+    "text": "/compact",
+    "isMatch": true,
+    "score": -9.9
+  },
+  {
+    "query": "c",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "c",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "c",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": true,
+    "score": 0.30000000000000004
+  },
+  {
+    "query": "cl",
+    "text": "claude-sonnet-4-5",
+    "isMatch": true,
+    "score": -24.9
+  },
+  {
+    "query": "cl",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": true,
+    "score": 42.5
+  },
+  {
+    "query": "cl",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cl",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": true,
+    "score": 13.3
+  },
+  {
+    "query": "son45",
+    "text": "claude-sonnet-4-5",
+    "isMatch": true,
+    "score": -29.6
+  },
+  {
+    "query": "son45",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "son45",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "gpt-5.1-codex",
+    "isMatch": true,
+    "score": -47.3
+  },
+  {
+    "query": "gpt5",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "gpt5",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "gpt-5.1-codex",
+    "isMatch": true,
+    "score": -54.99999999999999
+  },
+  {
+    "query": "codex",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "codex",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "gemini-2.5-pro",
+    "isMatch": true,
+    "score": -26.3
+  },
+  {
+    "query": "g25p",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "g25p",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cat",
+    "text": "claude-sonnet-4-5",
+    "isMatch": true,
+    "score": 6.3999999999999995
+  },
+  {
+    "query": "cat",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cat",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cat",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": true,
+    "score": 33.300000000000004
+  },
+  {
+    "query": "cat",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": true,
+    "score": 1.4999999999999996
+  },
+  {
+    "query": "cat",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cat",
+    "text": "/compact",
+    "isMatch": true,
+    "score": -0.7000000000000003
+  },
+  {
+    "query": "cat",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cat",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "cat",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "tui fuzzy",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": true,
+    "score": -4.4
+  },
+  {
+    "query": "fz",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "fz",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "Settings: Theme",
+    "isMatch": true,
+    "score": -8.799999999999999
+  },
+  {
+    "query": "theme",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "theme",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "Settings: Theme",
+    "isMatch": true,
+    "score": -59.699999999999996
+  },
+  {
+    "query": "set th",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "set th",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": true,
+    "score": 32.6
+  },
+  {
+    "query": "/co",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "/compact",
+    "isMatch": true,
+    "score": -49.699999999999996
+  },
+  {
+    "query": "/co",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "/co",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "/model",
+    "isMatch": true,
+    "score": -24.400000000000002
+  },
+  {
+    "query": "mod",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "mod",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "l31",
+    "text": "llama3.1:8b",
+    "isMatch": true,
+    "score": -13.8
+  },
+  {
+    "query": "l31",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "8b",
+    "text": "llama3.1:8b",
+    "isMatch": true,
+    "score": -13.1
+  },
+  {
+    "query": "8b",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "unicode",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "ÜNÏ",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": true,
+    "score": -39.699999999999996
+  },
+  {
+    "query": "zzz",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "gpt-5.1-codex",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "zzz",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "claude-sonnet-4-5",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "gpt-5.1-codex",
+    "isMatch": true,
+    "score": -33.5
+  },
+  {
+    "query": "5.1",
+    "text": "gemini-2.5-pro",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "src/DotTui/Widgets/Catalog.cs",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "packages/tui/src/fuzzy.ts",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "Settings: Theme",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "/compact",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "/model",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "llama3.1:8b",
+    "isMatch": false,
+    "score": 0
+  },
+  {
+    "query": "5.1",
+    "text": "Ünïcödé Fïlé.md",
+    "isMatch": false,
+    "score": 0
+  }
+]
