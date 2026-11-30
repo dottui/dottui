@@ -2,6 +2,11 @@ name: release
 on: workflow_dispatch
 jobs:
   managed:
+    # managed.yml's changes job asks for pull-requests: read, and GitHub refuses the whole run if the caller
+    # does not grant it, even though that job is skipped here.
+    permissions:
+      contents: read
+      pull-requests: read
     uses: ./.github/workflows/managed.yml
   native:
     uses: ./.github/workflows/native.yml

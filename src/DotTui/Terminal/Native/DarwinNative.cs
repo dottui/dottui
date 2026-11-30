@@ -113,9 +113,6 @@ internal static partial class DarwinNative
     [LibraryImport(LibSystem)]
     internal static partial int getpid();
 
-    [LibraryImport(LibSystem)]
-    internal static partial int raise(int sig);
-
     internal const int FSetFd = 2, FdCloExec = 1;
 
     // ---- Pseudo-terminal master/slave creation and posix_spawn (see DotTui.Terminal.Pty.UnixPtyBackend) ----
