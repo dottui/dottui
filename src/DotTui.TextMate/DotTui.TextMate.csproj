@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.TextMate</AssemblyName><RootNamespace>DotTui.TextMate</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.TextMate</PackageId><Description>TextMate grammar engine for dotTUI: loads .tmLanguage.json grammars and highlights lines through ISyntaxHighlighter, with an Oniguruma-to-.NET regex translator and bundled starter grammars.</Description></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../DotTui/DotTui.csproj" /></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="DotTui.UnitTests" /></ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../data/textmate/*.tmLanguage.json" LogicalName="DotTui.TextMate.Grammars.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../data/textmate/manifest.json" LogicalName="DotTui.TextMate.Grammars.manifest.json" />
+    <!-- The grammars' own notices must travel with the grammars. -->
+    <None Include="../../data/textmate/LICENSES.md" Pack="true" PackagePath="TEXTMATE-GRAMMAR-LICENSES.md" Visible="false" />
+  </ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

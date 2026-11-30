@@ -1,0 +1,33 @@
+#nullable enable
+[DOTTUI001]DotTui.Web.DotTuiWebServer
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.<Clone>$() -> DotTui.Web.DotTuiWebServerOptions!
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.AccessToken.get -> string?
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.AccessToken.init -> void
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.AllowedHosts.get -> System.Collections.Generic.IReadOnlyList<string!>?
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.AllowedHosts.init -> void
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.DotTuiWebServerOptions() -> void
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.Endpoint.get -> System.Net.IPEndPoint!
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.Endpoint.init -> void
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.Equals(DotTui.Web.DotTuiWebServerOptions? other) -> bool
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.Listening.get -> System.Action<System.Uri!>?
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.Listening.init -> void
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.MaxSessions.get -> int
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.MaxSessions.init -> void
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.SessionFaulted.get -> System.Action<System.Exception!>?
+[DOTTUI001]DotTui.Web.DotTuiWebServerOptions.SessionFaulted.init -> void
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.DisposeAsync() -> System.Threading.Tasks.ValueTask
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.EnterAsync(DotTui.TerminalMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.ExitAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.GetSize() -> DotTui.TerminalSize
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.IsInteractive.get -> bool
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.ReadAsync(System.Memory<byte> destination, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.WebSocketTerminalTransport(System.Net.WebSockets.WebSocket! socket, DotTui.TerminalSize initialSize) -> void
+[DOTTUI001]DotTui.Web.WebSocketTerminalTransport.WriteAsync(System.ReadOnlyMemory<byte> source, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+[DOTTUI001]override DotTui.Web.DotTuiWebServerOptions.Equals(object? obj) -> bool
+[DOTTUI001]override DotTui.Web.DotTuiWebServerOptions.GetHashCode() -> int
+[DOTTUI001]override DotTui.Web.DotTuiWebServerOptions.ToString() -> string!
+[DOTTUI001]static DotTui.Web.DotTuiWebServer.RunAsync(DotTui.Web.DotTuiWebServerOptions! options, System.Func<DotTui.Terminal.ITerminalTransport!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>! runSession, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+[DOTTUI001]static DotTui.Web.DotTuiWebServerOptions.operator !=(DotTui.Web.DotTuiWebServerOptions? left, DotTui.Web.DotTuiWebServerOptions? right) -> bool
+[DOTTUI001]static DotTui.Web.DotTuiWebServerOptions.operator ==(DotTui.Web.DotTuiWebServerOptions? left, DotTui.Web.DotTuiWebServerOptions? right) -> bool

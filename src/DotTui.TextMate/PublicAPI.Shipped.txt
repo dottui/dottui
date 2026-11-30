@@ -1,0 +1,38 @@
+#nullable enable
+DotTui.TextMate.TextMateDiagnostic
+DotTui.TextMate.TextMateDiagnostic.<Clone>$() -> DotTui.TextMate.TextMateDiagnostic!
+DotTui.TextMate.TextMateDiagnostic.Deconstruct(out string! Scope, out string! Pattern, out string! Message) -> void
+DotTui.TextMate.TextMateDiagnostic.Equals(DotTui.TextMate.TextMateDiagnostic? other) -> bool
+DotTui.TextMate.TextMateDiagnostic.Message.get -> string!
+DotTui.TextMate.TextMateDiagnostic.Message.init -> void
+DotTui.TextMate.TextMateDiagnostic.Pattern.get -> string!
+DotTui.TextMate.TextMateDiagnostic.Pattern.init -> void
+DotTui.TextMate.TextMateDiagnostic.Scope.get -> string!
+DotTui.TextMate.TextMateDiagnostic.Scope.init -> void
+DotTui.TextMate.TextMateDiagnostic.TextMateDiagnostic(string! Scope, string! Pattern, string! Message) -> void
+DotTui.TextMate.TextMateGrammar
+DotTui.TextMate.TextMateGrammar.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<DotTui.TextMate.TextMateDiagnostic!>!
+DotTui.TextMate.TextMateGrammar.Name.get -> string?
+DotTui.TextMate.TextMateGrammar.ScopeName.get -> string!
+DotTui.TextMate.TextMateGrammars
+DotTui.TextMate.TextMateHighlighter
+DotTui.TextMate.TextMateHighlighter.Grammar.get -> DotTui.TextMate.TextMateGrammar!
+DotTui.TextMate.TextMateHighlighter.HighlightLine(System.ReadOnlySpan<char> line, DotTui.Editing.SyntaxState previous, System.Buffers.IBufferWriter<DotTui.Editing.HighlightSpan>! output) -> DotTui.Editing.SyntaxState
+DotTui.TextMate.TextMateHighlighter.TextMateHighlighter(DotTui.TextMate.TextMateGrammar! grammar, DotTui.TextMate.TextMateRegistry! registry, DotTui.Styling.Theme! theme) -> void
+DotTui.TextMate.TextMateHighlighterProvider
+DotTui.TextMate.TextMateHighlighterProvider.ForLanguage(string! languageId) -> DotTui.Editing.ISyntaxHighlighter?
+DotTui.TextMate.TextMateHighlighterProvider.TextMateHighlighterProvider(DotTui.TextMate.TextMateRegistry! registry, DotTui.Styling.Theme! theme) -> void
+DotTui.TextMate.TextMateRegistry
+DotTui.TextMate.TextMateRegistry.Add(DotTui.TextMate.TextMateGrammar! grammar) -> void
+DotTui.TextMate.TextMateRegistry.ScopeNames.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+DotTui.TextMate.TextMateRegistry.TextMateRegistry() -> void
+DotTui.TextMate.TextMateRegistry.TryGet(string! scopeName, out DotTui.TextMate.TextMateGrammar? grammar) -> bool
+override DotTui.TextMate.TextMateDiagnostic.Equals(object? obj) -> bool
+override DotTui.TextMate.TextMateDiagnostic.GetHashCode() -> int
+override DotTui.TextMate.TextMateDiagnostic.ToString() -> string!
+static DotTui.TextMate.TextMateDiagnostic.operator !=(DotTui.TextMate.TextMateDiagnostic? left, DotTui.TextMate.TextMateDiagnostic? right) -> bool
+static DotTui.TextMate.TextMateDiagnostic.operator ==(DotTui.TextMate.TextMateDiagnostic? left, DotTui.TextMate.TextMateDiagnostic? right) -> bool
+static DotTui.TextMate.TextMateGrammar.Load(System.ReadOnlySpan<byte> utf8Json) -> DotTui.TextMate.TextMateGrammar!
+static DotTui.TextMate.TextMateGrammars.BuiltinLanguageIds.get -> System.Collections.Generic.IReadOnlyList<string!>!
+static DotTui.TextMate.TextMateGrammars.CreateBuiltinRegistry() -> DotTui.TextMate.TextMateRegistry!
+static DotTui.TextMate.TextMateGrammars.TryGetGrammar(DotTui.TextMate.TextMateRegistry! registry, string! languageId, out DotTui.TextMate.TextMateGrammar? grammar) -> bool

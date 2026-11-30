@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.Audio</AssemblyName><RootNamespace>DotTui.Audio</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.Audio</PackageId><Description>PCM/WAV decoding, a real-time mixer and native audio output (PulseAudio, ALSA, WinMM, AudioQueue) for dotTUI.</Description><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

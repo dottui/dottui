@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><RootNamespace>DotTui.TestHost</RootNamespace><PublishAot>true</PublishAot><RuntimeIdentifiers>$(DotTuiAotRuntimeIdentifiers)</RuntimeIdentifiers><IsPackable>false</IsPackable></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/DotTui/DotTui.csproj" />
+    <ProjectReference Include="../../src/DotTui.Documents/DotTui.Documents.csproj" />
+    <ProjectReference Include="../../src/DotTui.Graphics/DotTui.Graphics.csproj" />
+    <ProjectReference Include="../../src/DotTui.Audio/DotTui.Audio.csproj" />
+    <ProjectReference Include="../../src/DotTui.Testing/DotTui.Testing.csproj" />
+    <ProjectReference Include="../../src/DotTui.Web/DotTui.Web.csproj" />
+  </ItemGroup>
+</Project>

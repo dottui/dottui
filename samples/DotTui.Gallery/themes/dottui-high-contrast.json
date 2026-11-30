@@ -1,0 +1,160 @@
+{
+  "name": "dotTUI High contrast",
+  "kind": "highContrast",
+  "base": "highContrast",
+  "tokens": {
+    "text": {
+      "fg": "#ffffff",
+      "bg": "#000000"
+    },
+    "textMuted": {
+      "fg": "#d0d7de"
+    },
+    "accent": {
+      "fg": "#00e5ff",
+      "bold": true
+    },
+    "border": {
+      "fg": "#ffffff"
+    },
+    "borderFocused": {
+      "fg": "#00e5ff",
+      "bold": true
+    },
+    "title": {
+      "fg": "#ffffff",
+      "bold": true
+    },
+    "selection": {
+      "fg": "#000000",
+      "bg": "#ffff00",
+      "bold": true
+    },
+    "selectionInactive": {
+      "fg": "#000000",
+      "bg": "#c0c8d0"
+    },
+    "focus": {
+      "bold": true,
+      "underline": "single"
+    },
+    "disabled": {
+      "fg": "#c0c8d0"
+    },
+    "link": {
+      "fg": "#00e5ff",
+      "underline": "single"
+    },
+    "error": {
+      "fg": "#ff9a5c",
+      "bold": true
+    },
+    "warning": {
+      "fg": "#ffff00",
+      "bold": true
+    },
+    "success": {
+      "fg": "#8cb4ff",
+      "bold": true
+    },
+    "info": {
+      "fg": "#00e5ff",
+      "bold": true
+    },
+    "overlay": {
+      "fg": "#ffffff",
+      "bg": "#000000"
+    },
+    "searchMatch": {
+      "fg": "#000000",
+      "bg": "#00e5ff"
+    },
+    "searchMatchActive": {
+      "fg": "#000000",
+      "bg": "#ffff00",
+      "bold": true
+    },
+    "syntaxComment": {
+      "fg": "#d0d7de"
+    },
+    "syntaxKeyword": {
+      "fg": "#ff9cf5"
+    },
+    "syntaxString": {
+      "fg": "#9bf59f"
+    },
+    "syntaxNumber": {
+      "fg": "#ffff00"
+    },
+    "syntaxConstant": {
+      "fg": "#ffff00"
+    },
+    "syntaxType": {
+      "fg": "#00e5ff"
+    },
+    "syntaxFunction": {
+      "fg": "#8cb4ff"
+    },
+    "syntaxTag": {
+      "fg": "#8cb4ff"
+    },
+    "syntaxAttribute": {
+      "fg": "#00e5ff"
+    },
+    "syntaxPunctuation": {
+      "fg": "#d0d7de"
+    },
+    "surfaceRaised": {
+      "bg": "#000000"
+    },
+    "onAccent": {
+      "fg": "#000000"
+    },
+    "onStatus": {
+      "fg": "#000000"
+    },
+    "onSelectionInactive": {
+      "fg": "#000000"
+    },
+    "markdownHeading": {
+      "fg": "#00e5ff",
+      "bold": true
+    },
+    "markdownLink": {
+      "fg": "#00e5ff",
+      "underline": "single"
+    },
+    "markdownLinkUrl": {
+      "fg": "#d0d7de"
+    },
+    "markdownCode": {
+      "bg": "#000000"
+    },
+    "markdownCodeBlock": {
+      "bg": "#000000"
+    },
+    "markdownCodeBlockBorder": {
+      "fg": "#ffffff"
+    },
+    "markdownQuote": {
+      "fg": "#d0d7de"
+    },
+    "markdownQuoteBorder": {
+      "fg": "#ffffff"
+    },
+    "markdownRule": {
+      "fg": "#ffffff"
+    },
+    "markdownListBullet": {
+      "fg": "#00e5ff",
+      "bold": true
+    },
+    "scrollbarTrack": {
+      "fg": "#ffffff"
+    },
+    "scrollbarThumb": {
+      "fg": "#ffffff",
+      "bg": "#000000"
+    }
+  }
+}

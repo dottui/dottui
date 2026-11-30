@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><RootNamespace>DotTui.Gallery</RootNamespace><IsPackable>false</IsPackable>
+    <!-- Opts in to the experimental packages: DotTui.Web (DOTTUI001), DotTui.Graphics.ThreeD (DOTTUI002) and DotTui.Audio.FFmpeg (DOTTUI003). -->
+    <NoWarn>$(NoWarn);DOTTUI001;DOTTUI002;DOTTUI003</NoWarn>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../../src/DotTui/DotTui.csproj" /><ProjectReference Include="../../src/DotTui.Documents/DotTui.Documents.csproj" /><ProjectReference Include="../../src/DotTui.Graphics/DotTui.Graphics.csproj" /><ProjectReference Include="../../src/DotTui.TextMate/DotTui.TextMate.csproj" /><ProjectReference Include="../../src/DotTui.Audio/DotTui.Audio.csproj" /><ProjectReference Include="../../src/DotTui.Audio.FFmpeg/DotTui.Audio.FFmpeg.csproj" /><ProjectReference Include="../../src/DotTui.Web/DotTui.Web.csproj" /></ItemGroup>
+  <ItemGroup><None Include="themes/*.json" Link="themes/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+</Project>

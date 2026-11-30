@@ -1,0 +1,389 @@
+#nullable enable
+DotTui.Graphics.Codecs.BmpDecoder
+DotTui.Graphics.Codecs.BmpDecoder.BmpDecoder() -> void
+DotTui.Graphics.Codecs.BmpDecoder.CanDecode(System.ReadOnlySpan<byte> header) -> bool
+DotTui.Graphics.Codecs.BmpDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.Codecs.BmpDecoder.Id.get -> string!
+DotTui.Graphics.Codecs.ExifOrientation
+DotTui.Graphics.Codecs.GifDecoder
+DotTui.Graphics.Codecs.GifDecoder.CanDecode(System.ReadOnlySpan<byte> header) -> bool
+DotTui.Graphics.Codecs.GifDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.Codecs.GifDecoder.GifDecoder() -> void
+DotTui.Graphics.Codecs.GifDecoder.Id.get -> string!
+DotTui.Graphics.Codecs.JpegDecoder
+DotTui.Graphics.Codecs.JpegDecoder.CanDecode(System.ReadOnlySpan<byte> header) -> bool
+DotTui.Graphics.Codecs.JpegDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.Codecs.JpegDecoder.Id.get -> string!
+DotTui.Graphics.Codecs.JpegDecoder.JpegDecoder() -> void
+DotTui.Graphics.Codecs.JpegEncoder
+DotTui.Graphics.Codecs.PngDecoder
+DotTui.Graphics.Codecs.PngDecoder.CanDecode(System.ReadOnlySpan<byte> header) -> bool
+DotTui.Graphics.Codecs.PngDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.Codecs.PngDecoder.Id.get -> string!
+DotTui.Graphics.Codecs.PngDecoder.PngDecoder() -> void
+DotTui.Graphics.Codecs.PngEncodeOptions
+DotTui.Graphics.Codecs.PngEncodeOptions.<Clone>$() -> DotTui.Graphics.Codecs.PngEncodeOptions!
+DotTui.Graphics.Codecs.PngEncodeOptions.AdaptiveFilter.get -> bool
+DotTui.Graphics.Codecs.PngEncodeOptions.AdaptiveFilter.init -> void
+DotTui.Graphics.Codecs.PngEncodeOptions.Compression.get -> System.IO.Compression.CompressionLevel
+DotTui.Graphics.Codecs.PngEncodeOptions.Compression.init -> void
+DotTui.Graphics.Codecs.PngEncodeOptions.Equals(DotTui.Graphics.Codecs.PngEncodeOptions? other) -> bool
+DotTui.Graphics.Codecs.PngEncodeOptions.PngEncodeOptions() -> void
+DotTui.Graphics.Codecs.PngEncoder
+DotTui.Graphics.Codecs.QoiDecoder
+DotTui.Graphics.Codecs.QoiDecoder.CanDecode(System.ReadOnlySpan<byte> header) -> bool
+DotTui.Graphics.Codecs.QoiDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.Codecs.QoiDecoder.Id.get -> string!
+DotTui.Graphics.Codecs.QoiDecoder.QoiDecoder() -> void
+DotTui.Graphics.IImageDecoder
+DotTui.Graphics.IImageDecoder.CanDecode(System.ReadOnlySpan<byte> header) -> bool
+DotTui.Graphics.IImageDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.IImageDecoder.Id.get -> string!
+DotTui.Graphics.ImageDecodeOptions
+DotTui.Graphics.ImageDecodeOptions.Equals(DotTui.Graphics.ImageDecodeOptions other) -> bool
+DotTui.Graphics.ImageDecodeOptions.ImageDecodeOptions() -> void
+DotTui.Graphics.ImageDecodeOptions.MaxDecodedPixels.get -> int
+DotTui.Graphics.ImageDecodeOptions.MaxDecodedPixels.init -> void
+DotTui.Graphics.ImageDecodeOptions.MaxLiveBytes.get -> long
+DotTui.Graphics.ImageDecodeOptions.MaxLiveBytes.init -> void
+DotTui.Graphics.ImageDecoder
+DotTui.Graphics.ImageDecoder.DecodeAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageSource!>
+DotTui.Graphics.ImageDecoder.Dispose() -> void
+DotTui.Graphics.ImageDecoder.ImageDecoder() -> void
+DotTui.Graphics.ImageDecoder.Register(DotTui.Graphics.IImageDecoder! decoder) -> void
+DotTui.Graphics.ImageDecoder.Unregister(string! id) -> bool
+DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageFit.Contain = 0 -> DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageFit.Cover = 1 -> DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageFit.Fill = 2 -> DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageFit.None = 3 -> DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageFrame
+DotTui.Graphics.ImageFrame.Dispose() -> void
+DotTui.Graphics.ImageFrame.Height.get -> int
+DotTui.Graphics.ImageFrame.Pixels.get -> System.ReadOnlyMemory<byte>
+DotTui.Graphics.ImageFrame.Width.get -> int
+DotTui.Graphics.ImageFrameExtensions
+DotTui.Graphics.ImageOptions
+DotTui.Graphics.ImageOptions.Capabilities.get -> DotTui.TerminalCapabilities?
+DotTui.Graphics.ImageOptions.Capabilities.init -> void
+DotTui.Graphics.ImageOptions.DefaultCellPixelHeight.get -> int
+DotTui.Graphics.ImageOptions.DefaultCellPixelHeight.init -> void
+DotTui.Graphics.ImageOptions.DefaultCellPixelWidth.get -> int
+DotTui.Graphics.ImageOptions.DefaultCellPixelWidth.init -> void
+DotTui.Graphics.ImageOptions.Equals(DotTui.Graphics.ImageOptions other) -> bool
+DotTui.Graphics.ImageOptions.Fit.get -> DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageOptions.Fit.init -> void
+DotTui.Graphics.ImageOptions.ImageOptions() -> void
+DotTui.Graphics.ImageOptions.Protocol.get -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageOptions.Protocol.init -> void
+DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageProtocol.Auto = 0 -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageProtocol.Blocks = 1 -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageProtocol.ITerm2 = 4 -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageProtocol.Kitty = 2 -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageProtocol.Sixel = 3 -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageProtocolNegotiator
+DotTui.Graphics.ImageSource
+DotTui.Graphics.ImageSource.Dispose() -> void
+DotTui.Graphics.ImageSource.FrameCount.get -> int
+DotTui.Graphics.ImageSource.GetFrameAsync(int index, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.ImageFrame!>
+DotTui.Graphics.ImageSource.Height.get -> int
+DotTui.Graphics.ImageSource.Width.get -> int
+DotTui.Graphics.ImageTranscoder
+DotTui.Graphics.ImageView
+DotTui.Graphics.ImageView.Fit.get -> DotTui.Graphics.ImageFit
+DotTui.Graphics.ImageView.Fit.init -> void
+DotTui.Graphics.ImageView.ImageView() -> void
+DotTui.Graphics.ImageView.Protocol.get -> DotTui.Graphics.ImageProtocol
+DotTui.Graphics.ImageView.Protocol.init -> void
+DotTui.Graphics.ImageView.Source.get -> DotTui.Graphics.ImageSource?
+DotTui.Graphics.ImageView.Source.init -> void
+DotTui.Graphics.PixelLease
+DotTui.Graphics.PixelLease.Area.get -> DotTui.Rect
+DotTui.Graphics.PixelLease.Dispose() -> void
+DotTui.Graphics.PixelLease.Key.get -> string!
+DotTui.Graphics.PixelLease.PixelHeight.get -> int
+DotTui.Graphics.PixelLease.PixelLease(string! key, DotTui.Rect area, DotTui.Graphics.PixelSurface! surface, string! presenterId = "dot-tui.images.blocks") -> void
+DotTui.Graphics.PixelLease.PixelLease(string! key, DotTui.Rect area, System.ReadOnlyMemory<byte> pixels, int pixelWidth, int pixelHeight, string! presenterId = "dot-tui.images.blocks") -> void
+DotTui.Graphics.PixelLease.PixelWidth.get -> int
+DotTui.Graphics.PixelLease.Pixels.get -> System.ReadOnlyMemory<byte>
+DotTui.Graphics.PixelLease.PresenterId.get -> string!
+DotTui.Graphics.PixelSurface
+DotTui.Graphics.PixelSurface.Clear(byte r, byte g, byte b, byte a = 255) -> void
+DotTui.Graphics.PixelSurface.Dispose() -> void
+DotTui.Graphics.PixelSurface.GetRow(int y) -> System.Span<byte>
+DotTui.Graphics.PixelSurface.Height.get -> int
+DotTui.Graphics.PixelSurface.PixelSurface(int width, int height) -> void
+DotTui.Graphics.PixelSurface.Pixels.get -> System.ReadOnlyMemory<byte>
+DotTui.Graphics.PixelSurface.Stride.get -> int
+DotTui.Graphics.PixelSurface.Width.get -> int
+DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.Auto = 0 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.Braille = 6 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.HalfBlock = 1 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.Monochrome = 3 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.Octant = 5 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.Quadrant = 2 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksMode.Sextant = 4 -> DotTui.Graphics.Presenters.BlocksMode
+DotTui.Graphics.Presenters.BlocksPresenter
+DotTui.Graphics.Presenters.BlocksPresenter.BlocksPresenter(DotTui.Graphics.Presenters.BlocksMode mode = DotTui.Graphics.Presenters.BlocksMode.Auto, System.Func<DotTui.ColorMode>? colorMode = null, System.Func<DotTui.TerminalCapabilities!>? capabilities = null) -> void
+DotTui.Graphics.Presenters.BlocksPresenter.Commit() -> void
+DotTui.Graphics.Presenters.BlocksPresenter.Dispose() -> void
+DotTui.Graphics.Presenters.BlocksPresenter.Id.get -> string!
+DotTui.Graphics.Presenters.BlocksPresenter.Invalidate() -> void
+DotTui.Graphics.Presenters.BlocksPresenter.Prepare(scoped DotTui.FrameLayerContext context, scoped System.ReadOnlySpan<DotTui.IFrameLayer!> layers) -> void
+DotTui.Graphics.Presenters.ITerm2PayloadTooLargeException
+DotTui.Graphics.Presenters.ITerm2PayloadTooLargeException.ITerm2PayloadTooLargeException(long payloadBytes, long limit) -> void
+DotTui.Graphics.Presenters.ITerm2PayloadTooLargeException.Limit.get -> long
+DotTui.Graphics.Presenters.ITerm2PayloadTooLargeException.PayloadBytes.get -> long
+DotTui.Graphics.Presenters.ITerm2Presenter
+DotTui.Graphics.Presenters.ITerm2Presenter.BuildSequences(string! key, System.ReadOnlySpan<byte> rgba, int pixelWidth, int pixelHeight, int cellWidth, int cellHeight) -> System.Collections.Generic.IReadOnlyList<byte[]!>!
+DotTui.Graphics.Presenters.ITerm2Presenter.Commit() -> void
+DotTui.Graphics.Presenters.ITerm2Presenter.Dispose() -> void
+DotTui.Graphics.Presenters.ITerm2Presenter.ITerm2Presenter(bool supportsMultipart35 = false) -> void
+DotTui.Graphics.Presenters.ITerm2Presenter.Id.get -> string!
+DotTui.Graphics.Presenters.ITerm2Presenter.Invalidate() -> void
+DotTui.Graphics.Presenters.ITerm2Presenter.Prepare(scoped DotTui.FrameLayerContext context, scoped System.ReadOnlySpan<DotTui.IFrameLayer!> layers) -> void
+DotTui.Graphics.Presenters.KittyPresenter
+DotTui.Graphics.Presenters.KittyPresenter.Commit() -> void
+DotTui.Graphics.Presenters.KittyPresenter.Dispose() -> void
+DotTui.Graphics.Presenters.KittyPresenter.Id.get -> string!
+DotTui.Graphics.Presenters.KittyPresenter.Invalidate() -> void
+DotTui.Graphics.Presenters.KittyPresenter.KittyPresenter() -> void
+DotTui.Graphics.Presenters.KittyPresenter.Prepare(scoped DotTui.FrameLayerContext context, scoped System.ReadOnlySpan<DotTui.IFrameLayer!> layers) -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer
+DotTui.Graphics.Presenters.SixelColorQuantizer.Result
+DotTui.Graphics.Presenters.SixelColorQuantizer.Result.Palette.get -> DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb[]!
+DotTui.Graphics.Presenters.SixelColorQuantizer.Result.PixelPaletteIndex.get -> int[]!
+DotTui.Graphics.Presenters.SixelColorQuantizer.Result.Result() -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.B.get -> byte
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.B.init -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.Deconstruct(out byte R, out byte G, out byte B) -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.Equals(DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb other) -> bool
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.G.get -> byte
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.G.init -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.R.get -> byte
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.R.init -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.Rgb() -> void
+DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.Rgb(byte R, byte G, byte B) -> void
+DotTui.Graphics.Presenters.SixelEncoder
+DotTui.Graphics.Presenters.SixelPresenter
+DotTui.Graphics.Presenters.SixelPresenter.Commit() -> void
+DotTui.Graphics.Presenters.SixelPresenter.CommittedOutput.get -> System.Collections.Generic.IReadOnlyList<DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion>!
+DotTui.Graphics.Presenters.SixelPresenter.Dispose() -> void
+DotTui.Graphics.Presenters.SixelPresenter.Id.get -> string!
+DotTui.Graphics.Presenters.SixelPresenter.Invalidate() -> void
+DotTui.Graphics.Presenters.SixelPresenter.Prepare(scoped DotTui.FrameLayerContext context, scoped System.ReadOnlySpan<DotTui.IFrameLayer!> layers) -> void
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Area.get -> DotTui.Rect
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Area.init -> void
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Deconstruct(out DotTui.Rect Area, out System.ReadOnlyMemory<byte> Payload) -> void
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Equals(DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion other) -> bool
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Payload.get -> System.ReadOnlyMemory<byte>
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Payload.init -> void
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.PresentedRegion() -> void
+DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.PresentedRegion(DotTui.Rect Area, System.ReadOnlyMemory<byte> Payload) -> void
+DotTui.Graphics.Presenters.SixelPresenter.SixelPresenter(int maxColors = 256) -> void
+DotTui.Graphics.RasterCanvas
+DotTui.Graphics.RasterCanvas.Fill(DotTui.Rect area, System.Numerics.Vector4 color) -> void
+DotTui.Graphics.RasterCanvas.Line(DotTui.Point a, DotTui.Point b, System.Numerics.Vector4 color) -> void
+DotTui.Graphics.RasterCanvas.RasterCanvas(DotTui.Graphics.PixelSurface! surface) -> void
+DotTui.Graphics.RasterCanvas.SetPixel(int x, int y, System.Numerics.Vector4 color) -> void
+DotTui.Graphics.RasterCanvas.Surface.get -> DotTui.Graphics.PixelSurface!
+DotTui.Graphics.ResampleFilter
+DotTui.Graphics.ResampleFilter.Bilinear = 1 -> DotTui.Graphics.ResampleFilter
+DotTui.Graphics.ResampleFilter.Lanczos3 = 2 -> DotTui.Graphics.ResampleFilter
+DotTui.Graphics.ResampleFilter.Nearest = 0 -> DotTui.Graphics.ResampleFilter
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Camera() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Camera(float near, float far) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Far.get -> float
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Far.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Near.get -> float
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Near.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Projection.get -> System.Numerics.Matrix4x4
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.Projection.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.View.get -> System.Numerics.Matrix4x4
+[DOTTUI002]DotTui.Graphics.ThreeD.Camera.View.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.<Clone>$() -> DotTui.Graphics.ThreeD.DirectionalLight!
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Color.get -> System.Numerics.Vector3
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Color.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Deconstruct(out System.Numerics.Vector3 Direction, out System.Numerics.Vector3 Color, out float Intensity) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Direction.get -> System.Numerics.Vector3
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Direction.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.DirectionalLight(System.Numerics.Vector3 Direction, System.Numerics.Vector3 Color, float Intensity = 1) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Equals(DotTui.Graphics.ThreeD.DirectionalLight? other) -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Intensity.get -> float
+[DOTTUI002]DotTui.Graphics.ThreeD.DirectionalLight.Intensity.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.AlphaTest.get -> float
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.AlphaTest.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Color.get -> System.Numerics.Vector4
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Color.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Material() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Texture.get -> DotTui.Graphics.ThreeD.Texture?
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Texture.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.TextureFilter.get -> DotTui.Graphics.ThreeD.TextureFilter
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.TextureFilter.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.TextureWrap.get -> DotTui.Graphics.ThreeD.TextureWrap
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.TextureWrap.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Transparent.get -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Transparent.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Unlit.get -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.Material.Unlit.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Mesh
+[DOTTUI002]DotTui.Graphics.ThreeD.Mesh.Indices.get -> System.Collections.Generic.IReadOnlyList<int>!
+[DOTTUI002]DotTui.Graphics.ThreeD.Mesh.Mesh(System.Collections.Generic.IReadOnlyList<DotTui.Graphics.ThreeD.Vertex>! vertices, System.Collections.Generic.IReadOnlyList<int>! indices) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Mesh.Vertices.get -> System.Collections.Generic.IReadOnlyList<DotTui.Graphics.ThreeD.Vertex>!
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.<Clone>$() -> DotTui.Graphics.ThreeD.ObjLoadOptions!
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.AssetRoot.get -> string!
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.AssetRoot.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.Equals(DotTui.Graphics.ThreeD.ObjLoadOptions? other) -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.MaxFaceVertices.get -> int
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.MaxFaceVertices.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.MaxTriangles.get -> int
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.MaxTriangles.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.MaxVertices.get -> int
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.MaxVertices.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.ObjLoadOptions() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.OpenAsset.get -> System.Func<string!, System.IO.Stream?>!
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoadOptions.OpenAsset.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoader
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoader.Load(System.IO.TextReader! input, DotTui.Graphics.ThreeD.ObjLoadOptions! options) -> DotTui.Graphics.ThreeD.Mesh!
+[DOTTUI002]DotTui.Graphics.ThreeD.ObjLoader.ObjLoader() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.<Clone>$() -> DotTui.Graphics.ThreeD.PointLight!
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Color.get -> System.Numerics.Vector3
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Color.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Deconstruct(out System.Numerics.Vector3 Position, out System.Numerics.Vector3 Color, out float Intensity) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Equals(DotTui.Graphics.ThreeD.PointLight? other) -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Intensity.get -> float
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Intensity.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.PointLight(System.Numerics.Vector3 Position, System.Numerics.Vector3 Color, float Intensity = 1) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Position.get -> System.Numerics.Vector3
+[DOTTUI002]DotTui.Graphics.ThreeD.PointLight.Position.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.Add(DotTui.Graphics.ThreeD.SceneNode! node) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.AmbientIntensity.get -> float
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.AmbientIntensity.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.DirectionalLights.get -> System.Collections.Generic.List<DotTui.Graphics.ThreeD.DirectionalLight!>!
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.Nodes.get -> System.Collections.Generic.IReadOnlyList<DotTui.Graphics.ThreeD.SceneNode!>!
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.PointLights.get -> System.Collections.Generic.List<DotTui.Graphics.ThreeD.PointLight!>!
+[DOTTUI002]DotTui.Graphics.ThreeD.Scene.Scene() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneDepthExceededException
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneDepthExceededException.SceneDepthExceededException() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Add(DotTui.Graphics.ThreeD.SceneNode! child) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Children.get -> System.Collections.Generic.IReadOnlyList<DotTui.Graphics.ThreeD.SceneNode!>!
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.LocalTransform.get -> System.Numerics.Matrix4x4
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.LocalTransform.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Material.get -> DotTui.Graphics.ThreeD.Material!
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Material.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Mesh.get -> DotTui.Graphics.ThreeD.Mesh?
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Mesh.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Name.get -> string?
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Name.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Parent.get -> DotTui.Graphics.ThreeD.SceneNode?
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.SceneNode() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Visible.get -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneNode.Visible.set -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.Camera.get -> DotTui.Graphics.ThreeD.Camera!
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.Camera.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.Protocol.get -> DotTui.Graphics.ImageProtocol
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.Protocol.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.Scene.get -> DotTui.Graphics.ThreeD.Scene?
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.Scene.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SceneView.SceneView() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SoftwareRenderer3D
+[DOTTUI002]DotTui.Graphics.ThreeD.SoftwareRenderer3D.Render(DotTui.Graphics.ThreeD.Scene! scene, DotTui.Graphics.ThreeD.Camera! camera, DotTui.Graphics.PixelSurface! target, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.SoftwareRenderer3D.SoftwareRenderer3D() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Texture
+[DOTTUI002]DotTui.Graphics.ThreeD.Texture.Surface.get -> DotTui.Graphics.PixelSurface!
+[DOTTUI002]DotTui.Graphics.ThreeD.Texture.Texture(DotTui.Graphics.PixelSurface! surface) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.TextureFilter
+[DOTTUI002]DotTui.Graphics.ThreeD.TextureFilter.Bilinear = 1 -> DotTui.Graphics.ThreeD.TextureFilter
+[DOTTUI002]DotTui.Graphics.ThreeD.TextureFilter.Nearest = 0 -> DotTui.Graphics.ThreeD.TextureFilter
+[DOTTUI002]DotTui.Graphics.ThreeD.TextureWrap
+[DOTTUI002]DotTui.Graphics.ThreeD.TextureWrap.Clamp = 0 -> DotTui.Graphics.ThreeD.TextureWrap
+[DOTTUI002]DotTui.Graphics.ThreeD.TextureWrap.Repeat = 1 -> DotTui.Graphics.ThreeD.TextureWrap
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Color.get -> System.Numerics.Vector4
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Color.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Deconstruct(out System.Numerics.Vector3 Position, out System.Numerics.Vector3 Normal, out System.Numerics.Vector2 TextureCoordinate, out System.Numerics.Vector4 Color) -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Equals(DotTui.Graphics.ThreeD.Vertex other) -> bool
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Normal.get -> System.Numerics.Vector3
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Normal.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Position.get -> System.Numerics.Vector3
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Position.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.TextureCoordinate.get -> System.Numerics.Vector2
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.TextureCoordinate.init -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Vertex() -> void
+[DOTTUI002]DotTui.Graphics.ThreeD.Vertex.Vertex(System.Numerics.Vector3 Position, System.Numerics.Vector3 Normal, System.Numerics.Vector2 TextureCoordinate, System.Numerics.Vector4 Color) -> void
+[DOTTUI002]override DotTui.Graphics.ThreeD.DirectionalLight.Equals(object? obj) -> bool
+[DOTTUI002]override DotTui.Graphics.ThreeD.DirectionalLight.GetHashCode() -> int
+[DOTTUI002]override DotTui.Graphics.ThreeD.DirectionalLight.ToString() -> string!
+[DOTTUI002]override DotTui.Graphics.ThreeD.ObjLoadOptions.Equals(object? obj) -> bool
+[DOTTUI002]override DotTui.Graphics.ThreeD.ObjLoadOptions.GetHashCode() -> int
+[DOTTUI002]override DotTui.Graphics.ThreeD.ObjLoadOptions.ToString() -> string!
+[DOTTUI002]override DotTui.Graphics.ThreeD.PointLight.Equals(object? obj) -> bool
+[DOTTUI002]override DotTui.Graphics.ThreeD.PointLight.GetHashCode() -> int
+[DOTTUI002]override DotTui.Graphics.ThreeD.PointLight.ToString() -> string!
+[DOTTUI002]override DotTui.Graphics.ThreeD.Vertex.GetHashCode() -> int
+[DOTTUI002]static DotTui.Graphics.ThreeD.DirectionalLight.operator !=(DotTui.Graphics.ThreeD.DirectionalLight? left, DotTui.Graphics.ThreeD.DirectionalLight? right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.DirectionalLight.operator ==(DotTui.Graphics.ThreeD.DirectionalLight? left, DotTui.Graphics.ThreeD.DirectionalLight? right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.ObjLoadOptions.operator !=(DotTui.Graphics.ThreeD.ObjLoadOptions? left, DotTui.Graphics.ThreeD.ObjLoadOptions? right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.ObjLoadOptions.operator ==(DotTui.Graphics.ThreeD.ObjLoadOptions? left, DotTui.Graphics.ThreeD.ObjLoadOptions? right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.PointLight.operator !=(DotTui.Graphics.ThreeD.PointLight? left, DotTui.Graphics.ThreeD.PointLight? right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.PointLight.operator ==(DotTui.Graphics.ThreeD.PointLight? left, DotTui.Graphics.ThreeD.PointLight? right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.Vertex.operator !=(DotTui.Graphics.ThreeD.Vertex left, DotTui.Graphics.ThreeD.Vertex right) -> bool
+[DOTTUI002]static DotTui.Graphics.ThreeD.Vertex.operator ==(DotTui.Graphics.ThreeD.Vertex left, DotTui.Graphics.ThreeD.Vertex right) -> bool
+const DotTui.Graphics.Presenters.BlocksPresenter.PresenterId = "dot-tui.images.blocks" -> string!
+const DotTui.Graphics.Presenters.ITerm2Presenter.MaxSinglePayloadBytes = 1048576 -> int
+const DotTui.Graphics.Presenters.ITerm2Presenter.MultipartChunkBytes = 65536 -> int
+const DotTui.Graphics.Presenters.ITerm2Presenter.PresenterId = "dot-tui.images.iterm2" -> string!
+const DotTui.Graphics.Presenters.KittyPresenter.PresenterId = "dot-tui.images.kitty" -> string!
+const DotTui.Graphics.Presenters.SixelPresenter.PresenterId = "dot-tui.images.sixel" -> string!
+override DotTui.Graphics.Codecs.PngEncodeOptions.Equals(object? obj) -> bool
+override DotTui.Graphics.Codecs.PngEncodeOptions.GetHashCode() -> int
+override DotTui.Graphics.Codecs.PngEncodeOptions.ToString() -> string!
+override DotTui.Graphics.ImageDecodeOptions.GetHashCode() -> int
+override DotTui.Graphics.ImageOptions.GetHashCode() -> int
+override DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.GetHashCode() -> int
+override DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.GetHashCode() -> int
+static DotTui.Graphics.Codecs.ExifOrientation.Apply(DotTui.Graphics.PixelSurface! source, int orientation) -> DotTui.Graphics.PixelSurface!
+static DotTui.Graphics.Codecs.ExifOrientation.Read(System.ReadOnlySpan<byte> jpeg) -> int
+static DotTui.Graphics.Codecs.JpegEncoder.Encode(DotTui.Graphics.PixelSurface! surface, int quality = 80) -> byte[]!
+static DotTui.Graphics.Codecs.PngEncodeOptions.operator !=(DotTui.Graphics.Codecs.PngEncodeOptions? left, DotTui.Graphics.Codecs.PngEncodeOptions? right) -> bool
+static DotTui.Graphics.Codecs.PngEncodeOptions.operator ==(DotTui.Graphics.Codecs.PngEncodeOptions? left, DotTui.Graphics.Codecs.PngEncodeOptions? right) -> bool
+static DotTui.Graphics.Codecs.PngEncoder.Encode(DotTui.Graphics.PixelSurface! surface, DotTui.Graphics.Codecs.PngEncodeOptions? options = null) -> byte[]!
+static DotTui.Graphics.Codecs.PngEncoder.Encode(System.ReadOnlySpan<byte> rgba, int width, int height, DotTui.Graphics.Codecs.PngEncodeOptions? options = null) -> byte[]!
+static DotTui.Graphics.ImageDecodeOptions.operator !=(DotTui.Graphics.ImageDecodeOptions left, DotTui.Graphics.ImageDecodeOptions right) -> bool
+static DotTui.Graphics.ImageDecodeOptions.operator ==(DotTui.Graphics.ImageDecodeOptions left, DotTui.Graphics.ImageDecodeOptions right) -> bool
+static DotTui.Graphics.ImageFrameExtensions.DrawImage(this DotTui.Frame frame, DotTui.Graphics.ImageSource! image, DotTui.Rect area, DotTui.Graphics.ImageOptions options) -> void
+static DotTui.Graphics.ImageOptions.operator !=(DotTui.Graphics.ImageOptions left, DotTui.Graphics.ImageOptions right) -> bool
+static DotTui.Graphics.ImageOptions.operator ==(DotTui.Graphics.ImageOptions left, DotTui.Graphics.ImageOptions right) -> bool
+static DotTui.Graphics.ImageProtocolNegotiator.Negotiate(DotTui.Graphics.ImageProtocol requested, DotTui.TerminalCapabilities? capabilities) -> string!
+static DotTui.Graphics.ImageTranscoder.DecodeOrientedAsync(System.IO.Stream! input, DotTui.Graphics.ImageDecodeOptions options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Graphics.PixelSurface!>
+static DotTui.Graphics.ImageTranscoder.Resize(DotTui.Graphics.PixelSurface! source, int width, int height, DotTui.Graphics.ResampleFilter filter = DotTui.Graphics.ResampleFilter.Lanczos3) -> DotTui.Graphics.PixelSurface!
+static DotTui.Graphics.Presenters.SixelColorQuantizer.Quantize(System.ReadOnlySpan<byte> rgba, int width, int height, int maxColors, byte alphaThreshold = 128) -> DotTui.Graphics.Presenters.SixelColorQuantizer.Result
+static DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.operator !=(DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb left, DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb right) -> bool
+static DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.operator ==(DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb left, DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb right) -> bool
+static DotTui.Graphics.Presenters.SixelEncoder.Encode(DotTui.Graphics.Presenters.SixelColorQuantizer.Result quantized, int width, int height) -> byte[]!
+static DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.operator !=(DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion left, DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion right) -> bool
+static DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.operator ==(DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion left, DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion right) -> bool
+static DotTui.Graphics.RasterCanvas.ComputeFit(int sourceWidth, int sourceHeight, int destWidth, int destHeight, DotTui.Graphics.ImageFit fit) -> (DotTui.Rect Source, DotTui.Rect Dest)
+static DotTui.Graphics.RasterCanvas.Resample(System.ReadOnlySpan<byte> source, int sourceStrideWidth, DotTui.Rect srcRect, DotTui.Graphics.PixelSurface! dest, DotTui.Rect dstRect, DotTui.Graphics.ResampleFilter filter) -> void
+~[DOTTUI002]override DotTui.Graphics.ThreeD.Vertex.Equals(object obj) -> bool
+~[DOTTUI002]override DotTui.Graphics.ThreeD.Vertex.ToString() -> string
+~override DotTui.Graphics.ImageDecodeOptions.Equals(object obj) -> bool
+~override DotTui.Graphics.ImageDecodeOptions.ToString() -> string
+~override DotTui.Graphics.ImageOptions.Equals(object obj) -> bool
+~override DotTui.Graphics.ImageOptions.ToString() -> string
+~override DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.Equals(object obj) -> bool
+~override DotTui.Graphics.Presenters.SixelColorQuantizer.Rgb.ToString() -> string
+~override DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.Equals(object obj) -> bool
+~override DotTui.Graphics.Presenters.SixelPresenter.PresentedRegion.ToString() -> string

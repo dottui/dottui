@@ -1,0 +1,5 @@
+self-hosted-runner:
+  labels:
+    - self-hosted-linux-musl-x64
+    - self-hosted-linux-musl-arm64
+    - self-hosted-windows-arm64

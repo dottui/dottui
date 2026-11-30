@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)artifacts/packages/$(Configuration)</PackageOutputPath>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+  <Target Name="EnsureArtifactDirectories" BeforeTargets="Build;Pack">
+    <MakeDir Directories="$(BaseOutputPath);$(BaseIntermediateOutputPath);$(PackageOutputPath)" />
+  </Target>
+</Project>

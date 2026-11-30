@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <MSTestSdkVersion>4.4.0</MSTestSdkVersion>
+    <MtpTrxVersion>2.4.0</MtpTrxVersion>
+    <CodeCoverageVersion>18.11.0</CodeCoverageVersion>
+  </PropertyGroup>
+</Project>

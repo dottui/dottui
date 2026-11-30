@@ -1,0 +1,147 @@
+{
+  "name": "dotTUI Dark",
+  "kind": "dark",
+  "base": "dark",
+  "tokens": {
+    "textMuted": {
+      "fg": "#9aa8b6"
+    },
+    "accent": {
+      "fg": "#4cc9e8",
+      "bold": true
+    },
+    "border": {
+      "fg": "#66768a"
+    },
+    "borderFocused": {
+      "fg": "#4cc9e8"
+    },
+    "title": {
+      "bold": true
+    },
+    "selection": {
+      "fg": "#06151b",
+      "bg": "#4cc9e8",
+      "bold": true
+    },
+    "selectionInactive": {
+      "fg": "#e4eaf0",
+      "bg": "#33414f"
+    },
+    "focus": {
+      "fg": "#06151b",
+      "bg": "#4cc9e8"
+    },
+    "disabled": {
+      "fg": "#7b8896"
+    },
+    "link": {
+      "fg": "#4cc9e8",
+      "underline": "single"
+    },
+    "error": {
+      "fg": "#ff7a45"
+    },
+    "warning": {
+      "fg": "#f2c14e"
+    },
+    "success": {
+      "fg": "#7fa6ff"
+    },
+    "info": {
+      "fg": "#4cc9e8"
+    },
+    "overlay": {
+      "fg": "#e4eaf0",
+      "bg": "#232d38"
+    },
+    "searchMatch": {
+      "fg": "#0b1117",
+      "bg": "#f2c14e"
+    },
+    "searchMatchActive": {
+      "fg": "#0b1117",
+      "bg": "#ff9f6e",
+      "bold": true
+    },
+    "syntaxComment": {
+      "fg": "#8a98a6"
+    },
+    "syntaxKeyword": {
+      "fg": "#e08cf0"
+    },
+    "syntaxString": {
+      "fg": "#8fd694"
+    },
+    "syntaxNumber": {
+      "fg": "#f2c14e"
+    },
+    "syntaxConstant": {
+      "fg": "#f2c14e"
+    },
+    "syntaxType": {
+      "fg": "#4cc9e8"
+    },
+    "syntaxFunction": {
+      "fg": "#7fa6ff"
+    },
+    "syntaxTag": {
+      "fg": "#7fa6ff"
+    },
+    "syntaxAttribute": {
+      "fg": "#4cc9e8"
+    },
+    "syntaxPunctuation": {
+      "fg": "#9aa8b6"
+    },
+    "surfaceRaised": {
+      "bg": "#19212a"
+    },
+    "onAccent": {
+      "fg": "#06151b"
+    },
+    "onStatus": {
+      "fg": "#0b1117"
+    },
+    "onSelectionInactive": {
+      "fg": "#e4eaf0"
+    },
+    "markdownHeading": {
+      "fg": "#4cc9e8",
+      "bold": true
+    },
+    "markdownLink": {
+      "fg": "#4cc9e8",
+      "underline": "single"
+    },
+    "markdownLinkUrl": {
+      "fg": "#9aa8b6"
+    },
+    "markdownCode": {
+      "bg": "#19212a"
+    },
+    "markdownCodeBlock": {
+      "bg": "#19212a"
+    },
+    "markdownCodeBlockBorder": {
+      "fg": "#66768a"
+    },
+    "markdownQuote": {
+      "fg": "#9aa8b6"
+    },
+    "markdownQuoteBorder": {
+      "fg": "#66768a"
+    },
+    "markdownRule": {
+      "fg": "#66768a"
+    },
+    "markdownListBullet": {
+      "fg": "#4cc9e8",
+      "bold": true
+    },
+    "scrollbarTrack": {
+      "fg": "#66768a"
+    },
+    "scrollbarThumb": {}
+  }
+}

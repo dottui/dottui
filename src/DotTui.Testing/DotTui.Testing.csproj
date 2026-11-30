@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.Testing</AssemblyName><RootNamespace>DotTui.Testing</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.Testing</PackageId><Description>Deterministic in-memory terminal, manual clock and application harness for testing dotTUI applications.</Description></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../DotTui/DotTui.csproj" /></ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

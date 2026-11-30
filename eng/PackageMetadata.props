@@ -1,0 +1,46 @@
+<Project>
+  <PropertyGroup>
+    <PackageVersion Condition="'$(PackageVersion)' == ''">0.1.0-alpha.1</PackageVersion>
+    <!-- Keep the assembly and informational versions in step with the package, so consumers can read it at runtime. -->
+    <Version Condition="'$(Version)' == ''">$(PackageVersion)</Version>
+    <Authors>Mark Pitt</Authors>
+    <Company>Mark Pitt</Company>
+    <Copyright>Copyright (c) 2026 Mark Pitt</Copyright>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/dottui/dottui</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/dottui/dottui</PackageProjectUrl>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageTags>tui;terminal;console;ansi;ui;csharp;dotnet;nativeaot</PackageTags>
+    <RepositoryType>git</RepositoryType>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <!-- Source Link: the packages name the repository and commit they were built from, and the symbols
+         point a debugger at the exact sources. Files that git does not track (generated code) are embedded. -->
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+  </PropertyGroup>
+  <!-- The public API of every package is declared in PublicAPI.Shipped.txt (what a published package has)
+       and PublicAPI.Unshipped.txt (what has changed since) beside its project file. A public member that is
+       added, changed or removed without the matching line fails the build, so every API change is a
+       reviewed diff. -->
+  <PropertyGroup>
+    <!-- RS0026 and RS0027 object to more than one overload with optional parameters. Five existing pairs
+         do that (Tween, WriteAboveAsync, ToSvg, TerminalSession.OpenAsync, StreamTerminalTransport); each
+         differs in a required parameter, so no call is ambiguous. Not enforced until those are reviewed. -->
+    <NoWarn>$(NoWarn);RS0026;RS0027</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="4.14.0" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildProjectDirectory)/PublicAPI.Shipped.txt" />
+    <AdditionalFiles Include="$(MSBuildProjectDirectory)/PublicAPI.Unshipped.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)../README.md" Pack="true" PackagePath="\" Visible="false" />
+    <None Include="$(MSBuildThisFileDirectory)icon.png" Pack="true" PackagePath="\" Visible="false" />
+    <!-- The licences and the third-party notices travel in every package; eng/check-package-contents.py checks it. -->
+    <None Include="$(MSBuildThisFileDirectory)../LICENSE" Pack="true" PackagePath="\" Visible="false" />
+    <None Include="$(MSBuildThisFileDirectory)../THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
+</Project>

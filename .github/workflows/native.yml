@@ -1,0 +1,60 @@
+name: native
+on:
+  workflow_dispatch:
+  workflow_call:
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Every lane runs on a GitHub-hosted runner of the RID's own OS and architecture. The
+          # linux-musl lanes run eng/native-lane.sh inside an Alpine container on the matching Linux
+          # runner: musl libc and userland, the host kernel's real PTY and ALSA devices. Which evidence
+          # cells gate each RID (and which are advisory) is defined once, in eng/native-cells.json.
+          - {os: ubuntu-22.04,     arch: x64,   rid: linux-x64,        executionMode: AOT, alpine: false, requiredProfile: baseline}
+          - {os: ubuntu-24.04-arm, arch: arm64, rid: linux-arm64,      executionMode: AOT, alpine: false, requiredProfile: baseline}
+          - {os: ubuntu-22.04,     arch: x64,   rid: linux-musl-x64,   executionMode: AOT, alpine: true,  requiredProfile: baseline}
+          - {os: ubuntu-24.04-arm, arch: arm64, rid: linux-musl-arm64, executionMode: AOT, alpine: true,  requiredProfile: baseline}
+          - {os: macos-15-intel,   arch: x64,   rid: osx-x64,          executionMode: AOT, alpine: false, requiredProfile: baseline}
+          - {os: macos-15,         arch: arm64, rid: osx-arm64,        executionMode: AOT, alpine: false, requiredProfile: baseline}
+          - {os: windows-2022,     arch: x64,   rid: win-x64,          executionMode: AOT, alpine: false, requiredProfile: baseline}
+          - {os: windows-11-arm,   arch: arm64, rid: win-arm64,        executionMode: AOT, alpine: false, requiredProfile: baseline}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      # Linux lanes provision a real terminal emulator (xterm) and the ALSA tools, and check them against
+      # the eng/ci manifests. The hosted Azure kernel has no sound modules, so no ALSA card exists and the
+      # audio-devices cell reports unprovisioned; eng/native-cells.json keeps it advisory on every RID.
+      - name: Provision terminal emulator and ALSA tools
+        if: runner.os == 'Linux' && !matrix.alpine
+        run: sudo apt-get update && sudo apt-get install -y xterm alsa-utils
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+        if: ${{ !matrix.alpine }}
+        with: { global-json-file: global.json }
+      - name: Native lane
+        if: ${{ !matrix.alpine }}
+        shell: bash
+        env:
+          DOTTUI_TEST_TERMINALS: ${{ runner.os == 'Linux' && 'eng/ci/terminals.linux.json' || '' }}
+          DOTTUI_TEST_AUDIO: ${{ runner.os == 'Linux' && 'eng/ci/audio.linux.json' || '' }}
+        run: bash eng/native-lane.sh ${{ matrix.rid }}
+      - name: Native lane (Alpine container)
+        if: ${{ matrix.alpine }}
+        run: |
+          docker run --rm -v "$PWD:/work" -w /work \
+            -e DOTTUI_TEST_TERMINALS=eng/ci/terminals.linux.json -e DOTTUI_TEST_AUDIO=eng/ci/audio.linux.json \
+            alpine:3.22 sh eng/native-lane-alpine.sh ${{ matrix.rid }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: native-${{ matrix.rid }}
+          path: |
+            artifacts/test-results/${{ matrix.rid }}/
+            artifacts/native/${{ matrix.rid }}/
+            artifacts/aot/${{ matrix.rid }}/
+            artifacts/*.json
+          if-no-files-found: warn
+          # release.yml reads these in the same run, so a week is plenty.
+          retention-days: 7

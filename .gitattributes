@@ -1,0 +1,3 @@
+# Vendored third-party files are verified byte-for-byte against SHA-256 manifests: never normalise line endings.
+data/web/xterm/* -text
+data/textmate/* -text

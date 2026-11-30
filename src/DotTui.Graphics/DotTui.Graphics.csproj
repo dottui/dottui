@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.Graphics</AssemblyName><RootNamespace>DotTui.Graphics</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.Graphics</PackageId><Description>Image decoding (PNG, JPEG, GIF, BMP, QOI), Kitty/Sixel/iTerm2/cell-block image presenters and a software 3D renderer for dotTUI.</Description><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../DotTui/DotTui.csproj" /></ItemGroup>
+  <ItemGroup><Compile Include="../Shared/PathSafety.cs" Link="Shared/PathSafety.cs" /></ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

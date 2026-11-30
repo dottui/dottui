@@ -1,0 +1,20 @@
+<Solution>
+  <Project Path="src/DotTui/DotTui.csproj" />
+  <Project Path="src/DotTui.Documents/DotTui.Documents.csproj" />
+  <Project Path="src/DotTui.Graphics/DotTui.Graphics.csproj" />
+  <Project Path="src/DotTui.Audio/DotTui.Audio.csproj" />
+  <Project Path="src/DotTui.Audio.FFmpeg/DotTui.Audio.FFmpeg.csproj" />
+  <Project Path="src/DotTui.Web/DotTui.Web.csproj" />
+  <Project Path="src/DotTui.TextMate/DotTui.TextMate.csproj" />
+  <Project Path="src/DotTui.Testing/DotTui.Testing.csproj" />
+  <Project Path="tests/DotTui.UnitTests/DotTui.UnitTests.csproj" />
+  <Project Path="tests/DotTui.IntegrationTests/DotTui.IntegrationTests.csproj" />
+  <Project Path="tests/DotTui.TestHost/DotTui.TestHost.csproj" />
+  <Project Path="tests/DotTui.TestInfrastructure/DotTui.TestInfrastructure.csproj" />
+  <Project Path="samples/DotTui.Gallery/DotTui.Gallery.csproj" />
+  <Project Path="samples/DotTui.Immediate/DotTui.Immediate.csproj" />
+  <Project Path="samples/DotTui.Retained/DotTui.Retained.csproj" />
+  <Project Path="tools/DotTui.Verify/DotTui.Verify.csproj" />
+  <Project Path="tools/DotTui.UnicodeGen/DotTui.UnicodeGen.csproj" />
+  <Project Path="tools/DotTui.Screenshots/DotTui.Screenshots.csproj" />
+</Solution>

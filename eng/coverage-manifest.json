@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "assemblies": ["DotTui", "DotTui.Documents", "DotTui.Graphics", "DotTui.Audio", "DotTui.Audio.FFmpeg", "DotTui.Testing"],
+  "excludeGeneratedInterop": true,
+  "excludeLiteralData": true,
+  "minimumLine": 95,
+  "minimumBranch": 90
+}

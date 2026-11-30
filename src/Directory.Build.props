@@ -1,0 +1,14 @@
+<Project>
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+  <PropertyGroup>
+    <!-- Every project under src/ ships as a public NuGet package with an auto-generated DocFX
+         API reference (docs/public/api/); CS1591 stays a hard error here so every public member
+         is documented. Re-declaring NoWarn (not appending to it) intentionally drops the
+         repo-root CS1591 suppression while keeping CA1416 (platform-compatibility warnings from
+         the native terminal transports), matching the two NoWarn entries in the root
+         Directory.Build.props. -->
+    <NoWarn>CA1416</NoWarn>
+    <!-- Shipped libraries are in DotTui.TestHost's AOT publish graph; see the root Directory.Build.props. -->
+    <RuntimeIdentifiers>$(DotTuiAotRuntimeIdentifiers)</RuntimeIdentifiers>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "buffer-bounds",
+      "expected": "buffer-bounds.json",
+      "testFilter": "TestCategory=acceptance:buffer-bounds"
+    },
+    {
+      "id": "unicode-width",
+      "expected": "unicode-width.json",
+      "testFilter": "TestCategory=acceptance:unicode-width",
+      "fixturePath": "data/unicode/17.0.0"
+    },
+    {
+      "id": "bidi-caret",
+      "expected": "bidi-caret.json",
+      "testFilter": "TestCategory=acceptance:bidi-caret"
+    },
+    {
+      "id": "wide-cell-diff",
+      "expected": "wide-cell-diff.json",
+      "testFilter": "TestCategory=acceptance:wide-cell-diff"
+    },
+    {
+      "id": "layout-split",
+      "expected": "layout-split.json",
+      "testFilter": "TestCategory=acceptance:layout-split"
+    },
+    {
+      "id": "parser-fragmentation",
+      "expected": "parser-fragmentation.json",
+      "testFilter": "TestCategory=acceptance:parser-fragmentation"
+    },
+    {
+      "id": "parser-timeouts",
+      "expected": "parser-timeouts.json",
+      "testFilter": "TestCategory=acceptance:parser-timeouts"
+    },
+    {
+      "id": "capability-interleave",
+      "expected": "capability-interleave.json",
+      "testFilter": "TestCategory=acceptance:capability-interleave"
+    },
+    {
+      "id": "terminal-restore",
+      "expected": "terminal-restore.json",
+      "testFilter": "TestCategory=acceptance:terminal-restore"
+    },
+    {
+      "id": "terminal-capability-probe",
+      "expected": "terminal-capability-probe.json",
+      "testFilter": "TestCategory=acceptance:terminal-capability-probe"
+    },
+    {
+      "id": "terminal-mode-lifecycle",
+      "expected": "terminal-mode-lifecycle.json",
+      "testFilter": "TestCategory=acceptance:terminal-mode-lifecycle"
+    },
+    {
+      "id": "terminal-colour-mode",
+      "expected": "terminal-colour-mode.json",
+      "testFilter": "TestCategory=acceptance:terminal-colour-mode"
+    },
+    {
+      "id": "inline-viewport",
+      "expected": "inline-viewport.json",
+      "testFilter": "TestCategory=acceptance:inline-viewport"
+    },
+    {
+      "id": "themes",
+      "expected": "themes.json",
+      "testFilter": "TestCategory=acceptance:themes"
+    },
+    {
+      "id": "clipboard",
+      "expected": "clipboard.json",
+      "testFilter": "TestCategory=acceptance:clipboard"
+    },
+    {
+      "id": "click-count",
+      "expected": "click-count.json",
+      "testFilter": "TestCategory=acceptance:click-count"
+    },
+    {
+      "id": "text-input-selection",
+      "expected": "text-input-selection.json",
+      "testFilter": "TestCategory=acceptance:text-input-selection"
+    },
+    {
+      "id": "text-editor-selection",
+      "expected": "text-editor-selection.json",
+      "testFilter": "TestCategory=acceptance:text-editor-selection"
+    },
+    {
+      "id": "terminal-extras",
+      "expected": "terminal-extras.json",
+      "testFilter": "TestCategory=acceptance:terminal-extras"
+    },
+    {
+      "id": "terminal-probed-modes",
+      "expected": "terminal-probed-modes.json",
+      "testFilter": "TestCategory=acceptance:terminal-probed-modes"
+    },
+    {
+      "id": "resize-modes",
+      "expected": "resize-modes.json",
+      "testFilter": "TestCategory=acceptance:resize-modes"
+    },
+    {
+      "id": "focus-pointer",
+      "expected": "focus-pointer.json",
+      "testFilter": "TestCategory=acceptance:focus-pointer"
+    },
+    {
+      "id": "catalog-virtual",
+      "expected": "catalog-virtual.json",
+      "testFilter": "TestCategory=acceptance:catalog-virtual"
+    },
+    {
+      "id": "editor-oracle",
+      "expected": "editor-oracle.json",
+      "testFilter": "TestCategory=acceptance:editor-oracle"
+    },
+    {
+      "id": "dispatcher-pressure",
+      "expected": "dispatcher-pressure.json",
+      "testFilter": "TestCategory=acceptance:dispatcher-pressure"
+    },
+    {
+      "id": "search-version",
+      "expected": "search-version.json",
+      "testFilter": "TestCategory=acceptance:search-version"
+    },
+    {
+      "id": "security-redaction",
+      "expected": "security-redaction.json",
+      "testFilter": "TestCategory=acceptance:security-redaction"
+    },
+    {
+      "id": "markdown-stream",
+      "expected": "markdown-stream.json",
+      "testFilter": "TestCategory=acceptance:markdown-stream",
+      "fixturePath": "data/commonmark/0.31.2"
+    },
+    {
+      "id": "markdown-extensions",
+      "expected": "markdown-extensions.json",
+      "testFilter": "TestCategory=acceptance:markdown-extensions"
+    },
+    {
+      "id": "markdown-render",
+      "expected": "markdown-render.json",
+      "testFilter": "TestCategory=acceptance:markdown-render"
+    },
+    {
+      "id": "markdown-tables",
+      "expected": "markdown-tables.json",
+      "testFilter": "TestCategory=acceptance:markdown-tables"
+    },
+    {
+      "id": "markdown-incremental",
+      "expected": "markdown-incremental.json",
+      "testFilter": "TestCategory=acceptance:markdown-incremental"
+    },
+    {
+      "id": "lexer-diff",
+      "expected": "lexer-diff.json",
+      "testFilter": "TestCategory=acceptance:lexer-diff"
+    },
+    {
+      "id": "timeline-clock",
+      "expected": "timeline-clock.json",
+      "testFilter": "TestCategory=acceptance:timeline-clock"
+    },
+    {
+      "id": "image-codecs",
+      "expected": "image-codecs.json",
+      "testFilter": "TestCategory=acceptance:image-codecs"
+    },
+    {
+      "id": "image-protocols",
+      "expected": "image-protocols.json",
+      "testFilter": "TestCategory=acceptance:image-protocols"
+    },
+    {
+      "id": "embedded-vt",
+      "expected": "embedded-vt.json",
+      "testFilter": "TestCategory=acceptance:embedded-vt"
+    },
+    {
+      "id": "audio-core",
+      "expected": "audio-core.json",
+      "testFilter": "TestCategory=acceptance:audio-core"
+    },
+    {
+      "id": "ffmpeg-formats",
+      "expected": "ffmpeg-formats.json",
+      "testFilter": "TestCategory=acceptance:ffmpeg-formats"
+    },
+    {
+      "id": "ffmpeg-cleanup",
+      "expected": "ffmpeg-cleanup.json",
+      "testFilter": "TestCategory=acceptance:ffmpeg-cleanup"
+    },
+    {
+      "id": "software-3d",
+      "expected": "software-3d.json",
+      "testFilter": "TestCategory=acceptance:software-3d"
+    },
+    {
+      "id": "aot-rids",
+      "expected": "aot-rids.json",
+      "testFilter": "TestCategory=acceptance:aot-rids",
+      "nativeEvidence": "aot"
+    },
+    {
+      "id": "resource-cycles",
+      "expected": "resource-cycles.json",
+      "testFilter": "TestCategory=acceptance:resource-cycles"
+    },
+    {
+      "id": "overlays",
+      "expected": "overlays.json",
+      "testFilter": "TestCategory=acceptance:overlays"
+    },
+    {
+      "id": "message-box",
+      "expected": "message-box.json",
+      "testFilter": "TestCategory=acceptance:message-box"
+    },
+    {
+      "id": "context-menu",
+      "expected": "context-menu.json",
+      "testFilter": "TestCategory=acceptance:context-menu"
+    },
+    {
+      "id": "computed",
+      "expected": "computed.json",
+      "testFilter": "TestCategory=acceptance:computed"
+    },
+    {
+      "id": "fluent-binding",
+      "expected": "fluent-binding.json",
+      "testFilter": "TestCategory=acceptance:fluent-binding"
+    },
+    {
+      "id": "combo-box",
+      "expected": "combo-box.json",
+      "testFilter": "TestCategory=acceptance:combo-box"
+    },
+    {
+      "id": "editor-highlighting",
+      "expected": "editor-highlighting.json",
+      "testFilter": "TestCategory=acceptance:editor-highlighting"
+    },
+    {
+      "id": "find-replace",
+      "expected": "find-replace.json",
+      "testFilter": "TestCategory=acceptance:find-replace"
+    },
+    {
+      "id": "devtools",
+      "expected": "devtools.json",
+      "testFilter": "TestCategory=acceptance:devtools"
+    },
+    {
+      "id": "svg-export",
+      "expected": "svg-export.json",
+      "testFilter": "TestCategory=acceptance:svg-export"
+    },
+    {
+      "id": "asciinema-recording",
+      "expected": "asciinema-recording.json",
+      "testFilter": "TestCategory=acceptance:asciinema-recording"
+    },
+    {
+      "id": "web-transport",
+      "expected": "web-transport.json",
+      "testFilter": "TestCategory=acceptance:web-transport"
+    },
+    {
+      "id": "web-assets",
+      "expected": "web-assets.json",
+      "testFilter": "TestCategory=acceptance:web-assets"
+    },
+    {
+      "id": "web-server",
+      "expected": "web-server.json",
+      "testFilter": "TestCategory=acceptance:web-server"
+    },
+    {
+      "id": "pty-process",
+      "expected": "pty-process.json",
+      "testFilter": "TestCategory=acceptance:pty-process"
+    },
+    {
+      "id": "embedded-process",
+      "expected": "embedded-process.json",
+      "testFilter": "TestCategory=acceptance:embedded-process"
+    },
+    {
+      "id": "syntax-themes",
+      "expected": "syntax-themes.json",
+      "testFilter": "TestCategory=acceptance:syntax-themes"
+    },
+    {
+      "id": "textmate",
+      "expected": "textmate.json",
+      "testFilter": "TestCategory=acceptance:textmate"
+    },
+    {
+      "id": "toast",
+      "expected": "toast.json",
+      "testFilter": "TestCategory=acceptance:toast"
+    },
+    {
+      "id": "wizard",
+      "expected": "wizard.json",
+      "testFilter": "TestCategory=acceptance:wizard"
+    },
+    {
+      "id": "accordion",
+      "expected": "accordion.json",
+      "testFilter": "TestCategory=acceptance:accordion"
+    },
+    {
+      "id": "date-picker",
+      "expected": "date-picker.json",
+      "testFilter": "TestCategory=acceptance:date-picker"
+    },
+    {
+      "id": "masked-input",
+      "expected": "masked-input.json",
+      "testFilter": "TestCategory=acceptance:masked-input"
+    },
+    {
+      "id": "color-picker",
+      "expected": "color-picker.json",
+      "testFilter": "TestCategory=acceptance:color-picker"
+    },
+    {
+      "id": "big-text",
+      "expected": "big-text.json",
+      "testFilter": "TestCategory=acceptance:big-text"
+    },
+    {
+      "id": "file-tree",
+      "expected": "file-tree.json",
+      "testFilter": "TestCategory=acceptance:file-tree"
+    },
+    {
+      "id": "file-dialog",
+      "expected": "file-dialog.json",
+      "testFilter": "TestCategory=acceptance:file-dialog"
+    },
+    {
+      "id": "image-encoders",
+      "expected": "image-encoders.json",
+      "testFilter": "TestCategory=acceptance:image-encoders"
+    },
+    {
+      "id": "image-resample-lanczos",
+      "expected": "image-resample-lanczos.json",
+      "testFilter": "TestCategory=acceptance:image-resample-lanczos"
+    },
+    {
+      "id": "keyboard-protocol",
+      "expected": "keyboard-protocol.json",
+      "testFilter": "TestCategory=acceptance:keyboard-protocol"
+    },
+    {
+      "id": "modify-other-keys",
+      "expected": "modify-other-keys.json",
+      "testFilter": "TestCategory=acceptance:modify-other-keys"
+    },
+    {
+      "id": "exit-input-drain",
+      "expected": "exit-input-drain.json",
+      "testFilter": "TestCategory=acceptance:exit-input-drain"
+    },
+    {
+      "id": "key-chords",
+      "expected": "key-chords.json",
+      "testFilter": "TestCategory=acceptance:key-chords"
+    },
+    {
+      "id": "keybinding-registry",
+      "expected": "keybinding-registry.json",
+      "testFilter": "TestCategory=acceptance:keybinding-registry"
+    },
+    {
+      "id": "styled-text-layout",
+      "expected": "styled-text-layout.json",
+      "testFilter": "TestCategory=acceptance:styled-text-layout"
+    },
+    {
+      "id": "ansi-text-parse",
+      "expected": "ansi-text-parse.json",
+      "testFilter": "TestCategory=acceptance:ansi-text-parse"
+    },
+    {
+      "id": "fuzzy-match",
+      "expected": "fuzzy-match.json",
+      "testFilter": "TestCategory=acceptance:fuzzy-match"
+    },
+    {
+      "id": "loading-indicator",
+      "expected": "loading-indicator.json",
+      "testFilter": "TestCategory=acceptance:loading-indicator"
+    },
+    {
+      "id": "app-suspend",
+      "expected": "app-suspend.json",
+      "testFilter": "TestCategory=acceptance:app-suspend"
+    },
+    {
+      "id": "input-preview",
+      "expected": "input-preview.json",
+      "testFilter": "TestCategory=acceptance:input-preview"
+    },
+    {
+      "id": "color-spaces",
+      "expected": "color-spaces.json",
+      "testFilter": "TestCategory=acceptance:color-spaces"
+    },
+    {
+      "id": "palette-query",
+      "expected": "palette-query.json",
+      "testFilter": "TestCategory=acceptance:palette-query"
+    },
+    {
+      "id": "scroll-virtualization",
+      "expected": "scroll-virtualization.json",
+      "testFilter": "TestCategory=acceptance:scroll-virtualization"
+    },
+    {
+      "id": "scroll-follow-end",
+      "expected": "scroll-follow-end.json",
+      "testFilter": "TestCategory=acceptance:scroll-follow-end"
+    },
+    {
+      "id": "scroll-chaining",
+      "expected": "scroll-chaining.json",
+      "testFilter": "TestCategory=acceptance:scroll-chaining"
+    },
+    {
+      "id": "editor-keymap",
+      "expected": "editor-keymap.json",
+      "testFilter": "TestCategory=acceptance:editor-keymap"
+    },
+    {
+      "id": "editor-kill-ring",
+      "expected": "editor-kill-ring.json",
+      "testFilter": "TestCategory=acceptance:editor-kill-ring"
+    },
+    {
+      "id": "editor-undo-coalescing",
+      "expected": "editor-undo-coalescing.json",
+      "testFilter": "TestCategory=acceptance:editor-undo-coalescing"
+    },
+    {
+      "id": "editor-atomic-ranges",
+      "expected": "editor-atomic-ranges.json",
+      "testFilter": "TestCategory=acceptance:editor-atomic-ranges"
+    },
+    {
+      "id": "editor-soft-wrap",
+      "expected": "editor-soft-wrap.json",
+      "testFilter": "TestCategory=acceptance:editor-soft-wrap"
+    },
+    {
+      "id": "select-list",
+      "expected": "select-list.json",
+      "testFilter": "TestCategory=acceptance:select-list"
+    },
+    {
+      "id": "settings-list",
+      "expected": "settings-list.json",
+      "testFilter": "TestCategory=acceptance:settings-list"
+    },
+    {
+      "id": "completion-popup",
+      "expected": "completion-popup.json",
+      "testFilter": "TestCategory=acceptance:completion-popup"
+    }
+  ]
+}

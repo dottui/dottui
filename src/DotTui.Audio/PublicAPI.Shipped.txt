@@ -1,0 +1,114 @@
+#nullable enable
+DotTui.Audio.AudioBackend
+DotTui.Audio.AudioBackend.Alsa = 1 -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioBackend.AudioQueue = 4 -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioBackend.Default = 0 -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioBackend.PulseAudio = 2 -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioBackend.WinMm = 3 -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioEngine
+DotTui.Audio.AudioEngine.AddVoice(DotTui.Audio.IAudioSource! source) -> void
+DotTui.Audio.AudioEngine.AudioEngine(DotTui.Audio.AudioOptions! options) -> void
+DotTui.Audio.AudioEngine.Backend.get -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioEngine.DisposeAsync() -> System.Threading.Tasks.ValueTask
+DotTui.Audio.AudioEngine.Faulted -> System.Action?
+DotTui.Audio.AudioEngine.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.AudioEngine.MixAsync(System.Memory<float> output, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+DotTui.Audio.AudioEngine.Play(DotTui.Audio.IAudioSource! source, float gain = 1, float pan = 0) -> DotTui.Audio.Voice!
+DotTui.Audio.AudioEngine.ReopenAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Audio.AudioEngine.State.get -> DotTui.Audio.AudioEngineState
+DotTui.Audio.AudioEngine.Underruns.get -> int
+DotTui.Audio.AudioEngineState
+DotTui.Audio.AudioEngineState.Disposed = 2 -> DotTui.Audio.AudioEngineState
+DotTui.Audio.AudioEngineState.Faulted = 1 -> DotTui.Audio.AudioEngineState
+DotTui.Audio.AudioEngineState.Open = 0 -> DotTui.Audio.AudioEngineState
+DotTui.Audio.AudioFormat
+DotTui.Audio.AudioFormat.AudioFormat() -> void
+DotTui.Audio.AudioFormat.AudioFormat(int sampleRate, int channels, DotTui.Audio.SpeakerMask channelMask) -> void
+DotTui.Audio.AudioFormat.ChannelMask.get -> DotTui.Audio.SpeakerMask
+DotTui.Audio.AudioFormat.Channels.get -> int
+DotTui.Audio.AudioFormat.Equals(DotTui.Audio.AudioFormat other) -> bool
+DotTui.Audio.AudioFormat.SampleRate.get -> int
+DotTui.Audio.AudioFormatException
+DotTui.Audio.AudioFormatException.AudioFormatException(string! message) -> void
+DotTui.Audio.AudioOptions
+DotTui.Audio.AudioOptions.<Clone>$() -> DotTui.Audio.AudioOptions!
+DotTui.Audio.AudioOptions.AudioOptions() -> void
+DotTui.Audio.AudioOptions.Backend.get -> DotTui.Audio.AudioBackend
+DotTui.Audio.AudioOptions.Backend.init -> void
+DotTui.Audio.AudioOptions.BlockFrames.get -> int
+DotTui.Audio.AudioOptions.BlockFrames.init -> void
+DotTui.Audio.AudioOptions.Equals(DotTui.Audio.AudioOptions? other) -> bool
+DotTui.Audio.AudioOptions.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.AudioOptions.Format.init -> void
+DotTui.Audio.AudioOptions.MaxVoices.get -> int
+DotTui.Audio.AudioOptions.MaxVoices.init -> void
+DotTui.Audio.AudioUnavailableException
+DotTui.Audio.AudioUnavailableException.AudioUnavailableException(string! backend, string! reason) -> void
+DotTui.Audio.AudioUnavailableException.Backend.get -> string!
+DotTui.Audio.AudioUnavailableException.NativeReason.get -> string!
+DotTui.Audio.AudioVoiceLimitException
+DotTui.Audio.AudioVoiceLimitException.AudioVoiceLimitException() -> void
+DotTui.Audio.IAudioSink
+DotTui.Audio.IAudioSink.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.IAudioSink.WriteFramesAsync(System.ReadOnlyMemory<float> interleavedSamples, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Audio.IAudioSource
+DotTui.Audio.IAudioSource.CanSeek.get -> bool
+DotTui.Audio.IAudioSource.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.IAudioSource.LengthFrames.get -> long?
+DotTui.Audio.IAudioSource.ReadFramesAsync(System.Memory<float> interleavedSamples, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+DotTui.Audio.IAudioSource.SeekAsync(long frame, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Audio.MemoryAudioSink
+DotTui.Audio.MemoryAudioSink.DisposeAsync() -> System.Threading.Tasks.ValueTask
+DotTui.Audio.MemoryAudioSink.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.MemoryAudioSink.MemoryAudioSink(DotTui.Audio.AudioFormat format) -> void
+DotTui.Audio.MemoryAudioSink.Samples.get -> System.Collections.Generic.IReadOnlyList<float>!
+DotTui.Audio.MemoryAudioSink.WriteFramesAsync(System.ReadOnlyMemory<float> samples, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Audio.PcmSource
+DotTui.Audio.PcmSource.CanSeek.get -> bool
+DotTui.Audio.PcmSource.DisposeAsync() -> System.Threading.Tasks.ValueTask
+DotTui.Audio.PcmSource.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.PcmSource.LengthFrames.get -> long?
+DotTui.Audio.PcmSource.PcmSource(DotTui.Audio.AudioFormat format, System.ReadOnlyMemory<float> samples) -> void
+DotTui.Audio.PcmSource.ReadFramesAsync(System.Memory<float> destination, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+DotTui.Audio.PcmSource.SeekAsync(long frame, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.BackCenter = 256 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.BackLeft = 16 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.BackRight = 32 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.FrontCenter = 4 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.FrontLeft = 1 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.FrontRight = 2 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.LowFrequency = 8 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.None = 0 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.SideLeft = 512 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.SpeakerMask.SideRight = 1024 -> DotTui.Audio.SpeakerMask
+DotTui.Audio.Voice
+DotTui.Audio.Voice.Completed -> System.Action?
+DotTui.Audio.Voice.Error -> System.Action<System.Exception!>?
+DotTui.Audio.Voice.Gain.get -> float
+DotTui.Audio.Voice.Gain.set -> void
+DotTui.Audio.Voice.Pan.get -> float
+DotTui.Audio.Voice.Pan.set -> void
+DotTui.Audio.Voice.Pause() -> void
+DotTui.Audio.Voice.Resume() -> void
+DotTui.Audio.Voice.SeekAsync(long frame, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+DotTui.Audio.Voice.Stop() -> void
+DotTui.Audio.WavDecoder
+DotTui.Audio.WavDecoder.CanSeek.get -> bool
+DotTui.Audio.WavDecoder.DisposeAsync() -> System.Threading.Tasks.ValueTask
+DotTui.Audio.WavDecoder.Format.get -> DotTui.Audio.AudioFormat
+DotTui.Audio.WavDecoder.LengthFrames.get -> long?
+DotTui.Audio.WavDecoder.ReadFramesAsync(System.Memory<float> samples, System.Threading.CancellationToken token = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+DotTui.Audio.WavDecoder.SeekAsync(long frame, System.Threading.CancellationToken token = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+override DotTui.Audio.AudioFormat.GetHashCode() -> int
+override DotTui.Audio.AudioOptions.Equals(object? obj) -> bool
+override DotTui.Audio.AudioOptions.GetHashCode() -> int
+override DotTui.Audio.AudioOptions.ToString() -> string!
+static DotTui.Audio.AudioEngine.OpenAsync(DotTui.Audio.AudioOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Audio.AudioEngine!>
+static DotTui.Audio.AudioFormat.operator !=(DotTui.Audio.AudioFormat left, DotTui.Audio.AudioFormat right) -> bool
+static DotTui.Audio.AudioFormat.operator ==(DotTui.Audio.AudioFormat left, DotTui.Audio.AudioFormat right) -> bool
+static DotTui.Audio.AudioOptions.operator !=(DotTui.Audio.AudioOptions? left, DotTui.Audio.AudioOptions? right) -> bool
+static DotTui.Audio.AudioOptions.operator ==(DotTui.Audio.AudioOptions? left, DotTui.Audio.AudioOptions? right) -> bool
+static DotTui.Audio.WavDecoder.OpenAsync(System.IO.Stream! input, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<DotTui.Audio.WavDecoder!>
+~override DotTui.Audio.AudioFormat.Equals(object obj) -> bool
+~override DotTui.Audio.AudioFormat.ToString() -> string

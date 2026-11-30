@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>DotTui.Documents</AssemblyName><RootNamespace>DotTui.Documents</RootNamespace><IsPackable>true</IsPackable><IsAotCompatible>true</IsAotCompatible><PackageId>DotTui.Documents</PackageId><Description>CommonMark/GFM parsing, Markdown and code views, syntax highlighting and text diffs for dotTUI.</Description></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../DotTui/DotTui.csproj" /></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="DotTui.UnitTests" /></ItemGroup>
+  <Import Project="../../eng/PackageMetadata.props" />
+</Project>

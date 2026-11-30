@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "description": "Evidence cells each native.yml lane gathers. 'required' cells must be passed for the lane and for release.yml; 'advisory' cells are gathered and reported but do not gate. audio-devices is advisory everywhere: hosted Linux runners use an Azure kernel with no sound modules (so no ALSA card can exist, in the Alpine lanes either), and Verify's check enumerates ALSA only. emulators gates on Linux, where xterm is provisioned; the macOS and Windows lanes have no emulator manifest.",
+  "rids": {
+    "linux-x64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "emulators", "aot"], "advisory": ["audio-devices"] },
+    "linux-arm64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "emulators", "aot"], "advisory": ["audio-devices"] },
+    "linux-musl-x64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "emulators", "aot"], "advisory": ["audio-devices"] },
+    "linux-musl-arm64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "emulators", "aot"], "advisory": ["audio-devices"] },
+    "osx-x64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "aot"], "advisory": ["emulators", "audio-devices"] },
+    "osx-arm64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "aot"], "advisory": ["emulators", "audio-devices"] },
+    "win-x64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "aot"], "advisory": ["emulators", "audio-devices"] },
+    "win-arm64": { "required": ["test-prerequisites", "native-fixtures", "native-pty", "aot"], "advisory": ["emulators", "audio-devices"] }
+  }
+}
