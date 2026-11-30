@@ -9,7 +9,7 @@ A terminal UI framework for C#, built from scratch on .NET 10. It offers both mo
 terminal UI: immediate mode, as in [Ratatui](https://ratatui.rs), and retained mode, as in
 [OpenTUI](https://github.com/sst/opentui), and runs both on one shared core.
 
-**Status: alpha, version `0.1.0-alpha.1`.** The packages are on nuget.org as pre-releases and the API
+**Status: alpha, version `0.1.0-alpha.2`.** The packages are on nuget.org as pre-releases and the API
 may still change. See [Installation](docs/public/src/installation.md).
 
 <p align="center">
@@ -69,12 +69,15 @@ var submit = new Command("submit", async token =>
         : $"Hello, {trimmed}!";
 }, displayName: "Submit");
 
+var quit = new Command("quit", token => { app.RequestExit(); return ValueTask.CompletedTask; }, displayName: "Quit");
+
 var nameInput = new TextInput().BindTwoWay(TextInput.TextProperty, name);
 
 var root = new Column().AddChildren(
     new Label("Name:"),
     nameInput,
     new Button("Submit", submit),
+    new Button("Quit", quit),
     new Label().Bind(Label.TextProperty, greeting));
 
 await app.Dispatcher.InvokeAsync(() =>
@@ -142,8 +145,6 @@ passed without evidence.
 mise run docs:build   # build the mdBook guide and DocFX API reference into artifacts/docs-site
 mise run docs:serve   # serve the guide at http://localhost:3100 with live reload
 ```
-
-CI builds the site via `.github/workflows/docs.yml`. GitHub Pages publishing is currently disabled.
 
 ## Contributing
 

@@ -1,0 +1,87 @@
+/* dotTUI colours for DocFX's modern template. Values mirror the design system's tokens.json. */
+
+:root,
+[data-bs-theme="light"] {
+  --dt-raised: #e9eef3;
+  --dt-comment: #566574;
+  --dt-keyword: #8a2fa3;
+  --dt-string: #1f6a2e;
+  --dt-number: #8a5a00;
+  --dt-type: #006a85;
+  --dt-function: #1f4fc4;
+  --bs-body-color: #16212b;
+  --bs-body-color-rgb: 22, 33, 43;
+  --bs-body-bg: #f7f9fb;
+  --bs-body-bg-rgb: 247, 249, 251;
+  --bs-secondary-color: #4d5c6b;
+  --bs-secondary-rgb: 77, 92, 107;
+  --bs-tertiary-color: #4d5c6b;
+  --bs-border-color: #7a8896;
+  --bs-link-color: #006a85;
+  --bs-link-color-rgb: 0, 106, 133;
+  --bs-link-hover-color: #16212b;
+  --bs-link-hover-color-rgb: 22, 33, 43;
+  --bs-primary: #006a85;
+  --bs-primary-rgb: 0, 106, 133;
+  --bs-code-color: #16212b;
+}
+
+[data-bs-theme="dark"] {
+  --dt-raised: #19212a;
+  --dt-comment: #8a98a6;
+  --dt-keyword: #e08cf0;
+  --dt-string: #8fd694;
+  --dt-number: #f2c14e;
+  --dt-type: #4cc9e8;
+  --dt-function: #7fa6ff;
+  --bs-body-color: #e4eaf0;
+  --bs-body-color-rgb: 228, 234, 240;
+  --bs-body-bg: #0f141a;
+  --bs-body-bg-rgb: 15, 20, 26;
+  --bs-secondary-color: #9aa8b6;
+  --bs-secondary-rgb: 154, 168, 182;
+  --bs-tertiary-color: #9aa8b6;
+  --bs-border-color: #66768a;
+  --bs-link-color: #4cc9e8;
+  --bs-link-color-rgb: 76, 201, 232;
+  --bs-link-hover-color: #e4eaf0;
+  --bs-link-hover-color-rgb: 228, 234, 240;
+  --bs-primary: #4cc9e8;
+  --bs-primary-rgb: 76, 201, 232;
+  --bs-code-color: #e4eaf0;
+}
+
+/* Muted text keeps its contrast: the template's fixed grey fails on both grounds. */
+.text-secondary { color: var(--bs-secondary-color) !important; }
+
+/* Links in prose are underlined, not told apart by colour alone. */
+article p a, article dd a, article li a, article td a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Long inline code and type names wrap, so the page never scrolls sideways on a phone. */
+article p, article dd, article dt { overflow-wrap: anywhere; }
+
+/* Code blocks: one ground and the syntax tokens in both themes. */
+pre, pre > code, .hljs { background: var(--dt-raised) !important; color: var(--bs-body-color) !important; }
+pre { border: 1px solid var(--bs-border-color); border-radius: 8px; }
+html .hljs-comment, html .hljs-quote { color: var(--dt-comment) !important; font-style: italic; }
+html .hljs-keyword, html .hljs-literal, html .hljs-name { color: var(--dt-keyword) !important; }
+html .hljs-string, html .hljs-regexp { color: var(--dt-string) !important; }
+html .hljs-number, html .hljs-symbol, html .hljs-meta { color: var(--dt-number) !important; }
+html .hljs-type, html .hljs-built_in { color: var(--dt-type) !important; }
+html .hljs-title, html .hljs-attr, html .hljs-attribute, html .hljs-variable { color: var(--dt-function) !important; }
+
+/* Long type names wrap instead of pushing the page sideways at 320 px. */
+article a, article h1, article h2, article h3, article dt { overflow-wrap: anywhere; }
+
+/* Stacked links are at least 24 px tall. */
+.toc li > a, .affix li > a, dl.typelist dd > div, .inheritedMembers > div { min-height: 24px; }
+.affix ul li a { display: inline-block; min-height: 24px; }
+
+.skip-link { position: absolute; left: 8px; top: -100px; z-index: 2000; padding: 8px 16px; background: var(--bs-body-bg); color: var(--bs-link-color); border: 2px solid currentColor; }
+.skip-link:focus { top: 8px; }
+
+/* Focus is a 2 px accent outline, and the sticky header never covers it. */
+html { scroll-padding-top: 76px; }
+a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible, pre code:focus-visible, .table-responsive:focus-visible,
+.btn:focus-visible { outline: 2px solid var(--bs-link-color); outline-offset: 2px; box-shadow: none; }
+#main-content:focus { outline: none; }

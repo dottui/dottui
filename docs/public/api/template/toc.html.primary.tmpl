@@ -1,0 +1,20 @@
+{{!Licensed to the .NET Foundation under one or more agreements. The .NET Foundation licenses this file to you under the MIT license.}}
+{{!dotTUI: docfx 2.78.5's toc.html is a bare fragment its older template loads. The modern template reads toc.json, so this is a page of its own.}}
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <title>Table of contents | {{_appTitle}}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <style>a { display: inline-block; min-height: 24px; overflow-wrap: anywhere; } ul { padding-inline-start: 16px; } :root { color-scheme: light dark; background: #f7f9fb; color: #16212b; --link: #006a85; } a { color: var(--link); } @media (prefers-color-scheme: dark) { :root { background: #0f141a; color: #e4eaf0; --link: #4cc9e8; } } body { margin: 16px; font-family: system-ui, sans-serif; }</style>
+  </head>
+  <body>
+    <main>
+      <h1>Table of contents</h1>
+      {{^leaf}}
+        {{>partials/li}}
+      {{/leaf}}
+    </main>
+  </body>
+</html>

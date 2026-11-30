@@ -13,3 +13,7 @@ edit-url-template = "https://github.com/dottui/dottui/edit/main/docs/public/{pat
 default-theme = "coal"
 preferred-dark-theme = "coal"
 additional-css = ["theme/dottui.css"]
+additional-js = ["theme/dottui.js"]
+# Where the site is served (dottui.net/dottui/). Only the 404 page uses it: it is served at any depth, so its
+# links are written against this base.
+site-url = "/dottui/"

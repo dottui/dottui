@@ -1,6 +1,6 @@
 # Installation
 
-dotTUI is in alpha. The current version is `0.1.0-alpha.1`, and until `1.0` the API can change between minor versions.
+dotTUI is in alpha. The current version is `0.1.0-alpha.2`, and until `1.0` the API can change between minor versions.
 
 ## Prerequisites
 
@@ -21,7 +21,7 @@ or in the project file:
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="DotTui" Version="0.1.0-alpha.1" />
+  <PackageReference Include="DotTui" Version="0.1.0-alpha.2" />
 </ItemGroup>
 ```
 
@@ -72,7 +72,7 @@ Add further `<ProjectReference>` entries for the other packages as needed: each 
 dotnet pack DotTui.slnx -c Release
 ```
 
-This writes the `.nupkg` and `.snupkg` files to `artifacts/packages/Release`. Add that directory as a package source in your own project's `NuGet.config`, then reference `DotTui` at version `0.1.0-alpha.1` as above.
+This writes the `.nupkg` and `.snupkg` files to `artifacts/packages/Release`. Add that directory as a package source in your own project's `NuGet.config`, then reference `DotTui` at version `0.1.0-alpha.2` as above.
 
 ## NativeAOT
 
